@@ -30,6 +30,5 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Project rules
-- Alumnae come live from the Google Sheet: `src/lib/sheet.server.ts` fetches it (URL in the `ALUMNAE_SHEET_CSV_URL` secret, since the sheet holds private contact columns), `src/lib/sheet-normalize.ts` decides which rows and columns are public, and `src/lib/alumnae.ts` holds every listing rule (featured, filter, sort, pagination). Pages read only through `src/lib/alumnae-queries.ts`.
-- No server-side in-memory cache of the sheet (worker memory limits); freshness is the query `staleTime`.
+- Alumnae are static: the site deploys to GitHub Pages (womenofbuet.com). `scripts/build-public-data.ts` (`npm run data`) turns the private sheet export at `data/private/alumnae.csv` (gitignored, never commit) into `src/data/alumnae.json`, using `src/lib/sheet-normalize.ts` to decide which rows and columns are public. `src/lib/alumnae.ts` holds every listing rule (featured, filter, sort, pagination). Pages read only through `src/lib/alumnae-queries.ts`. To update the list: re-export the sheet, run `npm run data`, commit `src/data/alumnae.json`, push.
 - Directory filters and page number are URL search params on `/directory`, so filtered views are shareable.

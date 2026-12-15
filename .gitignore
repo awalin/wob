@@ -30,3 +30,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Private sheet export (contains contact details): never commit
+data/private/

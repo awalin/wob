@@ -9,10 +9,21 @@
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
+import profiles from "./src/data/alumnae.json" with { type: "json" };
+
+// GitHub Pages is static: prerender every route, including one page per profile.
+const pages = [
+  { path: "/" },
+  { path: "/directory" },
+  ...(profiles as { slug: string }[]).map((p) => ({ path: `/alumnae/${p.slug}` })),
+];
+
 export default defineConfig({
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
     server: { entry: "server" },
+    prerender: { enabled: true, crawlLinks: true },
+    pages,
   },
 });

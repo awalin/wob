@@ -1,19 +1,16 @@
-import { createServerFn } from "@tanstack/react-start";
-import { z } from "zod";
-
 import type { AlumnaProfile, AlumnaSummary } from "./alumnae";
-import { loadProfiles } from "./sheet.server";
+import profiles from "@/data/alumnae.json";
 
-export const listAlumnae = createServerFn({ method: "GET" }).handler(async (): Promise<AlumnaSummary[]> => {
-  const profiles = await loadProfiles();
-  return profiles.map(({ slug, name, department, gradYear, areas, jobTitle, company, photoUrl }) => ({
+// The site is static (GitHub Pages): profiles are baked in from src/data/alumnae.json, which
+// `npm run data` generates from the private sheet export and holds public fields only.
+const all = profiles as AlumnaProfile[];
+
+export async function listAlumnae(): Promise<AlumnaSummary[]> {
+  return all.map(({ slug, name, department, gradYear, areas, jobTitle, company, photoUrl }) => ({
     slug, name, department, gradYear, areas, jobTitle, company, photoUrl,
   }));
-});
+}
 
-export const getAlumna = createServerFn({ method: "GET" })
-  .inputValidator((d) => z.object({ slug: z.string().min(1).max(200) }).parse(d))
-  .handler(async ({ data }): Promise<AlumnaProfile | null> => {
-    const profiles = await loadProfiles();
-    return profiles.find((p) => p.slug === data.slug) ?? null;
-  });
+export async function getAlumna({ data }: { data: { slug: string } }): Promise<AlumnaProfile | null> {
+  return all.find((p) => p.slug === data.slug) ?? null;
+}
