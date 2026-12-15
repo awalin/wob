@@ -28,7 +28,7 @@ const COLUMNS = {
   first: "first name",
   last: "last name",
   dept: "department",
-  year: "year of bachelors",
+  year: "year of hsc",
   country: "current country",
   title: "current/latest designation",
   org: "current/latest organization",
@@ -97,7 +97,7 @@ const toSlug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replac
 
 /**
  * Turns sheet rows into public profiles. A row is published only when it has a name, a recognised
- * department or graduation year, and the "consent to publication" box ticked (unless requireConsent
+ * department or HSC batch, and the "consent to publication" box ticked (unless requireConsent
  * is off). A later submission replaces an earlier one for the same person.
  */
 export function rowsToProfiles(rows: string[][], options: { requireConsent?: boolean } = {}): AlumnaProfile[] {
@@ -112,8 +112,8 @@ export function rowsToProfiles(rows: string[][], options: { requireConsent?: boo
     const name = tidyName(cell(row, "first"), cell(row, "last"));
     const department = normalizeDepartment(cell(row, "dept"));
     const yearText = clean(cell(row, "year"));
-    const gradYear = /^(19|20)\d{2}$/.test(yearText) ? Number(yearText) : null;
-    if (name === "" || (department === "" && gradYear === null)) continue;
+    const batch = /^(19|20)\d{2}$/.test(yearText) ? Number(yearText) : null;
+    if (name === "" || (department === "" && batch === null)) continue;
     if (requireConsent && !/consent to publication/i.test(cell(row, "consent"))) continue;
 
     const areaText = cell(row, "areas");
@@ -123,11 +123,11 @@ export function rowsToProfiles(rows: string[][], options: { requireConsent?: boo
       .map((u) => u.replace(/[.]+$/, ""))
       .filter((u) => !u.includes("/public-profile/settings"));
 
-    byPerson.set(`${name.toLowerCase()}|${gradYear ?? ""}`, {
+    byPerson.set(`${name.toLowerCase()}|${batch ?? ""}`, {
       slug: "",
       name,
       department,
-      gradYear,
+      batch,
       areas: AREAS.filter((a) => areaText.includes(a)),
       jobTitle: clean(cell(row, "title")),
       company: clean(cell(row, "org")),
@@ -144,7 +144,7 @@ export function rowsToProfiles(rows: string[][], options: { requireConsent?: boo
   const used = new Set<string>();
   return [...byPerson.values()].map((p) => {
     let slug = toSlug(p.name) || "alumna";
-    if (used.has(slug) && p.gradYear !== null) slug = `${slug}-${p.gradYear}`;
+    if (used.has(slug) && p.batch !== null) slug = `${slug}-${p.batch}`;
     for (let n = 2; used.has(slug); n++) slug = `${toSlug(p.name)}-${n}`;
     used.add(slug);
     return { ...p, slug };

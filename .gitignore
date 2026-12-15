@@ -33,3 +33,4 @@ dist-ssr
 
 # Private sheet export (contains contact details): never commit
 data/private/
+/.env

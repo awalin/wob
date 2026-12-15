@@ -38,7 +38,7 @@ function Index() {
       <PageHero title="Women of BUET" subtitle="engineers, architects and planners shaping the world">
         <Link
           to="/directory"
-          className="mt-9 inline-flex rounded-full bg-background px-6 py-3 text-lg font-medium text-primary transition-colors hover:bg-mustard"
+          className="mt-6 inline-flex rounded-full bg-primary px-7 py-3 text-lg font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
         >
           Browse the directory
         </Link>

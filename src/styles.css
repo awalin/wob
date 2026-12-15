@@ -171,12 +171,3 @@
   }
 }
 
-@utility hero-blueprint {
-  background-color: var(--primary);
-  background-image:
-    radial-gradient(circle at 85% 15%, color-mix(in oklab, var(--mustard) 45%, transparent), transparent 40%),
-    radial-gradient(circle at 100% 110%, color-mix(in oklab, var(--orange) 55%, transparent), transparent 45%),
-    linear-gradient(color-mix(in oklab, var(--primary-foreground) 7%, transparent) 1px, transparent 1px),
-    linear-gradient(90deg, color-mix(in oklab, var(--primary-foreground) 7%, transparent) 1px, transparent 1px);
-  background-size: auto, auto, 40px 40px, 40px 40px;
-}

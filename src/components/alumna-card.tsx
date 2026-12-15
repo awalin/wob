@@ -44,7 +44,7 @@ export function AlumnaCard({ alumna }: { alumna: AlumnaSummary }) {
       <div className="mt-4 border-t-2 border-orange pt-3">
         <h3 className="font-serif text-xl font-bold italic wrap-break-word text-primary group-hover:underline">{alumna.name}</h3>
         <p className="mt-1 text-sm font-medium text-foreground">
-          {[alumna.department, alumna.gradYear ? `Class of ${alumna.gradYear}` : ""].filter(Boolean).join(" · ")}
+          {[alumna.department, alumna.batch ? `Batch ${alumna.batch}` : ""].filter(Boolean).join(" · ")}
         </p>
         <p className="mt-2 text-sm text-orange-deep">
           {alumna.areas.slice(0, 2).join(" · ")}

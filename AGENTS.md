@@ -30,5 +30,10 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Project rules
-- Alumnae are static: the site deploys to GitHub Pages (womenofbuet.com). `scripts/build-public-data.ts` (`npm run data`) turns the private sheet export at `data/private/alumnae.csv` (gitignored, never commit) into `src/data/alumnae.json`, using `src/lib/sheet-normalize.ts` to decide which rows and columns are public. `src/lib/alumnae.ts` holds every listing rule (featured, filter, sort, pagination). Pages read only through `src/lib/alumnae-queries.ts`. To update the list: re-export the sheet, run `npm run data`, commit `src/data/alumnae.json`, push.
-- Directory filters and page number are URL search params on `/directory`, so filtered views are shareable.
+- Alumnae come live from the Google Sheet: `src/lib/sheet.server.ts` fetches it (URL in the `ALUMNAE_SHEET_CSV_URL` secret, since the sheet holds private contact columns), `src/lib/sheet-normalize.ts` decides which rows and columns are public, and `src/lib/alumnae.ts` holds every listing rule (featured, filter, sort, pagination). Pages read only through `src/lib/alumnae-queries.ts`.
+- No server-side in-memory cache of the sheet (worker memory limits); freshness is the query `staleTime`.
+- Directory filters, submitted search (`q`), and page number are URL search params on `/directory`, so views are shareable. Search only public preview text fields and preserve it in pagination; submitting resets to page 1.
+
+- Public `batch` values come exclusively from the sheet’s `Year of HSC`; all year-based listing rules use batch. Keep the existing `year` URL search parameter for shared-link compatibility.
+- Shared page banners use a rounded cream panel and decorative CSS arches with semantic palette tokens; keep decoration separate from content so it cannot overlap text on small screens.
+- Version profile query keys when the public data shape changes so an open preview cannot reuse incompatible cached profiles.

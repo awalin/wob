@@ -9,7 +9,7 @@ export const Route = createFileRoute("/alumnae/$slug")({
   loader: async ({ context, params }) => {
     const alumna = await context.queryClient.ensureQueryData(alumnaQuery(params.slug));
     if (!alumna) throw notFound();
-    return { name: alumna.name, department: alumna.department, gradYear: alumna.gradYear, jobTitle: alumna.jobTitle, company: alumna.company };
+    return { name: alumna.name, department: alumna.department, batch: alumna.batch, jobTitle: alumna.jobTitle, company: alumna.company };
   },
   head: ({ loaderData }) => {
     if (!loaderData) {
@@ -19,7 +19,7 @@ export const Route = createFileRoute("/alumnae/$slug")({
     const description = [
       `${loaderData.name}, BUET alumna`,
       loaderData.department,
-      loaderData.gradYear ? `Class of ${loaderData.gradYear}` : "",
+      loaderData.batch ? `Batch ${loaderData.batch}` : "",
       [loaderData.jobTitle, loaderData.company].filter(Boolean).join(", "),
     ].filter(Boolean).join(" · ").slice(0, 160);
     return {
@@ -53,7 +53,7 @@ function Profile() {
 
   const facts = [
     ["Department", a.department],
-    ["Year of graduation", a.gradYear ? String(a.gradYear) : ""],
+    ["Batch", a.batch ? String(a.batch) : ""],
     ["Area of contribution", a.areas.join("\n")],
     ["Current job title", a.jobTitle],
     ["Current company", a.company],

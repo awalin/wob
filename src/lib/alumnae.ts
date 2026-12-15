@@ -3,7 +3,7 @@ export type AlumnaSummary = {
   slug: string;
   name: string;
   department: string;
-  gradYear: number | null;
+  batch: number | null;
   areas: string[];
   jobTitle: string;
   company: string;
@@ -29,19 +29,24 @@ export const sortKey = (name: string) => name.replace(/^(dr|prof|professor|engr|
 const byName = (a: { name: string }, b: { name: string }) =>
   sortKey(a.name).localeCompare(sortKey(b.name));
 
-/** The senior-most alumnae: earliest graduation year first. */
+/** The senior-most alumnae: earliest HSC batch first. */
 export function getFeatured<T extends AlumnaSummary>(list: T[], count = FEATURED_COUNT): T[] {
   return list
-    .filter((a) => a.gradYear !== null)
-    .sort((a, b) => (a.gradYear ?? 0) - (b.gradYear ?? 0) || byName(a, b))
+    .filter((a) => typeof a.batch === "number" && Number.isInteger(a.batch))
+    .sort((a, b) => (a.batch ?? 0) - (b.batch ?? 0) || byName(a, b))
     .slice(0, count);
 }
 
-/** Directory order: alphabetical by first name; year 0 and dept "" mean no filter. */
-export function filterAlumnae<T extends AlumnaSummary>(list: T[], filters: { year?: number; dept?: string } = {}): T[] {
-  const { year = 0, dept = "" } = filters;
+/** Directory order: alphabetical by first name; year filters the HSC batch, and 0 and dept "" mean no filter. */
+export function filterAlumnae<T extends AlumnaSummary>(list: T[], filters: { year?: number; dept?: string; q?: string } = {}): T[] {
+  const { year = 0, dept = "", q = "" } = filters;
+  const terms = q.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
   return list
-    .filter((a) => (year === 0 || a.gradYear === year) && (dept === "" || a.department === dept))
+    .filter((a) => (year === 0 || a.batch === year) && (dept === "" || a.department === dept))
+    .filter((a) => {
+      const text = [a.name, a.department, a.batch, ...a.areas, a.jobTitle, a.company].join(" ").toLocaleLowerCase();
+      return terms.every((term) => text.includes(term));
+    })
     .sort(byName);
 }
 
@@ -57,7 +62,7 @@ export function paginate<T>(list: T[], page: number, size = PAGE_SIZE) {
 }
 
 export const listYears = (list: AlumnaSummary[]) =>
-  [...new Set(list.flatMap((a) => (a.gradYear === null ? [] : [a.gradYear])))].sort((a, b) => a - b);
+  [...new Set(list.flatMap((a) => (typeof a.batch === "number" && Number.isInteger(a.batch) ? [a.batch] : [])))].sort((a, b) => a - b);
 
 export const listDepartments = (list: AlumnaSummary[]) =>
   [...new Set(list.map((a) => a.department).filter(Boolean))].sort((a, b) => a.localeCompare(b));

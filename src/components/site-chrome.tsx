@@ -39,15 +39,28 @@ export function SiteFooter() {
 
 export function PageHero({ title, subtitle, children }: { title: string; subtitle?: string; children?: React.ReactNode }) {
   return (
-    <section className="hero-blueprint text-primary-foreground">
-      <div className="mx-auto max-w-5xl px-5 py-16 sm:py-24">
-        <h1 className="max-w-3xl font-serif text-4xl leading-tight font-light sm:text-6xl">{title}</h1>
+    <section className="mx-auto max-w-5xl px-5 pt-8 sm:pt-10">
+      <div className="relative isolate overflow-hidden rounded-3xl border border-border bg-background px-6 py-10 text-primary sm:px-10 sm:py-14">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-8 -z-10 hidden w-[34%] items-end gap-4 lg:flex">
+          <span className="h-[68%] flex-1 rounded-t-full bg-orange" />
+          <span className="h-[88%] flex-1 rounded-t-full bg-mustard" />
+          <span className="h-[56%] flex-1 rounded-t-full bg-tomato" />
+        </div>
+        <div className="lg:max-w-[60%]">
+        <p className="mb-4 text-sm font-semibold tracking-[0.25em] uppercase">BUET Women</p>
+        <h1 className="font-serif text-4xl leading-tight font-bold sm:text-5xl">{title}</h1>
         {subtitle ? (
-          <p className="mt-5 max-w-2xl font-serif text-xl font-light italic text-primary-foreground/90 sm:text-3xl">
+          <p className="mt-4 text-lg leading-relaxed sm:text-xl">
             {subtitle}
           </p>
         ) : null}
         {children}
+        </div>
+        <div aria-hidden="true" className="mt-8 flex h-24 items-end justify-end gap-3 lg:hidden">
+          <span className="h-[75%] w-14 rounded-t-full bg-orange" />
+          <span className="h-full w-14 rounded-t-full bg-mustard" />
+          <span className="h-[60%] w-14 rounded-t-full bg-tomato" />
+        </div>
       </div>
     </section>
   );

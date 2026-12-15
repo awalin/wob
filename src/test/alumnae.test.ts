@@ -1,10 +1,10 @@
 import { describe, expect, it } from "vitest";
 
-import { filterAlumnae, getFeatured, paginate, type AlumnaSummary } from "@/lib/alumnae";
+import { filterAlumnae, getFeatured, listYears, paginate, type AlumnaSummary } from "@/lib/alumnae";
 import { drivePhotoUrl, parseCsv, rowsToProfiles } from "@/lib/sheet-normalize";
 
-const make = (name: string, gradYear: number | null, department = "Civil Engineering"): AlumnaSummary => ({
-  slug: name.toLowerCase().replace(/\s+/g, "-"), name, department, gradYear, areas: [], jobTitle: "", company: "", photoUrl: "",
+const make = (name: string, batch: number | null, department = "Civil Engineering"): AlumnaSummary => ({
+  slug: name.toLowerCase().replace(/\s+/g, "-"), name, department, batch, areas: [], jobTitle: "", company: "", photoUrl: "",
 });
 
 const list = [
@@ -14,8 +14,13 @@ const list = [
 ];
 
 describe("alumnae rules", () => {
-  it("features the 5 senior-most alumnae by graduation year", () => {
-    expect(getFeatured(list).map((a) => a.gradYear)).toEqual([1965, 1970, 1975, 1980, 1990]);
+  it("lists unique HSC batches in order and skips missing batch values", () => {
+    const legacy = { ...make("Legacy profile", null), batch: undefined } as unknown as AlumnaSummary;
+    expect(listYears([...list, make("Same batch", 1970), legacy])).toEqual([1965, 1970, 1975, 1980, 1990, 2001, 2010]);
+    expect(getFeatured([legacy, make("Known batch", 1990)]).map((a) => a.name)).toEqual(["Known batch"]);
+  });
+  it("features the 5 senior-most alumnae by HSC batch", () => {
+    expect(getFeatured(list).map((a) => a.batch)).toEqual([1965, 1970, 1975, 1980, 1990]);
   });
 
   it("lists everyone alphabetically by first name when no filter is set", () => {
@@ -36,11 +41,26 @@ describe("alumnae rules", () => {
     expect(paginate(many, 1).totalPages).toBe(3);
     expect(paginate(many, 99).page).toBe(3);
   });
+
+  it("searches all preview text fields without case sensitivity", () => {
+    const profiles = [{ ...make("Amina Rahman", 1998), areas: ["Research"], jobTitle: "Director", company: "Example Institute" }];
+    for (const q of ["AMINA", "civil", "1998", "research", "director", "institute", "  Amina   Research "]) {
+      expect(filterAlumnae(profiles, { q })).toEqual(profiles);
+    }
+    expect(filterAlumnae(profiles, { q: "missing" })).toEqual([]);
+    expect(filterAlumnae(profiles, { q: "   " })).toEqual(profiles);
+  });
+
+  it("combines search with batch and department filters", () => {
+    expect(filterAlumnae(list, { q: "Roy", year: 1970, dept: "Architecture" }).map((a) => a.name)).toEqual(["Bina Roy"]);
+    expect(filterAlumnae(list, { q: "Roy", year: 1990 })).toEqual([]);
+    expect(filterAlumnae(list, { q: "Roy", dept: "Civil Engineering" })).toEqual([]);
+  });
 });
 
 const PUBLISH = "I confirm that the information provided is accurate., For self-submissions only: I consent to publication of my profile and photographs as part of the BUET 150 initiative, if selected.";
 const header = [
-  "Timestamp", "First name(s)", "Last name", "Department at BUET ", "Year of Bachelors graduation from BUET",
+  "Timestamp", "First name(s)", "Last name", "Department at BUET ", "Year of HSC",
   "Email address (will not be shared publicly)", "Contact number (optional, will not be shared publicly)",
   "Current/latest designation", "Primary areas of contribution", "Relevant links", "Declaration & Consent",
 ];
@@ -50,6 +70,17 @@ const row = (first: string, last: string, dept: string, year: string, consent: s
 ];
 
 describe("sheet rules", () => {
+  it("uses Year of HSC as batch instead of bachelors graduation year", () => {
+    const out = rowsToProfiles([
+      [...header, "Year of Bachelors graduation from BUET"],
+      [...row("Amina", "Rahman", "CE", "1998", PUBLISH), "2004"],
+      [...row("Bela", "Khan", "CE", "", PUBLISH), "2005"],
+    ]);
+    expect(out.map((p) => p.batch)).toEqual([1998, null]);
+    expect(filterAlumnae(out, { year: 1998 }).map((p) => p.name)).toEqual(["Amina Rahman"]);
+    expect(filterAlumnae(out, { year: 2004 })).toEqual([]);
+  });
+
   it("reads quoted CSV cells with commas and line breaks", () => {
     expect(parseCsv('a,"b, ""c""\nd"\r\ne,f\n')).toEqual([["a", 'b, "c"\nd'], ["e", "f"]]);
   });
