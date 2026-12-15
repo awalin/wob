@@ -1,0 +1,152 @@
+import type { AlumnaProfile } from "./alumnae";
+
+/** RFC 4180 CSV: quoted fields may hold commas, quotes ("") and line breaks. */
+export function parseCsv(text: string): string[][] {
+  const rows: string[][] = [];
+  let row: string[] = [];
+  let field = "";
+  let quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    if (quoted) {
+      if (ch === '"') {
+        if (text[i + 1] === '"') { field += '"'; i++; } else quoted = false;
+      } else field += ch;
+    } else if (ch === '"') quoted = true;
+    else if (ch === ",") { row.push(field); field = ""; }
+    else if (ch === "\n" || ch === "\r") {
+      if (ch === "\r" && text[i + 1] === "\n") i++;
+      row.push(field); rows.push(row); row = []; field = "";
+    } else field += ch;
+  }
+  if (field !== "" || row.length > 0) { row.push(field); rows.push(row); }
+  return rows;
+}
+
+// Columns are found by the start of their header, so reordering the sheet doesn't break the site.
+const COLUMNS = {
+  first: "first name",
+  last: "last name",
+  dept: "department",
+  year: "year of bachelors",
+  country: "current country",
+  title: "current/latest designation",
+  org: "current/latest organization",
+  experience: "years of professional",
+  areas: "primary areas",
+  bio: "brief biography",
+  achievements: "significant achievements",
+  links: "relevant links",
+  consent: "declaration",
+  degree: "highest degree",
+  photo: "recent portrait",
+} as const;
+
+const DEPARTMENTS: [RegExp, string][] = [
+  [/naval|\bname\b/, "Naval Architecture & Marine Engineering"],
+  [/arch/, "Architecture"],
+  [/urban|\burp\b/, "Urban & Regional Planning"],
+  [/water|\bwre\b/, "Water Resources Engineering"],
+  [/computer|\bcse\b/, "Computer Science & Engineering"],
+  [/electr|\beee\b/, "Electrical & Electronic Engineering"],
+  [/chem|\bche\b/, "Chemical Engineering"],
+  [/industrial|\bipe\b/, "Industrial & Production Engineering"],
+  [/material|metallurg|\bmme\b/, "Materials & Metallurgical Engineering"],
+  [/mechanical|^me$/, "Mechanical Engineering"],
+  [/civil|^ce$/, "Civil Engineering"],
+];
+
+const AREAS = [
+  "Engineering, Architecture & Planning",
+  "Academia, Research & Education",
+  "Science, Technology & Innovation",
+  "Social Impact & Community Development",
+  "Environment & Sustainability",
+  "Government & Public Service",
+  "Arts, Culture & Creative Practices",
+  "Corporate Leadership",
+  "Entrepreneurship & Business",
+  "Other",
+];
+
+const COUNTRIES: Record<string, string> = {
+  usa: "United States", us: "United States", "u.s.": "United States", "u.s.a.": "United States",
+  "united states of america": "United States", uk: "United Kingdom",
+};
+
+const clean = (s: string | undefined) => (s ?? "").replace(/[ \t]+/g, " ").trim();
+
+function tidyName(first: string, last: string) {
+  const name = clean(`${first} ${last}`);
+  if (name !== name.toUpperCase()) return name;
+  return name.toLowerCase().replace(/(^|[\s.-])\p{L}/gu, (m) => m.toUpperCase());
+}
+
+export function normalizeDepartment(raw: string): string {
+  const key = clean(raw).toLowerCase();
+  return DEPARTMENTS.find(([re]) => re.test(key))?.[1] ?? "";
+}
+
+/** Google Drive file link -> an image address a page can show (works once the file is viewable by link). */
+export function drivePhotoUrl(link: string): string {
+  const id = /[?&]id=([\w-]{10,})/.exec(link)?.[1] ?? /\/d\/([\w-]{10,})/.exec(link)?.[1];
+  return id ? `https://drive.google.com/thumbnail?id=${id}&sz=w600` : "";
+}
+
+const toSlug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+/**
+ * Turns sheet rows into public profiles. A row is published only when it has a name, a recognised
+ * department or graduation year, and the "consent to publication" box ticked (unless requireConsent
+ * is off). A later submission replaces an earlier one for the same person.
+ */
+export function rowsToProfiles(rows: string[][], options: { requireConsent?: boolean } = {}): AlumnaProfile[] {
+  const { requireConsent = true } = options;
+  const header = (rows[0] ?? []).map((h) => h.trim().toLowerCase());
+  const index = (prefix: string) => header.findIndex((h) => h.startsWith(prefix));
+  const col = Object.fromEntries(Object.entries(COLUMNS).map(([k, p]) => [k, index(p)])) as Record<keyof typeof COLUMNS, number>;
+  const cell = (row: string[], key: keyof typeof COLUMNS) => (col[key] < 0 ? "" : (row[col[key]] ?? ""));
+
+  const byPerson = new Map<string, AlumnaProfile>();
+  for (const row of rows.slice(1)) {
+    const name = tidyName(cell(row, "first"), cell(row, "last"));
+    const department = normalizeDepartment(cell(row, "dept"));
+    const yearText = clean(cell(row, "year"));
+    const gradYear = /^(19|20)\d{2}$/.test(yearText) ? Number(yearText) : null;
+    if (name === "" || (department === "" && gradYear === null)) continue;
+    if (requireConsent && !/consent to publication/i.test(cell(row, "consent"))) continue;
+
+    const areaText = cell(row, "areas");
+    const country = clean(cell(row, "country"));
+    const experience = clean(cell(row, "experience"));
+    const links = (cell(row, "links").match(/https?:\/\/[^\s,;)]+/g) ?? [])
+      .map((u) => u.replace(/[.]+$/, ""))
+      .filter((u) => !u.includes("/public-profile/settings"));
+
+    byPerson.set(`${name.toLowerCase()}|${gradYear ?? ""}`, {
+      slug: "",
+      name,
+      department,
+      gradYear,
+      areas: AREAS.filter((a) => areaText.includes(a)),
+      jobTitle: clean(cell(row, "title")),
+      company: clean(cell(row, "org")),
+      photoUrl: drivePhotoUrl(cell(row, "photo")),
+      country: COUNTRIES[country.toLowerCase()] ?? country,
+      experience: experience === "" || /year/i.test(experience) ? experience : `${experience} years`,
+      degree: clean(cell(row, "degree")),
+      bio: cell(row, "bio").trim(),
+      achievements: cell(row, "achievements").trim(),
+      links: [...new Set(links)],
+    });
+  }
+
+  const used = new Set<string>();
+  return [...byPerson.values()].map((p) => {
+    let slug = toSlug(p.name) || "alumna";
+    if (used.has(slug) && p.gradYear !== null) slug = `${slug}-${p.gradYear}`;
+    for (let n = 2; used.has(slug); n++) slug = `${toSlug(p.name)}-${n}`;
+    used.add(slug);
+    return { ...p, slug };
+  });
+}

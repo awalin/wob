@@ -1,0 +1,142 @@
+import { useSuspenseQuery } from "@tanstack/react-query";
+import { createFileRoute, Link, stripSearchParams } from "@tanstack/react-router";
+import { z } from "zod";
+
+import { AlumnaCard } from "@/components/alumna-card";
+import { PageHero } from "@/components/site-chrome";
+import { LoadError, NotFound } from "@/components/route-states";
+import { alumnaeListQuery } from "@/lib/alumnae-queries";
+import { filterAlumnae, listDepartments, listYears, PAGE_SIZE, paginate } from "@/lib/alumnae";
+
+const defaults = { page: 1, year: 0, dept: "" };
+
+const searchSchema = z.object({
+  page: z.number().int().default(1).catch(1),
+  year: z.number().int().default(0).catch(0),
+  dept: z.string().default("").catch(""),
+});
+
+const description = "Browse all Women of BUET alumnae. Filter by graduation year or department.";
+
+export const Route = createFileRoute("/directory")({
+  validateSearch: searchSchema,
+  search: { middlewares: [stripSearchParams(defaults)] },
+  loader: ({ context }) => {
+    return context.queryClient.ensureQueryData(alumnaeListQuery()).then(() => undefined);
+  },
+  head: () => ({
+    meta: [
+      { title: "Directory — Women of BUET" },
+      { name: "description", content: description },
+      { property: "og:title", content: "Directory — Women of BUET" },
+      { property: "og:description", content: description },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
+  component: Directory,
+  errorComponent: LoadError,
+  notFoundComponent: NotFound,
+});
+
+const selectClass =
+  "w-full border-0 border-b-2 border-foreground/40 bg-transparent py-2 pr-8 text-base text-foreground focus:border-primary focus:outline-hidden sm:w-auto";
+
+function Directory() {
+  const { page, year, dept } = Route.useSearch();
+  const navigate = Route.useNavigate();
+  const { data: alumnae } = useSuspenseQuery(alumnaeListQuery());
+  const result = paginate(filterAlumnae(alumnae, { year, dept }), page);
+  const filtered = year !== 0 || dept !== "";
+
+  return (
+    <>
+      <PageHero title="Directory" />
+
+      <section className="bg-secondary/60">
+        <div className="mx-auto max-w-5xl px-5 py-10">
+          <p className="max-w-2xl font-serif text-lg leading-relaxed font-light">
+            Every alumna in our community, listed alphabetically. Select a profile to read her full story.
+          </p>
+          <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:gap-6">
+            <label className="flex flex-col text-sm text-muted-foreground">
+              Year of graduation
+              <select
+                className={selectClass}
+                value={year}
+                onChange={(e) => navigate({ to: ".", search: (prev) => ({ ...prev, year: Number(e.target.value), page: 1 }) })}
+              >
+                <option value={0}>All years</option>
+                {listYears(alumnae).map((y) => (
+                  <option key={y} value={y}>{y}</option>
+                ))}
+              </select>
+            </label>
+            <label className="flex flex-col text-sm text-muted-foreground">
+              Department
+              <select
+                className={selectClass}
+                value={dept}
+                onChange={(e) => navigate({ to: ".", search: (prev) => ({ ...prev, dept: e.target.value, page: 1 }) })}
+              >
+                <option value="">All departments</option>
+                {listDepartments(alumnae).map((d) => (
+                  <option key={d} value={d}>{d}</option>
+                ))}
+              </select>
+            </label>
+            {filtered ? (
+              <Link to="/directory" className="py-2 text-sm font-medium text-primary underline underline-offset-4">
+                Clear filters
+              </Link>
+            ) : null}
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-5xl px-5 py-10">
+        <p className="text-sm text-muted-foreground" aria-live="polite">
+          {result.total === 0
+            ? "No alumnae match these filters."
+            : `Showing ${(result.page - 1) * PAGE_SIZE + 1}–${(result.page - 1) * PAGE_SIZE + result.items.length} of ${result.total} alumnae`}
+        </p>
+        <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {result.items.map((a) => (
+            <AlumnaCard key={a.slug} alumna={a} />
+          ))}
+        </div>
+
+        {result.totalPages > 1 ? (
+          <nav aria-label="Pagination" className="mt-12 flex flex-wrap items-center justify-center gap-2">
+            <PageLink page={result.page - 1} disabled={result.page === 1} label="Previous" year={year} dept={dept} />
+            {Array.from({ length: result.totalPages }, (_, i) => i + 1).map((n) => (
+              <PageLink key={n} page={n} current={n === result.page} label={String(n)} ariaLabel={`Page ${n}`} year={year} dept={dept} />
+            ))}
+            <PageLink page={result.page + 1} disabled={result.page === result.totalPages} label="Next" year={year} dept={dept} />
+          </nav>
+        ) : null}
+      </section>
+    </>
+  );
+}
+
+function PageLink(props: {
+  page: number; label: string; year: number; dept: string;
+  ariaLabel?: string; current?: boolean; disabled?: boolean;
+}) {
+  const base = "inline-flex min-w-10 items-center justify-center rounded-md border px-3 py-2 text-sm font-medium";
+  if (props.disabled) {
+    return <span className={`${base} border-border text-muted-foreground/60`}>{props.label}</span>;
+  }
+  return (
+    <Link
+      to="/directory"
+      search={{ page: props.page, year: props.year, dept: props.dept }}
+      aria-label={props.ariaLabel ?? `${props.label} page`}
+      aria-current={props.current ? "page" : undefined}
+      className={`${base} ${props.current ? "border-primary bg-primary text-primary-foreground" : "border-border text-primary hover:bg-secondary"}`}
+    >
+      {props.label}
+    </Link>
+  );
+}
