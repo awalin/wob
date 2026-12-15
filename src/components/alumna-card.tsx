@@ -20,7 +20,7 @@ export function Portrait({ name, photoUrl, eager = false, className = "" }: { na
       {photoUrl && !failed ? (
         <img
           ref={img}
-          src={photoUrl}
+          src={photoUrl.startsWith("/") ? import.meta.env.BASE_URL + photoUrl.slice(1) : photoUrl}
           alt={`Portrait of ${name}`}
           loading={eager ? "eager" : "lazy"}
           referrerPolicy="no-referrer"

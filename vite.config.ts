@@ -11,6 +11,9 @@ import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
 import profiles from "./src/data/alumnae.json" with { type: "json" };
 
+// SITE_BASE=/wob/ builds for the github.io project address; unset (/) is for womenofbuet.com.
+const base = process.env["SITE_BASE"] ?? "/";
+
 // GitHub Pages is static: prerender every route, including one page per profile.
 const pages = [
   { path: "/" },
@@ -19,6 +22,7 @@ const pages = [
 ];
 
 export default defineConfig({
+  vite: { base },
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
