@@ -92,7 +92,7 @@ function WhoWeAre() {
           </p>
           <p className={p}>
             We welcome nominations, suggestions, additional information and corrections from the BUET community. Every
-            contribution helps us build a fuller picture of the remarkable women of BUET.
+            contribution helps us build a fuller picture of the remarkable women of BUET.  Because our profiles rely on community submissions, we warmly invite you to help expand and refine this growing legacy by sharing your biography or the biography of another BUET alumna. Please also invite your women colleagues and friends who studied at BUET to contribute. 
           </p>
           <p className="mt-6">
             <a
