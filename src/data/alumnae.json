@@ -20,6 +20,28 @@
     ]
   },
   {
+    "slug": "farhana-rashid",
+    "name": "Farhana Rashid",
+    "department": "Architecture",
+    "batch": 2003,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Social Impact & Community Development",
+      "Arts, Culture & Creative Practices"
+    ],
+    "jobTitle": "CEO",
+    "company": "Bhumijo",
+    "photoUrl": "/photos/farhana-rashid.jpg",
+    "country": "Bangladesh",
+    "experience": "5 -15 years",
+    "degree": "",
+    "bio": "Farhana Rashid is an established practitioner who has changed …",
+    "achievements": "Acumen Fellow",
+    "links": [
+      "https://bhumijo.com/aboutus/"
+    ]
+  },
+  {
     "slug": "nasima-bhuiyan",
     "name": "Nasima Bhuiyan",
     "department": "Civil Engineering",
@@ -170,6 +192,38 @@
     ]
   },
   {
+    "slug": "marina-tabassum",
+    "name": "Marina Tabassum",
+    "department": "Architecture",
+    "batch": 1987,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Academia, Research & Education",
+      "Science, Technology & Innovation",
+      "Social Impact & Community Development",
+      "Environment & Sustainability",
+      "Government & Public Service",
+      "Arts, Culture & Creative Practices",
+      "Corporate Leadership",
+      "Entrepreneurship & Business"
+    ],
+    "jobTitle": "Founder Marina Tabassum Architects",
+    "company": "Marina Tabassum Architects",
+    "photoUrl": "/photos/marina-tabassum.jpg",
+    "country": "Bangladesh",
+    "experience": "More than 30 years",
+    "degree": "",
+    "bio": "Marina Tabassum graduated in Architecture from BUET and co-founded the Dhaka-based practice URBANA in 1995. In 2005, she established Marina Tabassum Architects, where she serves as principal architect. Her landmark Bait Ur Rouf Mosque in Dhaka (2012) earned her first Aga Khan Award for Architecture in 2016. Other notable works include the Museum of Independence (2006), Panigram Eco Resort and Spa (2018), Khudi Bari in coastal Bangladesh (2020), and the 24th Serpentine Pavilion in Kensington Gardens, London (2025).\n\nAs of 2025, she is a Professor of Architectural Design for Climate Adaptation at Delft University of Technology (TU Delft), Netherlands. She previously held the Gehry Chair at the University of Toronto (2022–2023) and has taught at Harvard Graduate School of Design, the University of Texas, the Bengal Institute, and BRAC University. She chairs the Foundation for Architecture and Community Equity (F.A.C.E.) and the fair-trade organization Prokritee, and is a Fellow of the Royal Society of Arts (RSA).",
+    "achievements": "Won the Aga Khan Award for Architecture twice—in 2016 for the design of Bait-ur-Rouf Mosque in Dhaka, and again in 2025 for the design of Khudi Bari in various locations in Bangladesh. She was the first South Asian to receive the \"Lisbon Triennale Lifetime Achievement Award\" (2022). She was named on Time magazine's list of the 100 Most Influential People of 2024. In 2026, she was awarded with the Ekushe Padak, for her special contribution to architecture.",
+    "links": [
+      "https://marinatabassumarchitects.com/",
+      "https://www.architecturalrecord.com/articles/11935-big-zaha-hadid-architects-among-2016-aga-khan-award-recipients",
+      "https://www.serpentinegalleries.org/whats-on/serpentine-pavilion-2025-by-marina-tabassum/",
+      "https://en.prothomalo.com/bangladesh/8wrat09ap0",
+      "https://www.archdaily.com/986920/marina-tabassum-is-the-winner-of-the-lisbon-triennale-lifetime-achievement-award"
+    ]
+  },
+  {
     "slug": "awalin-sopan",
     "name": "Awalin Sopan",
     "department": "Computer Science & Engineering",
@@ -192,6 +246,51 @@
       "https://www.linkedin.com/in/awalinsopan/",
       "https://scholar.google.com/citations?user=lVYmUdEAAAAJ&hl=en",
       "https://www.humansofpublicservice.org/story/awalin-nabila-sopan"
+    ]
+  },
+  {
+    "slug": "homaira-bonny-khatun",
+    "name": "Homaira Bonny Khatun",
+    "department": "Architecture",
+    "batch": 1977,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Social Impact & Community Development",
+      "Arts, Culture & Creative Practices",
+      "Entrepreneurship & Business"
+    ],
+    "jobTitle": "Founder, Arts and Thoughts Studio",
+    "company": "Kling-Lindquist Partnership, Philadelphia",
+    "photoUrl": "/photos/homaira-bonny-khatun.jpg",
+    "country": "United States",
+    "experience": "More than 30 years",
+    "degree": "",
+    "bio": "After working as an architect for many years in Philadelphia, Homaira Bonny Khatun moved with her family to West Virginia and earned a Bachelor's degree in Fine Arts from the University of Charleston. Rather than building a large private residence, she independently built a commercial building for the community in 2010 and established an art teaching school in 2011. Through her school—now in its 16th year—she has shared Bangladeshi culture with her students, earned widespread respect in her town, and been featured on West Virginia's tourism list. She takes pride in building a vibrant community around her studio and teachings. She has also delivered lectures arranged by WAEPA Bangladesh (Women Architects, Engineers & Planners Association) and at Dhaka University's Department of Art in 2024.",
+    "achievements": "",
+    "links": [
+      "https://www.facebook.com/artsandthoughtsstudio"
+    ]
+  },
+  {
+    "slug": "shamim-ara-begum",
+    "name": "Shamim Ara Begum",
+    "department": "Civil Engineering",
+    "batch": 1992,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Academia, Research & Education",
+      "Social Impact & Community Development"
+    ],
+    "jobTitle": "Interim Department Head, Department of Chemical Engineering, Tuskegee University",
+    "company": "Tuskegee University",
+    "photoUrl": "",
+    "country": "United States",
+    "experience": "16 - 30 years",
+    "degree": "",
+    "bio": "Dr. Shamim Ara Begum is an Associate Professor and Interim Department Head of Chemical Engineering at Tuskegee University. She earned her B.Sc. and M.E. in Civil and Environmental Engineering from BUET, an M.Sc. in Sanitary Engineering from UNESCO-IHE in the Netherlands, and a Ph.D. from the University of Nevada, Las Vegas. A licensed Professional Engineer (P.E.), she bridges academic research with practical engineering.\n\nHer research in water and wastewater treatment—particularly using biochar to remove pollutants like phosphorus, chloride, and heavy metals—addresses critical global environmental and health challenges. At Tuskegee, she mentors undergraduate and graduate researchers, advises the Omega Chi Epsilon Honor Society, and serves on major university committees, including the Judicial System and Student Code of Conduct Review Committee. She also reviews for leading scientific journals and serves as a panelist for national fellowships such as the NSF-GRFP.\n\nDeeply committed to community outreach, she is a cherished mentor within the Bangladeshi community around Tuskegee and received the 2024 Faculty Performance Award for Engagement and Outreach.",
+    "achievements": "Awards & Recognitions\nFaculty Performance Award for Engagement and Outreach, College of Engineering, Tuskegee University, 2023–2024 — This directly recognizes her community engagement work.\n\nFaculty Performance Award for Service, College of Engineering, Tuskegee University, 2014–2015.\n\nCarollo Engineers Graduate Scholarship, 2008.\n\nNevada Power Fellowship, 2006–2007.\n\nGraduate and Professional Student Association (GPSA) Grant, UNLV, 2005, 2007, and 2008.\n\nGraduate Research Training (GREAT) Assistantship, 2005.\n\nFellowship of the Netherlands Fellowship Programme (NFP), 2001–2003 — funded her M.Sc. in the Netherlands.\n\nSignificant Professional Achievements\nLicensed Professional Engineer (P.E.), Alabama (License No. 33963-E) — a notable credential demonstrating engineering competence.\n\nInterim Department Head, Department of Chemical Engineering, Tuskegee University (June 2022–present).\n\nCo-Director, MS and PhD programs in Agricultural and Environmental Sciences Engineering (June 2022–present).\n\nChair, Faculty Hiring Committee, Chemical Engineering Department; Chair, COE Grading Review Committee; Member, College of Engineering Personnel Committee (Tenure & Promotion).\n\nPanel Member for national fellowship and grant programs: NSF proposals (2016), DoD SMART Fellowship (2017), NSF-GRFP Fellowship (2018, 2019, 2020, 2022, 2023), and DoD NDSEG Fellowship (2019, 2022).\n\nReviewer for numerous refereed journals, including Chemosphere, Journal of Hazardous Material, Water Science and Technology, and Applied Microbiology and Biotechnology.\n\nPublished extensively in peer-reviewed journals and a book chapter on sugarcane fiber for engineering applications (2017).\n\nThesis advisor for multiple graduate students, including exchange students from Burkina Faso and Sweden, and undergraduate research trainees.",
+    "links": [
+      "https://www.tuskegee.edu/academics/colleges-schools/coe/chemical-engineering/chemical-engineering.html"
     ]
   },
   {
@@ -295,6 +394,28 @@
     "bio": "Umme Faria Rahim's journey is one of perseverance and resilience. After taking nearly ten years to complete her B.Sc. in Civil Engineering, she worked full time for seven years while earning an MBA in Finance with distinction and securing a government banking position at Janata Bank PLC. She later earned admission and a scholarship for graduate study, completing an M.Sc. with distinction, presenting at two conferences, and co-authoring two research papers. She hopes her story encourages fellow BUET students who feel lost to stay determined and get back on track.",
     "achievements": "",
     "links": []
+  },
+  {
+    "slug": "rachana-maitra",
+    "name": "Rachana Maitra",
+    "department": "Electrical & Electronic Engineering",
+    "batch": 1986,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Science, Technology & Innovation",
+      "Social Impact & Community Development"
+    ],
+    "jobTitle": "Sr Principal Engineer",
+    "company": "Marvell",
+    "photoUrl": "",
+    "country": "United States",
+    "experience": "16 - 30 years",
+    "degree": "",
+    "bio": "Rachana Sen Maitra currently works as a Senior Principal Engineer at Marvell. Balancing family and academics early in her career, she had her first child during the final exams of her third MS semester. She began her career in the semiconductor industry in 1999 at Intel before transitioning to Marvell in 2006. Beyond her engineering career, she volunteers in hospice care and teaches Bengali songs at a Bangla school for US-born children, demonstrating remarkable empathy, kindness, and humility.",
+    "achievements": "",
+    "links": [
+      "https://www.linkedin.com/in/rachana-maitra-97b420108"
+    ]
   },
   {
     "slug": "tania-sharmin",
@@ -509,6 +630,60 @@
     ]
   },
   {
+    "slug": "sumaiya-nazeen",
+    "name": "Sumaiya Nazeen",
+    "department": "Computer Science & Engineering",
+    "batch": 2005,
+    "areas": [
+      "Academia, Research & Education",
+      "Science, Technology & Innovation"
+    ],
+    "jobTitle": "Postdoctoral Research Fellow",
+    "company": "Department of Biomedical Informatics, Harvard Medical School",
+    "photoUrl": "",
+    "country": "United States",
+    "experience": "5 -15 years",
+    "degree": "PhD",
+    "bio": "Dr. Sumaiya Nazeen is a computational biologist whose research bridges computer science and genomic medicine. She earned her B.Sc. in Computer Science and Engineering from BUET, graduating summa cum laude at the top of her class. After serving as a lecturer at BUET, she moved to the United States to pursue graduate studies at the Massachusetts Institute of Technology (MIT), earning her S.M. (2014) and Ph.D. (2019) in Computer Science under Professor Bonnie Berger. Currently, Dr. Nazeen holds a joint appointment as a Postdoctoral Research Fellow at Harvard Medical School and Brigham and Women’s Hospital, working across the laboratories of Professors Shamil Sunyaev and Vikram Khurana, and is a remote associate member of the Broad Institute of MIT and Harvard. Her work develops advanced statistical and AI models to uncover the genetic drivers of complex neurodegenerative and systemic diseases.",
+    "achievements": "• International Fulbright Science & Technology Fellowship (2012): Selected as a prestigious global recipient to fund doctoral research in the United States.\n• MIT Ludwig Center for Molecular Oncology Graduate Fellowship (2015): Awarded for excellence and innovation in computational biology research during her Ph.D. at MIT.\n• Academic Excellence at BUET: Graduated summa cum laude (first in her class) and received the Prime Minister’s Gold Medal, the Chancellor’s Award, the Departmental Gold Medal, and the University Merit Scholarship in every semester.\n• Pioneering Computational Genomics & AI Research: Developed novel statistical frameworks and graph-based AI tools—including network-based rare variant burden analysis methods—to identify high-risk genes, biomarkers, and therapeutic targets for Parkinson’s disease, Lewy body pathologies, Alzheimer’s disease, autism, and thoracic aortic disease.",
+    "links": [
+      "https://www.linkedin.com/in/snazeen",
+      "https://dbmi.hms.harvard.edu/people/sumaiya-nazeen",
+      "https://icgd.bwh.harvard.edu/team/sumaiya-nazeen",
+      "https://scholar.google.com/citations?user=wnbq7iUAAAAJ&hl=en",
+      "https://orcid.org/0000-0002-6313-6357",
+      "https://elifesciences.org/articles/74970v1",
+      "https://www.youtube.com/watch?v=KO-6M5lXTlI",
+      "https://www.facebook.com/TheBangladeshiPerspective/videos/interview-68-dr-sumaiya-nazeen-postdoctoral-research-fellow-at-the-brigham-and-w/770274257116253/"
+    ]
+  },
+  {
+    "slug": "priyam-biswas",
+    "name": "Priyam Biswas",
+    "department": "Computer Science & Engineering",
+    "batch": 2005,
+    "areas": [
+      "Academia, Research & Education",
+      "Science, Technology & Innovation"
+    ],
+    "jobTitle": "Staff Offensive Security Research Scientist",
+    "company": "Intel Corporation",
+    "photoUrl": "",
+    "country": "United States",
+    "experience": "5 -15 years",
+    "degree": "PhD",
+    "bio": "Dr. Priyam Biswas is a Staff Offensive Security Research Scientist at Intel Corporation, where she pioneers the integration of generative AI into hardware and firmware security assurance. Her work focuses on automating vulnerability discovery and uncovering hidden security gaps within complex technical specifications. She earned her B.Sc. in Computer Science and Engineering from BUET and served as a university lecturer at CUET before moving to the United States to pursue graduate studies. She earned her Ph.D. in Computer Science from Purdue University, specializing in compiler-based defenses, binary analysis, and applied cryptography. Beyond her technical research, she actively advances diversity and mentorship in cybersecurity through leadership roles with Women in CyberSecurity (WiCyS), the National Science Foundation (NSF), and the Intel–Princeton undergraduate research program.",
+    "achievements": "• Pioneering AI-Driven Security Assurance: At Intel’s INT31 research team, she leads cutting-edge work using large language models and generative AI to automate specification mining and scale hardware security assurance, sharing her findings at major venues such as IEEE VTS (2026) and HOST (2025).\n• High-Impact Cybersecurity Publications: Co-authored widely cited, peer-reviewed research in top-tier security conferences—including USENIX Security, ACM CCS, ACSAC, and ACM CODASPY—developing practical compiler defenses (such as HexType and HexVASAN) and cryptographic binary analysis techniques.\n• Industry & Academic Leadership: Serves as Program Committee Co-Lead for Women in CyberSecurity (WiCyS) and sits on program committees for premier security conferences including USENIX Security, ACSAC, and the NDSS LAST-X Workshop.\n• Research Mentorship & Grant Review: Contributes to the broader scientific community as a National Science Foundation (NSF) review panelist and a core mentor for the Intel–Princeton Research Experience for Undergraduates (REU) program.",
+    "links": [
+      "https://www.linkedin.com/in/priyam-biswas",
+      "https://beduin23.github.io/",
+      "https://scholar.google.com/citations?user=NXAbDx4AAAAJ&hl=en",
+      "https://github.com/beduin23",
+      "https://www.intel.com/content/www/us/en/security/security-practices/blogs/how-ai-automates-security-gap-detection.html",
+      "https://www.intel.com/content/www/us/en/security/security-practices/blogs/early-exposure.html"
+    ]
+  },
+  {
     "slug": "nazia-tasmin",
     "name": "Nazia Tasmin",
     "department": "Civil Engineering",
@@ -546,6 +721,26 @@
     "bio": "Dr. Shahida Begum is a Professor in the Department of Mechanical Engineering at the Military Institute of Science and Technology (MIST). She earned her bachelor’s degree in Chemical Engineering from Bangladesh University of Engineering and Technology (BUET) in 1989 and completed her PhD at Dublin City University, Ireland, in 1996. Prior to joining MIST, Dr. Begum built an extensive international academic career, holding faculty positions in Malaysia from 2004 to 2018 and in Australia from 2018 to 2022. Her research spans advanced materials, with specialized expertise in electro-ceramics, polymers, and composite materials. A dedicated mentor, she supervised two PhD and nine MSc graduates during her tenure in Malaysia and currently advises nine Master’s students at MIST. Her current research focuses on energy storage devices and graphene in mechanical engineering applications. Her prolific research output includes over 60 articles in reputed peer-reviewed journals alongside numerous international conference proceedings.",
     "achievements": "Best paper publication award and research grant in Malaysia",
     "links": []
+  },
+  {
+    "slug": "nusrat-sultana",
+    "name": "Nusrat Sultana",
+    "department": "Computer Science & Engineering",
+    "batch": 2005,
+    "areas": [
+      "Science, Technology & Innovation"
+    ],
+    "jobTitle": "Staff Software Engineer",
+    "company": "Commonwealth Bank",
+    "photoUrl": "",
+    "country": "Australia",
+    "experience": "5 -15 years",
+    "degree": "Masters",
+    "bio": "Nusrat Sultana is a Sydney-based Staff Software Engineer and solutions architect at the Commonwealth Bank, where she leads the design and implementation of multi-agent AI systems within the Payments AI Center of Excellence. She specializes in enterprise cloud architecture, Java, Node.js, TypeScript, AWS, and generative AI platforms including AWS Bedrock.\n\nNusrat earned both her B.Sc. and M.Sc. in Computer Science and Engineering from BUET before relocating to Australia with her family and becoming an Australian citizen in 2021. Over more than a decade in Sydney's technology sector, she has held progressively senior roles across fintech and enterprise software. She began her Australian career as a Lead Software Engineer at Sandstone Technology, then spent six years at Atlassian contributing to the Forge developer ecosystem as a Software Engineer and Senior Software Engineer. In 2025, she joined the Commonwealth Bank in the Home Buying division before advancing to Staff Software Engineer in 2026. Outside of work, she is a devoted parent of two.",
+    "achievements": "• FY26 Quarterly Excellence Award Nomination for Breakthrough Outcomes – Commonwealth Bank (August 2026)\n• FY25 Quarterly Excellence Award Nomination for Breakthrough Outcomes – Commonwealth Bank (August 2025)",
+    "links": [
+      "https://au.linkedin.com/in/nusratsultana"
+    ]
   },
   {
     "slug": "sarah-shehnaz-bipasha",
@@ -614,6 +809,28 @@
       "https://sl.bing.net/jxm1EPA8NtQ",
       "https://sl.bing.net/khzdh42cL9w"
     ]
+  },
+  {
+    "slug": "armana-huq",
+    "name": "Armana Huq",
+    "department": "Civil Engineering",
+    "batch": 2000,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Academia, Research & Education",
+      "Science, Technology & Innovation",
+      "Social Impact & Community Development",
+      "Government & Public Service"
+    ],
+    "jobTitle": "Assistant Professor, ARI, BUET",
+    "company": "BUET",
+    "photoUrl": "/photos/armana-huq.jpg",
+    "country": "Bangladesh",
+    "experience": "16 - 30 years",
+    "degree": "Phd",
+    "bio": "Dr. Armana Sabiha Huq is an Assistant Professor at the Accident Research Institute (ARI), Bangladesh University of Engineering and Technology (BUET), Dhaka, serving since 2007. She earned her Ph.D. in Civil and Transportation Engineering from Florida International University (FIU), USA, and her B.Sc. and M.Sc. in Civil Engineering from BUET. Her expertise includes transportation safety, Intelligent Transportation Systems (ITS), road safety analysis, and crash prevention.\n\nDr. Huq has received national and international honors, including the BUET Annual Technical Scholarship (2000–2009), the 2007 ISSOT Best Paper Award, and first place in Bangladesh's 2017 UNDP Smart City Campaign. Internationally, she won first-place awards at the 2018 Annual University Transportation Center Conference for the Southeastern Region and the 2019 Florida Puerto Rico Institute of Transportation Engineers Research Competition. She was named a National Lifesavers Traffic Safety Scholar in 2019 and received FIU's Outstanding Student Life Presidential Award in 2020.\n\nA licensed Road Safety Professional (RSP), Dr. Huq champions women's empowerment, engineering education, mentorship, and safer transportation systems.\n\nBeyond her achievements, she embodies resilience, perseverance, and determination. Hardworking, empathetic, and purpose-driven, she meets challenges with confidence and a never-give-up attitude. Unafraid to start from zero, she is ready to rebuild, learn, and rise stronger. Her journey reflects the courage to begin again, the strength to overcome obstacles, and the compassion to make a lasting difference. Through her example, she inspires others to believe in themselves, pursue excellence, and turn setbacks into opportunities for growth.",
+    "achievements": "2000–2009 Annual Technical Scholarship Bangladesh University of Engineering and Technology (BUET)\n2007 Best Paper Award – International Student Seminar on Transport Research Symposium (ISSOT) ISSOT\n2013–2014 Commonwealth Scholarship Nomination for Ph.D. Studies in the UK University Grants Commission (UGC), Bangladesh\n2013 Women's Achievement Award – Academic Leaders, Graduate Student Track Florida International University (FIU)\n2017 1st Place – Smart City Campaign United Nations Development Programme (UNDP), Bangladesh\n\nHer international recognitions include first-place awards at the 2018 Annual University Transportation Center Conference for the Southeastern Region and the 2019 Florida Puerto Rico Institute of Transportation Engineers (ITE) Research Competition. She was also named a National Lifesavers Traffic Safety Scholar in 2019 and received the FIU Outstanding Student Life Presidential Award in 2020, alongside recognition for excellence in civic engagement and leadership.\nDr. Huq is also a licensed Road Safety Professional (RSP).",
+    "links": []
   },
   {
     "slug": "nabila-shamim",
@@ -858,7 +1075,7 @@
     "country": "United States",
     "experience": "5 -15 years",
     "degree": "Bachelors",
-    "bio": "Bio:\n\nI am Taslima Akter, from BUET URP Batch 2007.\n\nTo be very honest, I struggled when I first started my undergraduate journey. I wasn't enjoying what I was studying, and I had no idea where my career was headed. Then, in my third year, I walked into my first transportation course, and something changed. Suman Sir made the subject so interesting that, for the first time, I felt I had found something that truly matched my interests. I will always be grateful to him for that spark.\n\nAfter graduating in 2013, I joined BRAC University as a Lecturer and Research Assistant. There, I was lucky to be mentored by Ainun Nishat Sir, who encouraged me to dream bigger and pursue a PhD abroad. I was determined to make it happen, but only with a full scholarship, because otherwise, studying abroad simply wasn't possible for me. I also couldn't have done it without my husband, who has always encouraged me to follow my interests. He had a promising engineering career in Bangladesh, yet he left it behind to support my dream and moved to the USA with me.\n\nIn 2015, I arrived at the University of Toledo. Here, another BUET alumnus, Bhuiyan Alam Sir, became my master's thesis advisor and introduced me to Intelligent Transportation Systems (ITS). I was fascinated right away, and I knew this was what I wanted to pursue further. A year later, I secured a fully funded PhD position in Civil Engineering at the University of Arkansas.\n\nI'll admit that switching from Urban and Regional Planning to Civil Engineering was intimidating. But my PhD supervisor, Dr. Sarah Hernandez, guided me every step of the way. She pushed me to attend conferences and workshops, meet people, and put my work out there. Slowly, my confidence grew, and so did the recognition. I earned five academic awards, including four Best Student Paper Awards and the Academic Prowess Award.\n\nBefore I had even graduated, I received a postdoctoral offer from Argonne National Laboratory, which felt like a dream. Then COVID-19 hit, and I found myself rethinking what I wanted my life to look like. I chose an industry career that offered permanent remote work, and in 2020 I joined CPCS as a Spatial Data Scientist. Today, I am a Principal Consultant there.\n\nWhat I love most about my work is that every project feels like a new puzzle. One day I am digging through millions of truck GPS records to find out where truckers struggle to find parking, or how reliable travel times really are on a highway. Another day I am forecasting truck traffic to help Virginia shape its tolling strategy. On the Lower Snake River in Washington, I am building a model of how grain and other goods move by truck, train, and barge, and asking what would happen to those flows if the dams were replaced. I have built freight models for California, led a highway cost study for Wyoming that looks ahead to electric vehicles, and contributed to the Texas-Mexico Border Transportation Master Plan. My work has even taken me beyond the USA, to toll roads in Gabon and Nigeria, a national transport master plan for Botswana, and the movement of dangerous goods in British Columbia. Through all of it, I get to keep doing what I fell in love with as a student: ITS, big data, and transportation modeling, now applied to real-world problems.\n\nJust as importantly, my job gives me the flexibility to grow my career while raising my family, something I deeply value.\n\nI still have a long way to go, and I am still learning every day. But if there is one thing I want my juniors to hear, especially those who feel they are in the wrong discipline or are scared to take a different path, it is this: it is never too late to discover your passion, change direction, and chase what truly interests you. Don't let the fear of starting over hold you back. You go, girl!\n\n3rd Person Brief Story:\n\nTaslima Akter (BUET URP Batch 2007) didn't love her undergraduate studies at first. She felt lost until her third year, when Suman Sir's transportation course sparked a passion that would shape her career.\n\nAfter graduating in 2013, she joined BRAC University as a Lecturer and Research Assistant. Her mentor, Ainun Nishat Sir, encouraged her to dream bigger and pursue a PhD abroad, but only a full scholarship could make that possible. Her husband gave up a promising engineering career in Bangladesh to support her dream and move to the USA with her.\n\nAt the University of Toledo, BUET alumnus Bhuiyan Alam Sir introduced her to Intelligent Transportation Systems. In 2016, she won a fully funded PhD position in Civil Engineering at the University of Arkansas. Switching from planning felt intimidating, but with Dr. Sarah Hernandez's guidance, she earned five academic awards, including four Best Student Paper Awards. Before she even graduated, she also received a postdoctoral offer from Argonne National Laboratory.\n\nWhen COVID-19 hit, she chose a remote industry career and joined CPCS in 2020. Today, as a Principal Consultant, she turns millions of truck GPS records into answers about parking shortages and travel reliability. She models how goods move by truck, train, and barge along the Lower Snake River, and she forecasts traffic for toll roads from Virginia to Gabon and Nigeria. The flexible role also lets her raise her family.\n\nHer message to juniors who feel they are in the wrong field: it is never too late to find your passion and change direction. You go, girl!",
+    "bio": "When Taslima Akter (BUET URP 2007) first walked through the gates of BUET, she was confident, bold, and ambitious, like so many BUETians. But as classes went on, that confidence began to fade. Her department was full of possibilities, yet she had not found her own passion in it. She struggled, doubted herself, and often wondered whether she was on the right path.\n\nThen came her first transportation class, and something clicked. For the first time, a subject felt like more than a requirement. It felt like where her curiosity belonged. She began to dream of becoming a research scientist.\n\nAfter graduation, she earned a PhD scholarship in Civil Engineering at the University of Arkansas, where she focused her research on Intelligent Transportation Systems. Stepping into a new field felt intimidating, but she found wonderful mentors who encouraged her to believe in her work, present her research at conferences, and connect with fellow researchers. Her confidence grew, along with her achievements and academic awards. Even before graduating, she secured a postdoctoral position at Argonne National Laboratory, a dream come true.\n\nBut life had other plans. When COVID-19 reshaped the working world, she chose an industry career at CPCS Transcom Inc., with the flexibility of permanent remote work. Today, as a Principal Consultant, she solves transportation puzzles around the world. She analyzes millions of truck GPS records, forecasts freight traffic for tolling, estimates truck parking demand, develops traffic models to understand how goods move, and evaluates electric vehicle adoption. Through it all, she continues doing what first captured her imagination. Alongside a demanding international career, she is also raising her beautiful family, finding room to grow in both worlds.\n\nShe still believes it is never too late to discover your passion. Sometimes the most rewarding journey begins when you dare to take a different road.",
     "achievements": "- 2025 – DEEP Service Award, CPCS Transcom Inc. – Recognized for reliability, team spirit, and analytical excellence.\n- 2022 – DEEPR Award, CPCS Transcom Inc. – Recognized for reliability and pragmatic approach.\n- 2019 – Special Acknowledgement Award, Transportation Research Board (TRB) – Freight Assistance Grant Paper Winner.\n- 2018 – Midwestern District Student Paper Award, Institute of Transportation Engineers (ITE).\n- 2018 – Thomas J. Seburn Student Paper Award, Missouri Valley Section of the Institute of Transportation Engineers (MOVITE).\n- 2018 – AASHTO GIS-T Student Paper Award, GIS for Transportation Symposium, American Association of State Highway and Transportation Officials (AASHTO).\n- 2018 – Academic Prowess Award, Associated Student Government Graduate Student Congress, University of Arkansas.",
     "links": [
       "https://www.linkedin.com/in/taslima-akter-24320048/"
@@ -1205,6 +1422,32 @@
     ]
   },
   {
+    "slug": "homaira-zaman",
+    "name": "Homaira Zaman",
+    "department": "Architecture",
+    "batch": 1979,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Academia, Research & Education",
+      "Social Impact & Community Development",
+      "Arts, Culture & Creative Practices",
+      "Other"
+    ],
+    "jobTitle": "Retired voluntarily",
+    "company": "",
+    "photoUrl": "",
+    "country": "Bangladesh",
+    "experience": "More than 30 years",
+    "degree": "Bachelors",
+    "bio": "After completing her BArch program from BUET in 1986, she started her career working as a junior architect at Khadem Ali Associates Ltd. till October 1991.  In 1992 she started her own practice as a partner architect in Environmates: Studio of Architecture till 2014, this brought her few awards to mention. \nFrom 2004 to 2014, she as one of the founding members of Urban Study Group, campaigned for the preservation of “Shakhari Bazaar” the oldest neighborhood of Puran Dhaka. This campaign grew with time and evolved into “Save Puran Dhaka” for which she worked as the Coordinator.  As a coordinator she was involved in community engagement programs, awareness programs for school kids, heritage walks and documentation of the historic properties etc.  For her activism she had participated in the International Visitors Leadership Program (IVLP) in 2011. \nFrom 2016 to 2018 she has worked as a Senior Architect for J.A. Architects Ltd.\nIn 2018 she joined the Department of Architecture, Bangladesh University as a Sr. Lecturer and had been carrying the responsibility of the Acting Head of the Department from October 2019 to February 2022 when she had resigned from her post.\nThen she was engaged as the research coordinator with Bengal Institute for Architecture, Landscape and Settlements for the Muzharul Islam Documentation Project for a year from November 2022 to October 2023 Which had been selectively published as a folio. The main book publication is under process..\nBesides her interest in preservation, place making and community engagements she enjoys travelling, cycling and music. From 2023 she joined cycling groups and had been travelling around the country on bike packing trips. Cycling had encouraged her to run long runs and from 2025 she has been got many awards in her age group category. Actually most of the time she is the oldest female runner on the track.",
+    "achievements": "IVLP 2011, hosted by State Department of USA 2011:\n*Participated in International Visitors Leadership Program 2011 on Cultural Preservation\nIAB Design Award 2002, hosted by Institute of Architects Bangladesh 2002 :\n* Won for “Renovation of the Head office of Syngenta Bangladesh and Foundation School”\n3rd Prize, Ministry of Housing and Public Works Bangladesh 1993:\n* Won Open Competition for the Design of the Memorial for the Martyred Intellectuals at Rayer Bazaar, Dhaka\n\nOfficial Volunteer 2026, BDCylists, Bangladesh\n\nLong Run Awards\n* 5 km, Champion, Age Category 50+, Gaurdian Life  Hossainpur Half Marathon 2025\n* 10 km, Champion, Age Category 60+, Northern Half Marathon, Saidpur\n* 7.5 km, 1st Runner Up, Age Category 50+, FinFest 2025 Run, JahangirNagar University\n*10 km, 2nd Runner Up, Age Category 50+, DURC 10K 2026, Dhaka University\n*10 km, 2nd Runner Up,Female Category (General), Champion, Age Category 50+, ShamsherNagar Tea Trail 2026, MouloviBazaar",
+    "links": [
+      "http://epaper.bonikbarta.net/2371737/Bonik-Barta/Bonik-Barta#page/24/1",
+      "http://archive.thedailystar.net/magazine/2006/04/03/cover.htm",
+      "http://www.voabangla.com/content/a-16-2007-11-13-voa6-94407654/1392799.html"
+    ]
+  },
+  {
     "slug": "samira-sultana",
     "name": "Samira Sultana",
     "department": "Civil Engineering",
@@ -1263,6 +1506,31 @@
     "achievements": "During her master’s studies at the Asian Institute of Technology, Dr. Munira received the prestigious Professor Lal Chand Wadhwa Memorial Prize for the most outstanding academic performance in Transportation Engineering and the Hiromichi Seya Prize for the most outstanding academic performance among female graduates.\n\nDuring her doctoral studies at Texas A&M University, Dr. Munira received numerous prestigious awards and recognitions, including the Andy Mullins Transportation Planning Fellowship, Keese-Wootan Fellowship, WTS Houston Helen M. Overly Memorial Scholarship, and Traffic Safety Scholars recognition (2018–2020). She was also a winner of the 2017 Transportation Research Board (TRB) Transportation Data Analytics Contest.",
     "links": [
       "https://www.linkedin.com/in/silvysirajummunira/"
+    ]
+  },
+  {
+    "slug": "kheleda-ahsan",
+    "name": "Kheleda Ahsan",
+    "department": "Water Resources Engineering",
+    "batch": null,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Government & Public Service"
+    ],
+    "jobTitle": "Chief Engineer, DPHE (Department of Public Health engineering) (Retd.)",
+    "company": "",
+    "photoUrl": "",
+    "country": "",
+    "experience": "More than 30 years",
+    "degree": "Bachelors",
+    "bio": "Breaking Barriers, Building a Nation, Inspiring Generations\nEngr. Begum Khaleda Ahsan is a trailblazer in Bangladesh's engineering history, whose remarkable journey demonstrates that determination, professional excellence, and quiet resilience can redefine what is possible for women.\nGraduating in Civil Engineering from BUET in 1979, she began her career at the Department of Public Health Engineering (DPHE) that same year. During her service she served in various responsible positions as an executive engineer, Superintending engineer, Additional chief engineer with exceptional managerial capability. Over a distinguished 36-year career, she progressed through successive engineering and leadership positions, ultimately making history in June 2014 as the first woman to become Chief Engineer of a government department/Directorate in Bangladesh. \nHer professional contributions focused on public health engineering, water supply, sanitation, and infrastructure development, helping advance essential services that improve people's everyday lives. Her leadership was recognized for technical competence, managerial excellence, and commitment to public service. She attended a no of seminar/workshops in home & abroad and was actively involved in IEB activities for the development of engineering profession.\nYet her journey extends beyond professional milestones. As a mother, she once relinquished an opportunity for higher education abroad to prioritize her young daughter's emotional well-being. Rather than allowing that sacrifice to define her limitations, she continued building an extraordinary career while encouraging her daughter to pursue opportunities without hesitation.\nHer influence has transcended generations, inspiring her daughter to establish her own career in technology and engineering in BUET later. \nThrough her professional achievements, community engagement, and enduring commitment to empowering women, Khaleda Ahsan represents the spirit of BUET: an engineer who built more than infrastructure; she helped build possibilities for generations of women to come.",
+    "achievements": "Professional Milestone\nBangladesh's first female Chief Engineer of a government department: Appointed Chief Engineer of the Department of Public Health Engineering (DPHE) on June 30, 2014, breaking a longstanding barrier in Bangladesh's public-sector engineering leadership.\n36 years of distinguished public service (1979–2015): Progressed from Assistant Engineer to senior leadership positions, including Executive Engineer, Superintending Engineer, Additional Chief Engineer, and Chief Engineer.\nLeadership in public health infrastructure: Contributed to the development and management of water supply, sanitation, and public health engineering initiatives across Bangladesh.\n\nAwards and Professional Recognition\nRotary Award of Honour for Vocational Excellence: Recognized by the Rotary Club of Dhaka South for distinguished professional contributions and lifelong dedication to engineering and public health development.\nRecognition in national and professional publications: Her historic appointment was featured in national newspapers and the American Society of Civil Engineers (ASCE) Bangladesh International Section newsletter (April–June 2015), acknowledging her pioneering achievement.\nProfessional engagement: Actively participated in Institution of Engineers, Bangladesh (IEB) activities, professional seminars, workshops, and international knowledge-sharing initiatives.\n\nContributions to Women's Empowerment and Society\nRecognized for her contributions to advancing women's participation and leadership in engineering, including recognition at a WAEPA(Women Architects, Engineers, Planners Association) Award 2016\nParticipated in initiatives promoting women in STEM, professional development, and gender equality.\n\nHer most enduring achievement: Beyond becoming the first woman to lead a government engineering department, she demonstrated that women can achieve professional excellence, serve society, raise families, and inspire the next generation without being confined by traditional expectations.",
+    "links": [
+      "https://dailynewnation.com/news/26232",
+      "https://esdo.org/environmental-health-2/",
+      "https://newsletter.ieeer10.org/home_april2021/ieee-wie-bangladesh/",
+      "https://today.thefinancialexpress.com.bd/metro-news/97pc-people-brought-under-sanitation-coverage",
+      "https://www.thedailystar.net/easy-access-must-for-sustainable-dev-51807"
     ]
   },
   {
@@ -1794,6 +2062,32 @@
     "links": []
   },
   {
+    "slug": "umme-kulsum-navera",
+    "name": "Umme Kulsum Navera",
+    "department": "Water Resources Engineering",
+    "batch": 1985,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Academia, Research & Education",
+      "Science, Technology & Innovation",
+      "Social Impact & Community Development",
+      "Environment & Sustainability",
+      "Government & Public Service",
+      "Corporate Leadership"
+    ],
+    "jobTitle": "Professor, Department of Water Resources Engineering, Bangladesh University of Engineering and Technology (BUET), Dhaka, Bangladesh.",
+    "company": "Department of Water Resources Engineering, Bangladesh University of Engineering and Technology (BUET), Dhaka, Bangladesh.",
+    "photoUrl": "",
+    "country": "Deceased",
+    "experience": "More than 30 years",
+    "degree": "PhD",
+    "bio": "Professor Umme Kulsum Navera was an accomplished academic and researcher whose contributions to water resources engineering have helped advance understanding of Bangladesh's complex coastal and riverine environments. A Professor in the Department of Water Resources Engineering at Bangladesh University of Engineering and Technology (BUET), she pursued advanced studies internationally, earning a master's degree in Riverine and Coastal Engineering from the Asian Institute of Technology, Bangkok, and a PhD in Civil Engineering from Cardiff University, United Kingdom.\n\nHer research focused on some of Bangladesh's pressing environmental challenges, including coastal erosion, sediment transport, wave hydrodynamics and the complex interactions between waves and currents. Through her work on predictive modelling and coastal processes, she contributed to scientific understanding of the country's vulnerable coastal environments. As a woman pursuing advanced research in a traditionally male-dominated engineering discipline, Prof Navera was an inspiring example of academic excellence, perseverance and dedication to addressing challenges of national importance.\n\nProf Navera sadly passed away in 2022 following a courageous battle with cancer. Although her life was cut short, her contributions to research, education and engineering remain an enduring part of her legacy. She will be remembered with pride and affection by the BUET community, and her journey will continue to inspire future generations of women engineers and researchers.",
+    "achievements": "Dr. Umme Kulsum Navera’s significant achievements include serving as Professor and Head of the Department of Water Resources Engineering at Bangladesh University of Engineering and Technology (BUET), demonstrating academic leadership in water resources engineering. Workshops & Trainings She has also served on the Board of Governors of Bangladesh’s River Research Institute and the Executive Committee of the Bangladesh Water Partnership. Her research contributions include coastal hydrodynamics, sediment transport, salinity management, and tidal river management.",
+    "links": [
+      "https://www.youtube.com/watch?v=UruC3CQpIus&t=659s"
+    ]
+  },
+  {
     "slug": "saki-rezwana",
     "name": "Saki Rezwana",
     "department": "Water Resources Engineering",
@@ -1837,6 +2131,26 @@
     "achievements": "Recipient of Spotlight (Jun 2021, Jun 2022) and Honour Club (Jan 2022) recognitions at British American Tobacco Bangladesh; served as Commissioner of Education at Dispuut Verkeer and Faculty Ambassador at TU Delft; Regional Finalist at Hult Prize Mumbai (2019).",
     "links": [
       "https://www.linkedin.com/in/tabia-binta-farazi/"
+    ]
+  },
+  {
+    "slug": "yasmin-rahman",
+    "name": "Yasmin Rahman",
+    "department": "Architecture",
+    "batch": 1969,
+    "areas": [
+      "Other"
+    ],
+    "jobTitle": "Retired",
+    "company": "N/A",
+    "photoUrl": "/photos/yasmin-rahman.jpg",
+    "country": "Bangladesh",
+    "experience": "More than 30 years",
+    "degree": "Bachelors",
+    "bio": "Captain Yasmin Rahman is a true pioneer whose remarkable journey from architecture to aviation has earned her a special place in Bangladesh’s history. As one of the country’s first female airline pilots and Bangladesh’s first female DC-10 Captain, she broke barriers, challenged stereotypes, and paved the way for generations of women to pursue their dreams in the skies.\nYasmin graduated with a first-class Bachelor of Architecture degree in 1976. Her passion for flying began during her student years, when she started taking flying lessons in 1974. After graduation, she worked as a junior architect at Shaheedullah & Associates before making a bold career transition that would change the course of Bangladesh’s aviation history.\nIn 1980, she joined Biman Bangladesh Airlines, venturing into a profession overwhelmingly dominated by men. Over a career spanning nearly three decades, she flew nearly every aircraft type operated by Biman and achieved the historic distinction of becoming Asia’s first female DC-10 pilot. She retired in 2009 as Biman’s only female DC-10 Captain.\nCaptain Yasmin Rahman's story is not just one of remarkable professional achievements, but also of courage, passion, and the determination to follow an unconventional path. Her pioneering accomplishments remain a source of immense pride for Bangladesh and the BUET community, and an inspiration to young women who dare to dream beyond traditional boundaries.",
+    "achievements": "• First Female Wide-Body Captain in Bangladesh: She became the first Bangladeshi woman to command heavy, long-haul commercial jets, breaking one of the highest glass ceilings in the country's aviation sector.\n• Biman’s Only Female DC-10 Captain: Over her career with Biman Bangladesh Airlines (1980–2009), she qualified on nearly every aircraft in the fleet—including the Fokker F27, Fokker F28, Boeing 707, Airbus A310, and McDonnell Douglas DC-10—and retired as the airline's sole female DC-10 Captain.",
+    "links": [
+      "https://www.linkedin.com/in/yasmin-rahman-0741b369/"
     ]
   },
   {
@@ -1980,6 +2294,233 @@
     "achievements": "- Successfully led the delivery of approximately 20–30 rainscreen façade projects across New York City as a Lead Project Manager and Project Executive.\n- Established a leadership career in the highly competitive, predominantly male-dominated New York construction industry, progressing from architecture into project delivery, commercial management and business operations.\n- Developed and managed international professional collaborations with manufacturing and engineering companies across Germany, Spain, Italy, Bulgaria, Poland and Turkey.\n- Earned a Master's in Architecture from the Spitzer School of Architecture, City College of New York (2014).\n- Attained internationally recognized professional credentials: LEED Accredited Professional (LEED AP) and Project Management Professional (PMP).\n- Pursued a Global MBA at Alliance Manchester Business School, University of Manchester (2026), expanding her expertise beyond architecture and construction into business strategy, management and organizational leadership.\n- Conducted MBA research on the potential of AI-enabled digital employees to address project-delivery challenges and improve organizational performance in the construction industry.\n- Initiated *The Lazy Daisy*, a personal creative venture exploring culinary arts, aesthetics, hospitality and community building through shared dining experiences.                                       - Co-founded A Little Further with three like-minded friends, a travel venture focused on curating thoughtfully designed travel experiences for individuals who share a passion for adventure, cultural exploration and meaningful discovery.",
     "links": [
       "https://www.linkedin.com/in/farah-mahmood-pmp-leed-ap-00555b91/"
+    ]
+  },
+  {
+    "slug": "humayra-bushra",
+    "name": "Humayra Bushra",
+    "department": "Materials & Metallurgical Engineering",
+    "batch": 2009,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Academia, Research & Education",
+      "Science, Technology & Innovation",
+      "Environment & Sustainability"
+    ],
+    "jobTitle": "Research assistant",
+    "company": "University of Stuttgart",
+    "photoUrl": "",
+    "country": "Germany",
+    "experience": "Less than 5 years",
+    "degree": "Bachelors",
+    "bio": "I completed my bachelor in Sep'15. I started as technical management trainee at Abul Khair Steel Product Ltd in Oct'15. I was in the quality assurance department. Soon I also got the responsibility of management representative, and I collaborated any audit for the factory. I started as co-reporting head for 2 NOF lines, but by end of an year I was taking care of all the rolling mills quality assurance and also color coating and 2 NOF lines. I have lead 3 teams all together.\nLater I moved to Dhaka in February 2018 for personal reasons, and worked as a manager at Transbangla Commodities LTD. I had the responsibility to coordinate supply of furnace oil for several power plants. Later I was also responsible for coal supply.\nI moved to Germany and completed my masters degree from the international masters programme \"Air quality, solid waste and waste water process engineering\", from university of Stuttgart. My core module was solid waste and air quality control.\nI later worked as research assistant at the organic chemistry department.",
+    "achievements": "",
+    "links": [
+      "https://www.linkedin.com/in/humayrabushra"
+    ]
+  },
+  {
+    "slug": "marium-mostafiz-mou",
+    "name": "Marium Mostafiz Mou",
+    "department": "Naval Architecture & Marine Engineering",
+    "batch": 2015,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Academia, Research & Education",
+      "Science, Technology & Innovation",
+      "Social Impact & Community Development"
+    ],
+    "jobTitle": "Ph.D. Candidate and Graduate Research Assistant",
+    "company": "North Carolina State University, USA.",
+    "photoUrl": "/photos/marium-mostafiz-mou.jpg",
+    "country": "",
+    "experience": "5 -15 years",
+    "degree": "Bachelors",
+    "bio": "Marium Mostafiz Mou is a Ph.D. candidate in Materials Science and Engineering at North Carolina State University, USA, and the first in her family to pursue a Ph.D. She graduated from BUET in Naval Architecture and Marine Engineering, ranking third in her class. She subsequently earned her master’s degree in Materials Science from Missouri State University and is currently pursuing her doctoral studies with a 4.00 GPA.\n\nHer research combines artificial intelligence, machine learning, and computational materials science to understand how atomic-scale defects influence the properties and performance of complex materials. She is particularly interested in understanding how grain boundaries and interfaces affect the thermal stability and fracture behavior of advanced ceramics. Through her research, she aims to contribute to the development of materials engineered to withstand extreme conditions.\n\nBeyond academia, Mou is an avid reader who finds inspiration and new perspectives through literature. She is passionate about weightlifting and building physical strength, and uses her social media platform to encourage women to embrace strength training, challenge traditional perceptions of femininity, and become stronger, more confident, and independent individuals.\n\nA line from Charlotte Brontë’s Jane Eyre resonates deeply with her philosophy: “I am no bird; and no net ensnares me.” As a woman in STEM, she hopes to encourage other women to explore their creativity, follow their passions, and challenge societal expectations of what women can and should do.",
+    "achievements": "- Nominated Speaker, Excellence in Graduate Research Seminar (2026) – Selected to present doctoral research at North Carolina State University’s Fall Seminar Series.\n- Best Poster Presentation Award (2024) – Materials Research Society (MRS) Fall Meeting, Symposium on High-Entropy Materials, USA.\n- Graduate Merit Award (2024) – College of Engineering, North Carolina State University.\n- First Runner-Up, Poster Competition (2023) – AI for Advanced Turbine Engines, MOCAP Annual Summit.\n- Physics and Astronomy Department and Friends Scholarship (2022–2023) – Missouri State University.",
+    "links": [
+      "https://www.linkedin.com/in/marium-mostafiz-mou-281064122",
+      "https://mariummou.github.io",
+      "https://scholar.google.com/citations?user=sXoCIAUAAAAJ&hl=en"
+    ]
+  },
+  {
+    "slug": "nusrat-khan",
+    "name": "Nusrat Khan",
+    "department": "Water Resources Engineering",
+    "batch": 2013,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Social Impact & Community Development",
+      "Environment & Sustainability"
+    ],
+    "jobTitle": "Project Development Engineer",
+    "company": "EPCOR USA",
+    "photoUrl": "/photos/nusrat-khan.jpg",
+    "country": "United States",
+    "experience": "Less than 5 years",
+    "degree": "Bachelors",
+    "bio": "Dr. Nusrat Nasrin Khan, Ph.D., EIT, is a civil and environmental engineering professional, researcher, and water resources engineer committed to sustainable infrastructure development, environmental protection, and public health. Originally from Bangladesh, her journey to establishing a professional career in the United States reflects her dedication, perseverance, and passion for engineering.\n\nShe earned her master’s degree in Civil and Environmental Engineering from West Virginia University and her Ph.D. in Civil, Environmental and Sustainable Engineering from Arizona State University. Throughout her academic career, she contributed to scientific research, peer-reviewed publications, and international research collaborations, focusing on water quality, watershed modeling, climate change, harmful algal blooms, and environmental sustainability.\n\nNusrat currently serves as a Project Development Engineer at EPCOR in Arizona, specializing in water system modeling, utility planning, and infrastructure development. Her responsibilities include evaluating development proposals, preparing regulatory applications, assessing infrastructure capacity, coordinating with developers and public agencies, and supporting utility growth initiatives. Through her work, she contributes to developing reliable and sustainable water infrastructure to meet the needs of growing communities.\n\nBeyond her professional accomplishments, Nusrat is a dedicated mother who has successfully navigated the demands of higher education, motherhood, and professional advancement. As a Bangladeshi woman in STEM, her journey reflects resilience, ambition, and a commitment to lifelong learning. She aspires to inspire younger generations, particularly women, to pursue careers in science and engineering, overcome barriers, and make meaningful contributions to society.",
+    "achievements": "* David M. Dolan Scholarship – International Association for Great Lakes Research (IAGLR): Received this scholarship in recognition of her academic and research contributions to water quality and aquatic ecosystem studies.\n* NSF-funded ACRE International Research Program, Kenya: Participated in a research trip to Kenya supported by the National Science Foundation (NSF), contributing to international research collaboration and environmental studies focused on Lake Victoria, while gaining valuable cross-cultural and interdisciplinary research experience.",
+    "links": [
+      "https://www.linkedin.com/in/nusrat-nasrin-khan74706?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+    ]
+  },
+  {
+    "slug": "sadia-rahman",
+    "name": "sadia rahman",
+    "department": "Civil Engineering",
+    "batch": 2002,
+    "areas": [
+      "Science, Technology & Innovation"
+    ],
+    "jobTitle": "Water Resources Engineer",
+    "company": "Murray Darling Basin Authority",
+    "photoUrl": "",
+    "country": "Australia",
+    "experience": "5 -15 years",
+    "degree": "Bachelors",
+    "bio": "Sadia Rahman, PhD, is a Water Resources Engineer and Hydrologist with more than eight years of experience in hydrology, hydraulics, water resources planning, drought forecasting, reservoir operations, and river-system analysis. She holds a PhD in Water Resources Engineering from RMIT University, a Master of Engineering Science from the University of Malaya, and a Bachelor of Science in Civil Engineering from Bangladesh University of Engineering and Technology (BUET), one of Bangladesh's premier engineering institutions.\n\nThroughout her career, she has worked across government agencies, state water utilities, consulting organizations, and research institutions in Australia, Malaysia, and Bangladesh. Her expertise encompasses watershed modeling, streamflow forecasting, flood-risk assessment, water availability analysis, water-supply reliability evaluation, reservoir operations, and climate impact assessment. She has contributed to sustainable water management initiatives at the Murray-Darling Basin Authority, climate-adjusted yield and drought forecasting at WaterNSW, and urban water, wastewater, stormwater, and water distribution projects in consulting practice.\n\nCombining strong research capabilities with practical engineering expertise, Sadia delivers evidence-based solutions to complex water resource challenges. As a member of Engineers Australia, she is committed to advancing resilient, sustainable, and innovative water management outcomes that support communities, infrastructure, and the environment.",
+    "achievements": "",
+    "links": [
+      "https://www.linkedin.com/in/sadiarahman1/"
+    ]
+  },
+  {
+    "slug": "shahida-disha-sharmin",
+    "name": "Shahida (Disha) Sharmin",
+    "department": "Architecture",
+    "batch": 2006,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Arts, Culture & Creative Practices"
+    ],
+    "jobTitle": "Associate Principal, Lead Designer",
+    "company": "ZGF Architects",
+    "photoUrl": "/photos/shahida-disha-sharmin.jpg",
+    "country": "United States",
+    "experience": "5 -15 years",
+    "degree": "Bachelors",
+    "bio": "Disha Sharmin is a Project Designer and Associate Principal at ZGF Architects with 12 years of experience. Her work focuses on crafting spaces that bridge conceptual ambition with human experience, guided by a deep respect for climate, resources, materials, and community, a sensibility shaped by growing up in the tropical delta of Bangladesh.\n\nAfter graduating top in her class, Disha began her career as a Lecturer of Architecture at Bangladesh University of Engineering and Technology (BUET). She went on to earn her MS in Digital and Material Technologies at the University of Michigan, where she served as a design researcher and lead tech at the Lab for Material Architecture. Working at the intersection of design and fabrication in the UM Fab-Lab, she partnered on projects funded by NSF I-Corp, General Motors, and Autodesk.\n\nAfter pivoting from academia to industry, Disha joined ZGF as a junior designer and rose to design leadership within just a few years. She has contributed to major projects including the redevelopment of Portland International Airport's main terminal and the University of Oregon's Knight Campus Building 2. Her approach pairs rigorous exploration with a commitment to craft, continually reimagining design processes while preserving the tangible, sensory experience of built space in an increasingly digital world.\n\nThe projects she has contributed to have been awarded and published on numerous design and academic platforms, including the HOLCIM Foundation for Sustainable Construction, Prix Versailles, ARCASIA, CAA, ACADIA, the Detroit Design Festival, Autodesk, SXSW, Rethinking the Future, ArchDaily, and Architect Magazine.\n\nCommitted to nurturing emerging talent, Disha mentors through the ACE mentorship program and the ZGF Scholarship, and often serves as a design critic at the University of Oregon and BUET, helping students and young professionals chart their path in the architecture, engineering, and construction industry.",
+    "achievements": "- 2025 Holcim Foundation Regional Winner, North America for PDX airport (Design team)\n- Prix Versailles 2025 for PDX airport (Design team)\n- Fast Company Innovation by Design Awards (2025) for PDX airport (Design team)\n- R+D award 2018, Architect Magazine, Social Sensory Playscape (Research team)\n- 3rd PRIZE, 'Re-thinking the Future-2014, Institutional Building (conceptual) category\n- HONORABLE MENTION, 'Innovative Minds: 2014'\n- COMMENDATION AWARD, 'Ninth International CAA (The Commonwealth Association of Architects) Student Design Competition # WISE: Welcoming Inclusive Spaces for the Elderly' in (2012) \n- 1st PRIZE, ARCASIA Architectural Student Design Competition 2010, organized by the Institute of Architects, Pakistan (IAP) (2010)\n- Berger Best Promising Designer Award 2009 and 2008\n- 1st PRIZE, “Dwelling Unit 2052”: an Inter-university Student Design Competition organized in celebrating 50 Years of Architecture in BUET (2012)\n- Rackham Graduate Research Grant 2016, \n- Vrooman Memorial Undergraduate Scholarship 2012, \n- Habibur Rahman Scholarship 2012, \n- Sharfuddin Scholarship 2012, \n- Dr. Rashid Memorial Scholarship 2012, \n- Ahsanur Rahman Memorial Scholarship 2011, \n- Dr. F. R. Khan Scholarship 2011",
+    "links": [
+      "https://www.linkedin.com/in/sharmindisha/",
+      "https://papers.cumincad.org/data/works/att/acadia16_254.pdf",
+      "https://papers.cumincad.org/cgi-bin/works/Show?_id=acadia17_38&sort=DEFAULT&search=ahlquist&hits=17"
+    ]
+  },
+  {
+    "slug": "bashima-islam",
+    "name": "Bashima Islam",
+    "department": "Computer Science & Engineering",
+    "batch": 2010,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Academia, Research & Education",
+      "Science, Technology & Innovation"
+    ],
+    "jobTitle": "Assistant Professor",
+    "company": "University of Massachusetts Amherst",
+    "photoUrl": "/photos/bashima-islam.jpg",
+    "country": "United States",
+    "experience": "Less than 5 years",
+    "degree": "PhD",
+    "bio": "Dr. Bashima Islam is an Assistant Professor of Electrical and Computer Engineering at the University of Massachusetts Amherst, USA. Recognized by Forbes 30 Under 30 in Science and a recipient of the prestigious NSF CAREER Award, she is a researcher, educator, and innovator working at the intersection of artificial intelligence, ubiquitous computing, and healthcare.\n\nBorn and raised in Bangladesh, Bashima began her engineering journey at Bangladesh University of Engineering and Technology (BUET). During her undergraduate years, she represented Bangladesh on the international stage through the Microsoft Imagine Cup. She went on to pursue a Ph.D. in Computer Science at the University of North Carolina at Chapel Hill, followed by postdoctoral research at the University of Illinois Urbana-Champaign. She began her academic career as a tenure-track Assistant Professor at Worcester Polytechnic Institute before joining UMass Amherst.\n\nAs the founder and director of the BASH (Bridging AI, Sensing, and Health) Lab, she leads interdisciplinary research aimed at making artificial intelligence more efficient, accessible, and impactful. Her research spans energy-efficient computing, wearable intelligence, infant development, and digital health, bringing technological innovation closer to everyday human needs.\n\nBeyond her research, Bashima is passionate about teaching, mentoring the next generation of researchers, and encouraging greater participation of women in engineering and technology. As an academic, researcher, and mother, she hopes her journey from Bangladesh to the global research community inspires young women to pursue ambitious careers, embrace new opportunities, and define success on their own terms.",
+    "achievements": "* NSF CAREER Award (2026), one of the most prestigious awards in the United States supporting early-career faculty.\n* Forbes 30 Under 30 in Science (2022).\n* NSF Computer and Information Science and Engineering Research Initiation Initiative (CRII) Award.\n* EECS Rising Stars (2020), recognizing promising early-career women in electrical engineering and computer science.\n* Gaetano Borriello Outstanding Student Award Finalist at ACM UbiComp (2020).\n* Microsoft Imagine Cup National Champion (2013), representing Bangladesh at the World Finals in Russia.\n* Research funding from the National Science Foundation (NSF) and the National Institutes of Health (NIH).",
+    "links": [
+      "https://bashimaislam.com/⁠",
+      "https://www.linkedin.com/in/bashimaislam⁠￼",
+      "https://www.umass.edu/engineering/about/directory/bashima-islam⁠",
+      "https://bashlab.github.io/⁠",
+      "https://www.forbes.com/profile/bashima-islam/⁠",
+      "https://cse.buet.ac.bd/web/home/news_detail/143⁠",
+      "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2541781⁠",
+      "https://www.thedailystar.net/nrb/away-home/inspiration/news/bangladeshi-engineer-forbes-30-under-30-2022-2908086⁠",
+      "https://www.umass.edu/engineering/news/new-faculty-2026⁠",
+      "https://www.millionxbangladesh.org/founding-council/dr-bashima-islam⁠",
+      "https://scholar.google.com/citations?user=Ft_8Ju8AAAAJ⁠",
+      "https://bashimaislam.com/pdf/Bashima_CV.pdf⁠",
+      "https://www.umass.edu/ials/people/bashima-islam⁠"
+    ]
+  },
+  {
+    "slug": "dr-nilufar-islam-mona",
+    "name": "Dr. Nilufar Islam Mona",
+    "department": "Civil Engineering",
+    "batch": 2001,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Academia, Research & Education",
+      "Social Impact & Community Development",
+      "Environment & Sustainability",
+      "Government & Public Service"
+    ],
+    "jobTitle": "Pageant Coach, Pageant Planet; Project Manager, State of Indiana; Singer; Founder, MBIT",
+    "company": "Pageant Planet; State of Indiana; MBIT",
+    "photoUrl": "/photos/dr-nilufar-islam-mona.jpg",
+    "country": "United States",
+    "experience": "16 - 30 years",
+    "degree": "PhD",
+    "bio": "Dr. Nilufar Islam is a BUET alumna, Bangladesh’s first pageant coach, accredited by Pageant Planet, public speaking trainer, philanthropist, internationally award-winning singer and professional engineer licensed in Canada and the USA.\n\nA pioneer in Bangladesh’s pageant industry, she introduced comprehensive professional pageant training through **Miss Bangladesh in Training (MBIT)**, encompassing public speaking, personality development, leadership, personal branding and social impact project development, reaching approximately 120,000 people globally.\n\nAs the founder of MBIT – Pageants for Leadership, she transformed pageantry into a platform for women's empowerment and humanitarian service. She has personally conceptualized and designed 30 social work projects, with MBIT’s initiatives benefiting approximately 10,000 people across Bangladesh. Her projects and mentorship have earned international recognition, including **Top 10 Social Work Project for Miss International 2024** and **Global Top 24 and Top 6 in Asia and Oceania at Miss World 2026**.\n\nAs a public speaking coach, she prepares individuals for Netflix reality shows, international competitions, corporate careers and leadership opportunities.\n\nHolding a Ph.D. in Civil Engineering and nearly two decades of professional and research experience, she currently serves as a **State Revolving Fund (SRF) Project Engineer at the Indiana Finance Authority (IFA), USA**, overseeing engineering evaluations and infrastructure investments supporting approximately 67 communities in improving drinking water, wastewater infrastructure and public health.\n\nHer artistic achievements include two International Indian Icon singing awards in 2026, FOBANA performances and LA Film Festival recognition.\n\nAs a mother and multidisciplinary leader, Dr. Islam continues to challenge stereotypes and empower women through professional excellence, artistic creativity and humanitarian service.",
+    "achievements": "𝗣𝗔𝗚𝗘𝗔𝗡𝗧𝗥𝗬, 𝗣𝗨𝗕𝗟𝗜𝗖 𝗦𝗣𝗘𝗔𝗞𝗜𝗡𝗚 𝗔𝗡𝗗 𝗦𝗢𝗖𝗜𝗔𝗟 𝗪𝗢𝗥𝗞\n• Bangladesh’s first pageant coach, accredited by Pageant Planet.\n\n• Pioneer of comprehensive professional pageant education in Bangladesh.\n\n• 2024 – Top 10 Social Work Project for Miss International: Recognition for her project involving peace workshops in schools, promoting peace, tolerance and mutual understanding among students.\n\n• 2026 – Global Top 24 and Top 6 in Asia and Oceania at Miss World’s Beauty with a Purpose competition: Recognition for her sanitation and hygiene project, “Hygiene for Health Bangladesh.”\n\n• Founder of Miss Bangladesh in Training (MBIT) – Pageants for Leadership.\n\n• Global pageant education outreach of approximately 120,000 people.\n\n• Personally conceptualized and designed 30 social work projects.\n\n• Humanitarian initiatives benefiting approximately 10,000 people across Bangladesh.\n\n• Public speaking coach for Netflix reality show candidates, corporate professionals and international pageant contestants.\n\n𝗜𝗡𝗧𝗘𝗥𝗡𝗔𝗧𝗜𝗢𝗡𝗔𝗟 𝗠𝗨𝗦𝗜𝗖 𝗔𝗡𝗗 𝗣𝗘𝗥𝗙𝗢𝗥𝗠𝗜𝗡𝗚 𝗔𝗥𝗧𝗦\n\n• 2026 – First Runner-up, Original Song, International Indian Icon (3iii), Season 10, USA.\n\n• 2026 – Second Runner-up, Bollywood Singing, International Indian Icon (3iii), Season 10, USA.\n\n• International singing recognition in a competition involving 2,693 participants from 46 locations.\n\n• Distinction in Intermediate Music Education at Sonu Nigam’s Artium Academy, achieving scores of 92% and 89%.\n\n• 2026 – Performer at the 40th FOBANA Convention, Los Angeles, USA.\n\n• LA Film Festival Award recognition for short films.\n\n𝗘𝗡𝗚𝗜𝗡𝗘𝗘𝗥𝗜𝗡𝗚, 𝗥𝗘𝗦𝗘𝗔𝗥𝗖𝗛 𝗔𝗡𝗗 𝗣𝗥𝗢𝗙𝗘𝗦𝗦𝗜𝗢𝗡𝗔𝗟 𝗟𝗘𝗔𝗗𝗘𝗥𝗦𝗛𝗜𝗣\n\n• Recipient of the prestigious CAD $70,000 NSERC (Natural Sciences and Engineering Research Council of Canada) scholarship to pursue water quality research at the University of British Columbia, Canada.\n\n• 2011 – Philip H. Jones Award for Best Presenter, awarded by the Canadian Association on Water Quality, Quebec, Canada.\n\n• 2018 – Canadian Water Resources Association (CWRA) Young Professional Award.\n\n• Developed nine risk-based engineering decision-making tools for municipal infrastructure repair and replacement, subsequently implemented across multiple Canadian municipalities.\n\n• Developed six optimization schemes for chlorine booster station location and dosage selection to improve drinking water quality.\n\n• Developed a drinking water quality index tool to support municipal water quality assessment and management.\n\n• Chair – Vancouver Branch, Engineers and Geoscientists British Columbia (EGBC).\n\n• Chair – Canadian Water Resources Association (CWRA), Young Professionals.\n\n• Vice Chair – Canadian Water Network (CWN).\n\n• Ph.D. in Civil Engineering, University of British Columbia, Canada.\n\n• Professional Engineering Licensure in Canada and the United States.\n\n• State-level engineering leadership as an SRF Project Engineer at the Indiana Finance Authority (IFA), supporting drinking water and wastewater infrastructure improvements across approximately 67 communities in the USA.\n\n• Organized professional knowledge-sharing initiatives featuring 45 speakers within a single year.\n\n• Scientific research publications in civil engineering and water resources.\n\n• Nearly two decades of professional and research experience.\n\n𝗖𝗨𝗟𝗧𝗨𝗥𝗔𝗟 𝗟𝗘𝗔𝗗𝗘𝗥𝗦𝗛𝗜𝗣 𝗔𝗡𝗗 𝗖𝗢𝗠𝗠𝗨𝗡𝗜𝗧𝗬 𝗦𝗘𝗥𝗩𝗜𝗖𝗘\n\n• Leadership in organizing large-scale multicultural events involving over 50 performers.\n\n• Mentorship of youth volunteers in leadership, digital design, event management and artistic development.",
+    "links": [
+      "https://www.facebook.com/share/v/1FjEGhDeWW/",
+      "https://www.facebook.com/share/v/1EnzNF7GNu/",
+      "https://www.facebook.com/share/v/1A5yJQoqYx/",
+      "https://www.facebook.com/share/v/1LPoeFfnu2/",
+      "https://observerbd.com/news/611417",
+      "https://www.banglatribune.com/entertainment/985514/শিকাগোতে-আন্তর্জাতিক-সংগীতমঞ্চে-বাংলাদেশের",
+      "https://www.amadershomoy.com/entertainment/article/206592",
+      "https://viewsbangladesh.com/dr-nilufer-mona-wins-2-awards-at-international-music-contest-in-us/",
+      "https://bn.viewsbangladesh.com/dr-nilufer-mona-wins-2-awards-at-international-music-contest-in-us/",
+      "https://banglabulletin.org/singer-nilufar-mona-international-indian-icon-season-10/",
+      "https://showbizbangla.com/bangladesh-wins-two-awards/",
+      "https://www.facebook.com/share/v/1J4VumXkjZ/",
+      "https://www.facebook.com/share/v/19zCucNSvX/",
+      "https://www.banglatribune.com/press-release/958535/বন্যা-পরবর্তী-নয়-বন্যার-আগেই-প্রস্তুতি-মিরপুরে",
+      "https://showbizbangla.com/প্রজেক্ট-প্রত্যাশা-মিরপ/",
+      "https://cniasia.news/post-details/194846",
+      "https://showbizbangla.com/প্লাস্টিক-দূষণ-রোধ-ও-স্যা/",
+      "https://protidinerbangladesh.com/national/174419",
+      "https://showbizbangla.com/২০০০-শিশুর-জন্য-আকলিমার-ম/",
+      "https://www.thedailystar.net/news/bangladesh/news/miss-world-bangladesh-launches-hygiene-campaign-4230291",
+      "https://www.thedailystar.net/lifestyle/news/miss-world-bangladesh-launches-hygiene-health-bangladesh-government-backing-gulshan-society-event-4230721",
+      "https://dailyinqilab.com/entertainment/article/621391",
+      "https://binodon-times.com/archives/3203",
+      "https://protidinerbangladesh.com/entertainment/165692/ইন্ডিয়ানায়-বিসিআইয়ের-বর্ণাঢ্য-বর্ষবরণ",
+      "https://dailyvorerakash.com/online/প্রিয়_প্রবাসী/fc36-20260413",
+      "https://engineering.ok.ubc.ca/2018/11/02/alumni-profile-nilufar-islam-phd-peng/",
+      "https://waterbucket.ca/rm/files/2016/10/WaterCanada-2016-SepOct.pdf#page=28",
+      "https://www.pageantplanet.com/profile/nilufar-islam-1",
+      "https://www.mbitpageantsforleadership.com/team/dr.-nilufar-islam",
+      "https://www.mbitpageantsforleadership.com/mbitvolunteers",
+      "https://independent.academia.edu/NilufarIslam",
+      "https://greenbd.tv/corporate/6917",
+      "https://www.facebook.com/share/1KFkMf229o/",
+      "https://www.facebook.com/share/1AAa3tWtTz/"
+    ]
+  },
+  {
+    "slug": "nazmun-nahar",
+    "name": "Nazmun Nahar",
+    "department": "Chemical Engineering",
+    "batch": 1999,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Science, Technology & Innovation",
+      "Social Impact & Community Development",
+      "Environment & Sustainability"
+    ],
+    "jobTitle": "Energy Specialist",
+    "company": "Asian Development Bank",
+    "photoUrl": "/photos/nazmun-nahar.jpg",
+    "country": "Philippines",
+    "experience": "16 - 30 years",
+    "degree": "Bachelors",
+    "bio": "Nazmun Nahar is an Energy Specialist at the Asian Development Bank (ADB) with 21 years of experience in the power and energy sector. Based at ADB headquarters in Manila, she works on energy-sector investments in South Asia, with a focus on energy access, power system modernization, climate resilience, renewable energy, regional energy cooperation, and the transition toward a low-carbon future, and currently assigned as the energy sector focal at ADB's Thailand Resident Mission.\nSince joining ADB in 2016, Nazmun has led and supported the design, processing, and implementation of sovereign energy projects spanning power generation, transmission and distribution, rural electrification, smart metering, renewable energy, and energy infrastructure. Most recently, she led the processing of a $177.3 million investment project for Bangladesh, approved by ADB’s President in August 2026, and the Prime Minister of Bangladesh in ECNEC in September 2026. Nazmun’s work encompasses procurement oversight, technical assistance and knowledge solutions, policy and development coordination, and engagement with governments, development partners, and the private sector. She has served as ADB’s focal point for development coordination in Bangladesh’s power and energy sector from 2019-2023.\nPrior to joining ADB, Nazmun was a Senior Advisor for Renewable Energy with GIZ and held project management roles with Rahimafrooz Renewable Energy Limited, where she worked on pioneering renewable-energy applications and business models. She has authored and contributed to publications and technical studies on renewable energy, solar irrigation, energy storage, and ADB-financed energy projects.\nNazmun holds a degree in Chemical Engineering from the Bangladesh University of Engineering and Technology (BUET) and is an alumna of the U.S. Department of State’s International Visitor Leadership Program (IVLP) on Climate Change and Renewable Energy.",
+    "achievements": "N/A",
+    "links": [
+      "https://www.linkedin.com/in/nazmun-nahar-0b8a5350/"
     ]
   }
 ]

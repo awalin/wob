@@ -26,7 +26,7 @@ SITE_BASE=/wob/ npm run build # same, for the github.io/wob/ address
 npx serve .output/public      # preview (do not use `npm run preview`)
 ```
 
-**Publish.** Every push to `main`, a daily schedule, and the "Run workflow" button all build and deploy through `.github/workflows/deploy.yml`.
+**Publish.** Every push to `main` and every "Run workflow" press build and deploy through `.github/workflows/deploy.yml`. Only the button reads the Google Sheet.
 
 ```sh
 git -c credential.helper= -c "credential.helper=!gh auth git-credential" push origin main
@@ -37,18 +37,20 @@ gh run watch
 
 ## Submitting new entries
 
-"Submit a profile" buttons (header, home page, footer) open the Google Form that feeds the sheet. The form URL is `SUBMIT_FORM_URL` in `src/lib/site.ts`. Submissions land in the sheet only; they appear on the website after the entry has the required consent (see below) and the next rebuild runs (daily, or press "Run workflow"; see below).
+"Submit a profile" buttons (header, home page, footer) open the Google Form that feeds the sheet. The form URL is `SUBMIT_FORM_URL` in `src/lib/site.ts`. Submissions land in the sheet only; they appear on the website only after the entry has the required consent (see below) and someone presses "Run workflow" (see below).
 
 ## How sheet updates reach the website
 
-The build downloads the sheet itself, so there is nothing to export or commit.
+**New form submissions do not go live on their own.** The site only reads the sheet when someone presses the button below. Pushes, code edits and README edits publish the data already saved in `src/data/alumnae.json`.
 
-- **Automatic:** the site rebuilds every day at 06:00 UTC and picks up sheet edits.
-- **Right now:** in GitHub go to Actions → "Deploy to GitHub Pages" → **Run workflow**. The site updates in about a minute.
+To publish new or changed entries:
+1. Review the sheet. The entry needs the required consent (see below).
+2. In GitHub go to Actions → "Deploy to GitHub Pages" → **Run workflow**, keep "Pull the latest entries" ticked, and run it. The workflow reads the sheet, commits the updated `src/data/alumnae.json` and new photos to `main`, and redeploys in about a minute.
+3. Untick "Pull the latest entries" to redeploy without reading the sheet.
 
-How it works: the workflow downloads the sheet's "Publish to web" CSV link (stored in the repo secret `ALUMNAE_SHEET_CSV_URL`, never in the code), runs `scripts/build-public-data.ts`, then builds the site. A row is published only if it has a name, a department or batch, and the right consent: a **self-submission** needs the "I consent to publication" box ticked; a **nomination of another alumna** needs only the "information provided is accurate" confirmation, since the nominee is not filling in the form. A later submission for the same name and batch replaces the earlier one. Emails, phone numbers and nominator details are dropped and never reach the site.
+How it works: the workflow downloads the sheet's "Publish to web" CSV link (stored in the repo secret `ALUMNAE_SHEET_CSV_URL`, never in the code), runs `scripts/build-public-data.ts`, commits the result, then builds the site. A row is published only if it has a name, a department or batch, and the right consent: a **self-submission** needs the "I consent to publication" box ticked; a **nomination of another alumna** needs only the "information provided is accurate" confirmation, since the nominee is not filling in the form. A later submission for the same name and batch replaces the earlier one. Emails, phone numbers and nominator details are dropped and never reach the site.
 
-If the download fails or yields no profiles, the build fails and the current site stays up.
+If the download fails or yields no profiles, the run fails and the current site stays up.
 
 Photos must be viewable by anyone with the link in Google Drive, or the profile shows initials. Saved photos are reused; to replace one, delete it from `public/photos/` and run the workflow.
 
@@ -91,7 +93,8 @@ flowchart LR
       R[Repo: code + photos] --> W[GitHub Actions]
       W -->|1. download CSV<br/>2. keep public fields only<br/>3. save photos<br/>4. prerender pages| P[GitHub Pages<br/>static site]
     end
-    T[Push to main / daily schedule / Run workflow] --> W
+    T[Push to main] -->|publishes saved data| W
+    B[Run workflow button] -->|also reads the sheet| W
     P --> V[Visitors at womenofbuet.com]
 ```
 
@@ -100,17 +103,17 @@ flowchart LR
 | Decision | Why | Trade-off |
 |---|---|---|
 | **Static site on GitHub Pages** | Free, no server to run or secure, fast, and easy for a volunteer team to hand over. The first version (built in Lovable) rendered on a server and read the sheet on every request. | Pages can't run code or hold secrets, so data is fixed at build time. |
-| **Data is baked in at build time, not read live** | A static host can't call the private sheet safely. Rebuilding daily (or on demand) keeps the data fresh enough for a directory. | Edits can take up to a day to appear, unless you press "Run workflow". |
+| **Data is baked in at build time, not read live** | A static host can't call the private sheet safely. Refreshing on demand (a button press) keeps publishing under human control. | Nothing updates until someone presses "Run workflow". |
 | **Public fields are filtered in the build** | The sheet holds emails, phone numbers and nominator details. `src/lib/sheet-normalize.ts` and the `AlumnaProfile` type only ever carry public fields, and a row needs the right consent (see "How sheet updates reach the website"). Private data never reaches the repo or the site. | The published CSV link still serves the whole tab, so it must be kept secret (a public-only tab is safer). |
 | **Google Form, not a web form on the site** | A form on a static site needs a backend to receive it, plus spam protection, photo upload, consent capture and secure storage of private details. The Form already does all of that, and its answers land in the sheet. A custom form would add risk and upkeep for no gain. | Visitors leave the site to submit. |
 | **Submissions are reviewed before they publish** | New entries land in the sheet only. Nothing appears on the public site until the entry has the required consent and the next rebuild runs. | A person has to review entries. |
 | **Profile photos are saved in the repo** | Hotlinking Google Drive images is unreliable and often fails, leaving initials. The build downloads each photo once into `public/photos/`. | The repo is public, so photos are public (they are already shown on the site). Photos must be viewable by link in Drive. |
-| **Rebuild on push, daily, and by button** | Sheet edits don't change the repo, so they can't trigger a build on their own. The daily schedule and the manual button cover that. | No instant publish on every sheet edit. |
+| **Sheet is read only when the button is pressed** | Form submissions must not go live automatically. The button reads the sheet, commits the public data to the repo, and redeploys. Pushes publish only the data already committed. | A person has to press the button for each update. |
 | **Failed builds don't deploy** | If the download fails or yields no profiles, the build stops and the last good site stays up. | A broken link or secret means data goes stale until fixed. |
 | **Every route is prerendered** | Home, directory and each profile are real HTML files, so they load fast and work for search engines and link previews. | Page count grows with the number of alumnae. |
 | **`SITE_BASE=/wob/` while on github.io** | A project page lives under `/wob/`, which breaks root-relative links. The setting is temporary and is removed once womenofbuet.com is live at the root. | Remember to remove it (see the domain steps). |
 
-**Why not a live backend?** A server (for example Cloudflare Workers) could read the sheet live and accept form submissions. It would also need hosting, secrets and monitoring. For a directory that changes a few times a month, a daily static rebuild is simpler and cheaper to run.
+**Why not a live backend?** A server (for example Cloudflare Workers) could read the sheet live and accept form submissions. It would also need hosting, secrets and monitoring. For a directory that changes a few times a month, a manual static rebuild is simpler and cheaper to run.
 
 ## Built with
 

@@ -3,10 +3,13 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-  schedule:
-    - cron: "0 6 * * *" # daily: picks up Google Sheet edits
+    inputs:
+      refresh_data:
+        description: "Pull the latest entries from the Google Sheet and publish them"
+        type: boolean
+        default: true
 permissions:
-  contents: read
+  contents: write # lets a manual refresh commit the updated public data
   pages: write
   id-token: write
 concurrency:
@@ -21,7 +24,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: Build public data from the Google Sheet
+      # Only the "Run workflow" button reads the sheet. Pushes and edits publish the data already
+      # committed in src/data/alumnae.json, so new form submissions never go live on their own.
+      - name: Refresh public data from the Google Sheet
+        if: github.event_name == 'workflow_dispatch' && inputs.refresh_data
         env:
           ALUMNAE_SHEET_CSV_URL: ${{ secrets.ALUMNAE_SHEET_CSV_URL }}
         run: |
@@ -29,6 +35,11 @@ jobs:
           curl -fsSL "$ALUMNAE_SHEET_CSV_URL" -o data/private/alumnae.csv
           node scripts/build-public-data.ts
           test "$(node -p 'require("./src/data/alumnae.json").length')" -gt 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/alumnae.json public/photos
+          git diff --cached --quiet || git commit -m "Update alumnae data from the sheet"
+          git push
       - run: bun install --frozen-lockfile
       - run: bun run build
         env:
