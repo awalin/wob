@@ -29,7 +29,7 @@ const p = "mt-4 font-serif text-lg leading-relaxed font-light";
 function WhoWeAre() {
   return (
     <>
-      <PageHero title="Who We Are" subtitle="Every woman has a story. Every story has the power to inspire." />
+      <PageHero title="Who We Are" subtitle="We are the alumnae of Bangladesh University of Engineering and Technology (BUET). Each of us has a story. Every story has the power to inspire." />
       <div className="mx-auto max-w-5xl space-y-8 px-5 py-10">
         <div className="grid gap-5 md:grid-cols-3">
           <section className={card}>
