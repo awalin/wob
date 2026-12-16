@@ -53,7 +53,7 @@ function Index() {
         </a>
       </PageHero>
 
-      <section className="mx-auto max-w-5xl px-5 py-6">
+      <section className="mx-auto max-w-5xl px-11 py-6 sm:px-15">
         <h2 className="font-serif text-3xl font-bold text-primary sm:text-4xl">
           We are <span className="font-normal italic text-orange">builders.</span>
         </h2>
