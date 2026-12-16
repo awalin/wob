@@ -17,7 +17,7 @@ const searchSchema = z.object({
   q: z.string().default("").catch(""),
 });
 
-const description = "Browse all Women of BUET alumnae. Search the directory and filter by batch or department.";
+const description = "Browse all Women of BUET alumnae. Search the directory and filter by year of admission or department.";
 
 export const Route = createFileRoute("/directory")({
   validateSearch: searchSchema,
@@ -62,13 +62,13 @@ function Directory() {
           <div className="mt-8 flex flex-col gap-6 lg:flex-row lg:items-end">
             <div className="flex min-w-0 flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-end sm:gap-6">
             <label className="flex flex-col text-sm text-muted-foreground">
-              Batch
+              Year of Admission
               <select
                 className={selectClass}
                 value={year}
                 onChange={(e) => navigate({ to: ".", search: (prev) => ({ ...prev, year: Number(e.target.value), page: 1 }) })}
               >
-                <option value={0}>All batches</option>
+                <option value={0}>All years</option>
                 {listYears(alumnae).map((y) => (
                   <option key={y} value={y}>{y}</option>
                 ))}
