@@ -53,12 +53,12 @@ function Index() {
         </a>
       </PageHero>
 
-      <section className="mx-auto max-w-5xl px-5 py-6">
-        <img src={`${import.meta.env.BASE_URL}buet-logo.png`} alt="BUET logo" width={96} height={96} className="mb-3 size-20 sm:size-24" />
+      <section className="mx-auto max-w-5xl px-5 py-6 text-right">
+        <img src={`${import.meta.env.BASE_URL}buet-logo.png`} alt="BUET logo" width={96} height={96} className="mb-3 ml-auto size-20 sm:size-24" />
         <h2 className="font-serif text-3xl font-bold text-primary sm:text-4xl">
           We are <span className="font-normal italic text-orange">builders.</span>
         </h2>
-        <p className="mt-3 max-w-2xl font-serif text-lg leading-relaxed font-light">
+        <p className="font-serif text-lg leading-relaxed font-light">
           For decades, women have graduated from Bangladesh University of Engineering and Technology and gone on to
           lead in industry, research, public service and design. This is a place to find them, celebrate them and
           learn from their paths.
