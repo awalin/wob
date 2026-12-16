@@ -25,16 +25,7 @@ npm run dev
 
 The site is static and is published to GitHub Pages (target domain: womenofbuet.com).
 
-**Update the alumnae data.** The full sheet has private contact columns, so it is never committed. Only public fields are.
-
-```sh
-# 1. Export the full Google Sheet as CSV to data/private/alumnae.csv (gitignored)
-# 2. Generate the public data and download profile photos
-npm run data
-# 3. Commit the public output only
-git add src/data/alumnae.json public/photos
-git commit -m "Update alumnae data"
-```
+**Update the alumnae data.** Nothing to do by hand: the workflow downloads the Google Sheet and builds the public data itself. See "How sheet updates reach the website" below. (For a local build, or if the secret isn't set up, use the manual steps at the end of that section.)
 
 **Build locally.**
 
@@ -45,7 +36,7 @@ SITE_BASE=/wob/ npm run build # same, for the github.io/wob/ address
 npx serve .output/public      # preview (do not use `npm run preview`)
 ```
 
-**Publish.** Every push to `main` builds and deploys through `.github/workflows/deploy.yml`.
+**Publish.** Every push to `main`, a daily schedule, and the "Run workflow" button all build and deploy through `.github/workflows/deploy.yml`.
 
 ```sh
 git -c credential.helper= -c "credential.helper=!gh auth git-credential" push origin main
@@ -56,7 +47,7 @@ gh run watch
 
 ## Submitting new entries
 
-"Submit a profile" buttons (header, home page, footer) open the Google Form that feeds the sheet. The form URL is `SUBMIT_FORM_URL` in `src/lib/site.ts`. Submissions land in the sheet only; they appear on the website after you tick consent, re-export and redeploy (see below).
+"Submit a profile" buttons (header, home page, footer) open the Google Form that feeds the sheet. The form URL is `SUBMIT_FORM_URL` in `src/lib/site.ts`. Submissions land in the sheet only; they appear on the website after the consent box is ticked in the sheet and the next rebuild runs (daily, or press "Run workflow"; see below).
 
 ## How sheet updates reach the website
 
@@ -70,6 +61,8 @@ How it works: the workflow downloads the sheet's "Publish to web" CSV link (stor
 If the download fails or yields no profiles, the build fails and the current site stays up.
 
 Photos must be viewable by anyone with the link in Google Drive, or the profile shows initials. Saved photos are reused; to replace one, delete it from `public/photos/` and run the workflow.
+
+**Privacy of the link.** The published CSV link serves the whole tab, including private columns (emails, phone numbers, nominators). The website drops them, but anyone who has the link can read them, so keep it secret and out of chats and tickets. A safer setup is a separate tab with only the public columns plus consent, published instead of the full tab.
 
 **Changing the link:** File → Share → Publish to web in the sheet, then update the secret under repo Settings → Secrets and variables → Actions. Stopping the publishing in Google invalidates the old link.
 
