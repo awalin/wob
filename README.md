@@ -47,7 +47,7 @@ gh run watch
 
 ## Submitting new entries
 
-"Submit a profile" buttons (header, home page, footer) open the Google Form that feeds the sheet. The form URL is `SUBMIT_FORM_URL` in `src/lib/site.ts`. Submissions land in the sheet only; they appear on the website after the consent box is ticked in the sheet and the next rebuild runs (daily, or press "Run workflow"; see below).
+"Submit a profile" buttons (header, home page, footer) open the Google Form that feeds the sheet. The form URL is `SUBMIT_FORM_URL` in `src/lib/site.ts`. Submissions land in the sheet only; they appear on the website after the entry has the required consent (see below) and the next rebuild runs (daily, or press "Run workflow"; see below).
 
 ## How sheet updates reach the website
 
@@ -56,7 +56,7 @@ The build downloads the sheet itself, so there is nothing to export or commit.
 - **Automatic:** the site rebuilds every day at 06:00 UTC and picks up sheet edits.
 - **Right now:** in GitHub go to Actions → "Deploy to GitHub Pages" → **Run workflow**. The site updates in about a minute.
 
-How it works: the workflow downloads the sheet's "Publish to web" CSV link (stored in the repo secret `ALUMNAE_SHEET_CSV_URL`, never in the code), runs `scripts/build-public-data.ts`, then builds the site. A row is published only if it has a name, a department or batch, and the "consent to publication" box ticked. A later submission for the same name and batch replaces the earlier one. Emails, phone numbers and nominator details are dropped and never reach the site.
+How it works: the workflow downloads the sheet's "Publish to web" CSV link (stored in the repo secret `ALUMNAE_SHEET_CSV_URL`, never in the code), runs `scripts/build-public-data.ts`, then builds the site. A row is published only if it has a name, a department or batch, and the right consent: a **self-submission** needs the "I consent to publication" box ticked; a **nomination of another alumna** needs only the "information provided is accurate" confirmation, since the nominee is not filling in the form. A later submission for the same name and batch replaces the earlier one. Emails, phone numbers and nominator details are dropped and never reach the site.
 
 If the download fails or yields no profiles, the build fails and the current site stays up.
 
@@ -111,9 +111,9 @@ flowchart LR
 |---|---|---|
 | **Static site on GitHub Pages** | Free, no server to run or secure, fast, and easy for a volunteer team to hand over. The first version (built in Lovable) rendered on a server and read the sheet on every request. | Pages can't run code or hold secrets, so data is fixed at build time. |
 | **Data is baked in at build time, not read live** | A static host can't call the private sheet safely. Rebuilding daily (or on demand) keeps the data fresh enough for a directory. | Edits can take up to a day to appear, unless you press "Run workflow". |
-| **Public fields are filtered in the build** | The sheet holds emails, phone numbers and nominator details. `src/lib/sheet-normalize.ts` and the `AlumnaProfile` type only ever carry public fields, and a row needs the consent box ticked. Private data never reaches the repo or the site. | The published CSV link still serves the whole tab, so it must be kept secret (a public-only tab is safer). |
+| **Public fields are filtered in the build** | The sheet holds emails, phone numbers and nominator details. `src/lib/sheet-normalize.ts` and the `AlumnaProfile` type only ever carry public fields, and a row needs the right consent (see "How sheet updates reach the website"). Private data never reaches the repo or the site. | The published CSV link still serves the whole tab, so it must be kept secret (a public-only tab is safer). |
 | **Google Form, not a web form on the site** | A form on a static site needs a backend to receive it, plus spam protection, photo upload, consent capture and secure storage of private details. The Form already does all of that, and its answers land in the sheet. A custom form would add risk and upkeep for no gain. | Visitors leave the site to submit. |
-| **Submissions are reviewed before they publish** | New entries land in the sheet only. Nothing appears on the public site until the consent box is ticked and the next rebuild runs. | A person has to review entries. |
+| **Submissions are reviewed before they publish** | New entries land in the sheet only. Nothing appears on the public site until the entry has the required consent and the next rebuild runs. | A person has to review entries. |
 | **Profile photos are saved in the repo** | Hotlinking Google Drive images is unreliable and often fails, leaving initials. The build downloads each photo once into `public/photos/`. | The repo is public, so photos are public (they are already shown on the site). Photos must be viewable by link in Drive. |
 | **Rebuild on push, daily, and by button** | Sheet edits don't change the repo, so they can't trigger a build on their own. The daily schedule and the manual button cover that. | No instant publish on every sheet edit. |
 | **Failed builds don't deploy** | If the download fails or yields no profiles, the build stops and the last good site stays up. | A broken link or secret means data goes stale until fixed. |

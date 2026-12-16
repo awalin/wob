@@ -90,6 +90,18 @@ describe("sheet rules", () => {
     expect(out.map((p) => p.name)).toEqual(["Amina Rahman"]);
   });
 
+  it("publishes nominations of another alumna on the accuracy confirmation alone", () => {
+    const ACCURATE = "I confirm that the information provided is accurate to the best of my knowledge., I consent to being contacted by the organizing committee for further information and verification.";
+    const withEntry = (entry: string, r: string[]) => [entry, ...r];
+    const out = rowsToProfiles([
+      ["Entry type", ...header],
+      withEntry("Another BUET alumna whom you found inspiring", row("Homaira", "Khatun", "Architecture", "1977", ACCURATE)),
+      withEntry("Self", row("Bela", "Khan", "CE", "2003", ACCURATE)),
+      withEntry("Self", row("Amina", "Rahman", "CE", "2002", PUBLISH)),
+    ]);
+    expect(out.map((p) => p.name).sort()).toEqual(["Amina Rahman", "Homaira Khatun"]);
+  });
+
   it("never exposes email addresses or phone numbers", () => {
     const out = JSON.stringify(rowsToProfiles([header, row("Amina", "Rahman", "CE", "2002", PUBLISH)]));
     expect(out).not.toContain("private@example.com");

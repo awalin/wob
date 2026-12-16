@@ -25,6 +25,7 @@ export function parseCsv(text: string): string[][] {
 
 // Columns are found by the start of their header, so reordering the sheet doesn't break the site.
 const COLUMNS = {
+  entry: "entry type",
   first: "first name",
   last: "last name",
   dept: "department",
@@ -97,8 +98,10 @@ const toSlug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replac
 
 /**
  * Turns sheet rows into public profiles. A row is published only when it has a name, a recognised
- * department or HSC batch, and the "consent to publication" box ticked (unless requireConsent
- * is off). A later submission replaces an earlier one for the same person.
+ * department or HSC batch, and the right consent (unless requireConsent is off): self-submissions
+ * need the "consent to publication" box ticked; nominations by someone else (the person is not
+ * filling in the form) need only the "information provided is accurate" confirmation. A later
+ * submission replaces an earlier one for the same person.
  */
 export function rowsToProfiles(rows: string[][], options: { requireConsent?: boolean } = {}): AlumnaProfile[] {
   const { requireConsent = true } = options;
@@ -114,7 +117,12 @@ export function rowsToProfiles(rows: string[][], options: { requireConsent?: boo
     const yearText = clean(cell(row, "year"));
     const batch = /^(19|20)\d{2}$/.test(yearText) ? Number(yearText) : null;
     if (name === "" || (department === "" && batch === null)) continue;
-    if (requireConsent && !/consent to publication/i.test(cell(row, "consent"))) continue;
+    if (requireConsent) {
+      const declaration = cell(row, "consent");
+      const entry = clean(cell(row, "entry"));
+      const isSelf = entry === "" || /^self\b/i.test(entry);
+      if (!(isSelf ? /consent to publication/i : /information provided is accurate/i).test(declaration)) continue;
+    }
 
     const areaText = cell(row, "areas");
     const country = clean(cell(row, "country"));
