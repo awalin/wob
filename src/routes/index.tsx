@@ -6,6 +6,7 @@ import { PageHero } from "@/components/site-chrome";
 import { LoadError, NotFound } from "@/components/route-states";
 import { alumnaeListQuery } from "@/lib/alumnae-queries";
 import { getFeatured } from "@/lib/alumnae";
+import { SUBMIT_FORM_URL } from "@/lib/site";
 
 const description =
   "Meet the women engineers, architects and planners of BUET — their work, their journeys and where they are today.";
@@ -42,6 +43,14 @@ function Index() {
         >
           Browse the directory
         </Link>
+        <a
+          href={SUBMIT_FORM_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-6 ml-3 inline-flex rounded-full border-2 border-primary px-7 py-[10px] text-lg font-semibold text-primary transition-colors hover:bg-primary hover:text-primary-foreground"
+        >
+          Submit your profile
+        </a>
       </PageHero>
 
       <section className="mx-auto max-w-5xl px-5 py-14">

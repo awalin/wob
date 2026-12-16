@@ -54,6 +54,10 @@ gh run watch
 
 `SITE_BASE=/wob/` is set in the workflow while the site is served at `inspiringbuetalumnae.github.io/wob/`. Remove it once womenofbuet.com points at GitHub Pages (four `A` records for `@` to `185.199.108.153`, `.109.153`, `.110.153`, `.111.153`, and a `www` CNAME to `inspiringbuetalumnae.github.io`).
 
+## Submitting new entries
+
+"Submit a profile" buttons (header, home page, footer) open the Google Form that feeds the sheet. The form URL is `SUBMIT_FORM_URL` in `src/lib/site.ts`. Submissions land in the sheet only; they appear on the website after you tick consent, re-export and redeploy (see below).
+
 ## How sheet updates reach the website
 
 The site does not read the Google Sheet live. Changes in the sheet appear on the website only after you re-export and republish:
