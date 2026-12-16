@@ -27,7 +27,9 @@ function WhoWeAre() {
   return (
     <>
       <PageHero title="Who We Are" subtitle="Every woman has a story. Every story has the power to inspire." />
+      <div className="mx-auto max-w-3xl space-y-10 px-5 py-10">
         <section>
+          <h2 className={h2}>About Us</h2>
           <p className={p}>
             BUET has nurtured generations of remarkable people, yet the achievements of its women, historically
             underrepresented at the institution, often remain outside the spotlight. Women of BUET is a space to
@@ -40,15 +42,14 @@ function WhoWeAre() {
           </p>
         </section>
 
-         <section className="bg-secondary/60">
+        <section>
           <h2 className={h2}>How We Put This Together</h2>
-
           <p className={p}>
             This is a community-driven initiative. Stories were gathered mainly through crowdsourcing: social media,
             personal networks and word of mouth. It is not a definitive collection. A missing story says nothing about
             the significance of her achievements; it simply means we haven&apos;t reached her yet.
           </p>
-        </>
+        </section>
 
         <section>
           <h2 className={h2}>Help Us Tell More Stories</h2>
@@ -75,6 +76,7 @@ function WhoWeAre() {
             corrections, and seek to celebrate BUET women, not to rank or compare them.
           </p>
         </section>
+      </div>
     </>
   );
 }
