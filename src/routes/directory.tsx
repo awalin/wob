@@ -120,7 +120,7 @@ function Directory() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-5xl px-5 py-10">
+      <section className="mx-auto max-w-5xl px-5 py-10 bg-secondary/60">
         <p className="text-sm text-muted-foreground" aria-live="polite">
           {result.total === 0
             ? "No alumnae match your search or filters."
