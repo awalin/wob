@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * *" # daily: picks up Google Sheet edits
 permissions:
   contents: read
   pages: write
@@ -16,6 +18,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: oven-sh/setup-bun@v2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Build public data from the Google Sheet
+        env:
+          ALUMNAE_SHEET_CSV_URL: ${{ secrets.ALUMNAE_SHEET_CSV_URL }}
+        run: |
+          mkdir -p data/private
+          curl -fsSL "$ALUMNAE_SHEET_CSV_URL" -o data/private/alumnae.csv
+          node scripts/build-public-data.ts
+          test "$(node -p 'require("./src/data/alumnae.json").length')" -gt 0
       - run: bun install --frozen-lockfile
       - run: bun run build
         env:

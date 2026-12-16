@@ -60,20 +60,20 @@ gh run watch
 
 ## How sheet updates reach the website
 
-The site does not read the Google Sheet live. Changes in the sheet appear on the website only after you re-export and republish:
+The build downloads the sheet itself, so there is nothing to export or commit.
 
-1. Edit the Google Sheet as usual. New rows need the "consent to publication" box ticked; a later submission for the same person (same name and batch) replaces the earlier one.
-2. Export the full sheet as CSV (File → Download → Comma-separated values) to `data/private/alumnae.csv`. This file is gitignored and must never be committed, because it holds private contact details.
-3. Run `npm run data`. It keeps only the public rows and columns, rewrites `src/data/alumnae.json`, and downloads any new profile photos into `public/photos/`.
-4. Commit and push:
-   ```sh
-   git add src/data/alumnae.json public/photos
-   git commit -m "Update alumnae data"
-   git -c credential.helper= -c "credential.helper=!gh auth git-credential" push origin main
-   ```
-5. GitHub Actions rebuilds and deploys automatically. The site updates in about a minute (`gh run watch` to follow it).
+- **Automatic:** the site rebuilds every day at 06:00 UTC and picks up sheet edits.
+- **Right now:** in GitHub go to Actions → "Deploy to GitHub Pages" → **Run workflow**. The site updates in about a minute.
 
-Photos need to be viewable by anyone with the link in Google Drive, or `npm run data` can't download them and the profile shows initials. Photos already saved are not re-downloaded. To replace one, delete its file in `public/photos/` and run `npm run data` again.
+How it works: the workflow downloads the sheet's "Publish to web" CSV link (stored in the repo secret `ALUMNAE_SHEET_CSV_URL`, never in the code), runs `scripts/build-public-data.ts`, then builds the site. A row is published only if it has a name, a department or batch, and the "consent to publication" box ticked. A later submission for the same name and batch replaces the earlier one. Emails, phone numbers and nominator details are dropped and never reach the site.
+
+If the download fails or yields no profiles, the build fails and the current site stays up.
+
+Photos must be viewable by anyone with the link in Google Drive, or the profile shows initials. Saved photos are reused; to replace one, delete it from `public/photos/` and run the workflow.
+
+**Changing the link:** File → Share → Publish to web in the sheet, then update the secret under repo Settings → Secrets and variables → Actions. Stopping the publishing in Google invalidates the old link.
+
+**Manual alternative** (needs Node): export the CSV to `data/private/alumnae.csv`, run `npm run data`, then commit `src/data/alumnae.json` and `public/photos`.
 
 ## When the domain name is purchased (womenofbuet.com)
 
