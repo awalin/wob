@@ -55,7 +55,6 @@ export function PageHero({ title, subtitle, children }: { title: string; subtitl
           <span className="h-[56%] flex-1 rounded-t-full bg-tomato" />
         </div>
         <div className="lg:max-w-[60%]">
-        <p className="mb-4 text-sm font-semibold tracking-[0.25em] uppercase">BUET Women</p>
         <h1 className="font-serif text-4xl leading-tight font-bold sm:text-5xl">{title}</h1>
         {subtitle ? (
           <p className="mt-4 text-lg leading-relaxed sm:text-xl">
