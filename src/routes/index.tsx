@@ -53,15 +53,17 @@ function Index() {
         </a>
       </PageHero>
 
-      <section className="mx-auto max-w-5xl px-11 py-6 sm:px-15">
+      <section>
+        <div className="mx-auto max-w-5xl px-5 py-14">
         <h2 className="font-serif text-3xl font-bold text-primary sm:text-4xl">
           We are <span className="font-normal italic text-orange">builders.</span>
         </h2>
         <p className="font-serif text-lg leading-relaxed font-light">
-          For decades, women have graduated from Bangladesh University of Engineering and Technology and gone on to
+          For decades, women graduating from Bangladesh University of Engineering and Technology had gone on to
           lead in industry, research, public service and design. This is a place to find them, celebrate them and
           learn from their paths.
         </p>
+        </div>
       </section>
 
       <section className="bg-secondary/60">
