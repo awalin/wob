@@ -124,4 +124,7 @@ flowchart LR
 
 ## Developer
 
-Developed by Awalin Sopan.
+Advisory board: [Charisma Choudhury](https://www.linkedin.com/in/charisma-choudhury-4575a86/), Roxana Islam
+Outreach: Dr Armana Sabiha Huq
+Banner and design: Nazia Tarannum
+Developed by [Awalin Sopan](https://www.linkedin.com/in/awalinsopan/)
