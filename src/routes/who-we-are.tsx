@@ -21,15 +21,17 @@ export const Route = createFileRoute("/who-we-are")({
 });
 
 const h2 = "font-serif text-2xl font-bold text-primary sm:text-3xl";
-const p = "mt-4 text-lg leading-relaxed text-foreground/90";
+const card = "rounded-2xl border border-border border-t-4 border-t-orange bg-secondary/40 p-6";
+const cardTitle = "font-serif text-xl font-bold text-primary";
+const cardText = "mt-3 font-serif text-lg leading-relaxed font-light";
+const p = "mt-4 font-serif text-lg leading-relaxed font-light";
 
 function WhoWeAre() {
   return (
     <>
       <PageHero title="Who We Are" subtitle="Every woman has a story. Every story has the power to inspire." />
-      <div className="mx-auto max-w-3xl space-y-10 px-5 py-10">
+      <div className="mx-auto max-w-5xl space-y-8 px-5 py-10">
         <section>
-          <h2 className={h2}>About Us</h2>
           <p className={p}>
             BUET has nurtured generations of remarkable people, yet the achievements of its women, historically
             underrepresented at the institution, often remain outside the spotlight. Women of BUET is a space to
@@ -42,40 +44,40 @@ function WhoWeAre() {
           </p>
         </section>
 
-        <section>
-          <h2 className={h2}>How We Put This Together</h2>
-          <p className={p}>
-            This is a community-driven initiative. Stories were gathered mainly through crowdsourcing: social media,
-            personal networks and word of mouth. It is not a definitive collection. A missing story says nothing about
-            the significance of her achievements; it simply means we haven&apos;t reached her yet.
-          </p>
-        </section>
+        <div className="grid gap-5 md:grid-cols-3">
+          <section className={card}>
+            <h2 className={cardTitle}>How We Put This Together</h2>
+            <p className={cardText}>
+              This community-driven initiative collected stories through crowdsourcing: social media,
+              personal networks and word of mouth. A missing story says nothing about
+              the significance of her achievements; it simply means we haven&apos;t reached her yet.
+            </p>
+          </section>
 
-        <section>
-          <h2 className={h2}>Help Us Tell More Stories</h2>
-          <p className={p}>
-            Know a BUET alumna whose story deserves to be shared? Send us nominations, additions and corrections, share
-            your own biography, and invite your BUET friends and colleagues to do the same.
-          </p>
-          <p className="mt-4">
+          <section className={card}>
+            <h2 className={cardTitle}>Help Us Tell More Stories</h2>
+            <p className={cardText}>
+              Know a BUET alumna whose story deserves to be shared? Send us nominations, additions and corrections,
+              share your own biography, and invite your BUET friends and colleagues to do the same.
+            </p>
             <a
               href={SUBMIT_FORM_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="font-medium text-primary underline underline-offset-4 hover:text-tomato"
+              className="mt-4 inline-block font-medium text-primary underline underline-offset-4 hover:text-tomato"
             >
               Submit a profile
             </a>
-          </p>
-        </section>
+          </section>
 
-        <section>
-          <h2 className={h2}>Our Approach</h2>
-          <p className={p}>
-            Profiles draw on information from alumni, nominators and public sources. We aim to be accurate, welcome
-            corrections, and seek to celebrate BUET women, not to rank or compare them.
-          </p>
-        </section>
+          <section className={card}>
+            <h2 className={cardTitle}>Our Approach</h2>
+            <p className={cardText}>
+              Profiles draw on information from alumni, nominators and public sources. We aim to be accurate, welcome
+              corrections, and seek to celebrate BUET women, not to rank or compare them.
+            </p>
+          </section>
+        </div>
       </div>
     </>
   );
