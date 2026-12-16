@@ -18,6 +18,7 @@ const base = process.env["SITE_BASE"] ?? "/";
 const pages = [
   { path: "/" },
   { path: "/directory" },
+  { path: "/who-we-are" },
   ...(profiles as { slug: string }[]).map((p) => ({ path: `/alumnae/${p.slug}` })),
 ];
 

@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as DirectoryRouteImport } from './routes/directory'
+import { Route as WhoWeAreRouteImport } from './routes/who-we-are'
 import { Route as AlumnaeSlugRouteImport } from './routes/alumnae.$slug'
 
 const IndexRoute = IndexRouteImport.update({
@@ -23,6 +24,11 @@ const DirectoryRoute = DirectoryRouteImport.update({
   path: '/directory',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WhoWeAreRoute = WhoWeAreRouteImport.update({
+  id: '/who-we-are',
+  path: '/who-we-are',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AlumnaeSlugRoute = AlumnaeSlugRouteImport.update({
   id: '/alumnae/$slug',
   path: '/alumnae/$slug',
@@ -32,30 +38,34 @@ const AlumnaeSlugRoute = AlumnaeSlugRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/directory': typeof DirectoryRoute
+  '/who-we-are': typeof WhoWeAreRoute
   '/alumnae/$slug': typeof AlumnaeSlugRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/directory': typeof DirectoryRoute
+  '/who-we-are': typeof WhoWeAreRoute
   '/alumnae/$slug': typeof AlumnaeSlugRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/directory': typeof DirectoryRoute
+  '/who-we-are': typeof WhoWeAreRoute
   '/alumnae/$slug': typeof AlumnaeSlugRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/directory' | '/alumnae/$slug'
+  fullPaths: '/' | '/directory' | '/who-we-are' | '/alumnae/$slug'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/directory' | '/alumnae/$slug'
-  id: '__root__' | '/' | '/directory' | '/alumnae/$slug'
+  to: '/' | '/directory' | '/who-we-are' | '/alumnae/$slug'
+  id: '__root__' | '/' | '/directory' | '/who-we-are' | '/alumnae/$slug'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   DirectoryRoute: typeof DirectoryRoute
+  WhoWeAreRoute: typeof WhoWeAreRoute
   AlumnaeSlugRoute: typeof AlumnaeSlugRoute
 }
 
@@ -75,6 +85,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DirectoryRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/who-we-are': {
+      id: '/who-we-are'
+      path: '/who-we-are'
+      fullPath: '/who-we-are'
+      preLoaderRoute: typeof WhoWeAreRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/alumnae/$slug': {
       id: '/alumnae/$slug'
       path: '/alumnae/$slug'
@@ -88,6 +105,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   DirectoryRoute: DirectoryRoute,
+  WhoWeAreRoute: WhoWeAreRoute,
   AlumnaeSlugRoute: AlumnaeSlugRoute,
 }
 export const routeTree = rootRouteImport

@@ -22,6 +22,9 @@ export function SiteHeader() {
           <Link to="/directory" className={navLink} activeProps={activeNav}>
             Directory
           </Link>
+          <Link to="/who-we-are" className={navLink} activeProps={activeNav}>
+            Who We Are
+          </Link>
           <a href={SUBMIT_FORM_URL} target="_blank" rel="noopener noreferrer" className={navLink}>
             Submit a profile
           </a>
