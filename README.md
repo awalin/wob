@@ -131,6 +131,6 @@ Advisory board: [Charisma Choudhury](https://www.linkedin.com/in/charisma-choudh
 
 Outreach: [Dr Armana Sabiha Huq](https://www.linkedin.com/in/armana-sabiha-huq-phd-rsp-036b1b107/)
 
-Banner and design: [Nazia Tarannum](https://www.linkedin.com/in/naziamoin/)
+Banner and visual design: [Nazia Tarannum](https://www.linkedin.com/in/naziamoin/)
 
 Developed by [Awalin Sopan](https://www.linkedin.com/in/awalinsopan/)
