@@ -89,6 +89,39 @@ Photos must be viewable by anyone with the link in Google Drive, or the profile 
    If it says the certificate isn't ready, wait and retry.
 5. **Check the site.** Open `https://womenofbuet.com`, `https://www.womenofbuet.com`, the directory, a profile page and a profile photo. Confirm styles load and `http://` redirects to `https://`.
 
+## Architecture and design decisions
+
+```mermaid
+flowchart LR
+    A[Alumna] -->|submits| F[Google Form]
+    F --> S[(Google Sheet<br/>private)]
+    E[Editor] -->|reviews, ticks consent| S
+    S -->|Publish to web CSV link| W
+    subgraph GitHub
+      R[Repo: code + photos] --> W[GitHub Actions]
+      W -->|1. download CSV<br/>2. keep public fields only<br/>3. save photos<br/>4. prerender pages| P[GitHub Pages<br/>static site]
+    end
+    T[Push to main / daily schedule / Run workflow] --> W
+    P --> V[Visitors at womenofbuet.com]
+```
+
+**How it fits together.** The sheet is the content store and the Google Form is the way in. At build time GitHub Actions downloads the sheet, `scripts/build-public-data.ts` filters it to public profiles, and the site is prerendered to plain HTML files that GitHub Pages serves. There is no server and no database.
+
+| Decision | Why | Trade-off |
+|---|---|---|
+| **Static site on GitHub Pages** | Free, no server to run or secure, fast, and easy for a volunteer team to hand over. The first version (built in Lovable) rendered on a server and read the sheet on every request. | Pages can't run code or hold secrets, so data is fixed at build time. |
+| **Data is baked in at build time, not read live** | A static host can't call the private sheet safely. Rebuilding daily (or on demand) keeps the data fresh enough for a directory. | Edits can take up to a day to appear, unless you press "Run workflow". |
+| **Public fields are filtered in the build** | The sheet holds emails, phone numbers and nominator details. `src/lib/sheet-normalize.ts` and the `AlumnaProfile` type only ever carry public fields, and a row needs the consent box ticked. Private data never reaches the repo or the site. | The published CSV link still serves the whole tab, so it must be kept secret (a public-only tab is safer). |
+| **Google Form, not a web form on the site** | A form on a static site needs a backend to receive it, plus spam protection, photo upload, consent capture and secure storage of private details. The Form already does all of that, and its answers land in the sheet. A custom form would add risk and upkeep for no gain. | Visitors leave the site to submit. |
+| **Submissions are reviewed before they publish** | New entries land in the sheet only. Nothing appears on the public site until the consent box is ticked and the next rebuild runs. | A person has to review entries. |
+| **Profile photos are saved in the repo** | Hotlinking Google Drive images is unreliable and often fails, leaving initials. The build downloads each photo once into `public/photos/`. | The repo is public, so photos are public (they are already shown on the site). Photos must be viewable by link in Drive. |
+| **Rebuild on push, daily, and by button** | Sheet edits don't change the repo, so they can't trigger a build on their own. The daily schedule and the manual button cover that. | No instant publish on every sheet edit. |
+| **Failed builds don't deploy** | If the download fails or yields no profiles, the build stops and the last good site stays up. | A broken link or secret means data goes stale until fixed. |
+| **Every route is prerendered** | Home, directory and each profile are real HTML files, so they load fast and work for search engines and link previews. | Page count grows with the number of alumnae. |
+| **`SITE_BASE=/wob/` while on github.io** | A project page lives under `/wob/`, which breaks root-relative links. The setting is temporary and is removed once womenofbuet.com is live at the root. | Remember to remove it (see the domain steps). |
+
+**Why not a live backend?** A server (for example Cloudflare Workers) could read the sheet live and accept form submissions. It would also need hosting, secrets and monitoring. For a directory that changes a few times a month, a daily static rebuild is simpler and cheaper to run.
+
 ## Built with
 
 - TanStack Start
