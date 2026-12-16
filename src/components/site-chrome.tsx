@@ -2,6 +2,8 @@ import { Link } from "@tanstack/react-router";
 
 import { SUBMIT_FORM_URL } from "@/lib/site";
 
+const logo = `${import.meta.env.BASE_URL}buet-logo.png`;
+
 const navLink =
   "border-b-2 border-transparent py-1 text-sm font-medium text-foreground/80 transition-colors hover:text-primary sm:text-base";
 const activeNav = { className: "border-tomato! text-foreground! font-semibold" };
@@ -10,8 +12,9 @@ export function SiteHeader() {
   return (
     <header className="border-b border-border bg-background">
       <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-5 py-5">
-        <Link to="/" className="font-serif text-lg leading-tight text-primary sm:text-xl">
-          Women <span className="italic text-orange">of</span> <span className="font-bold">BUET</span>
+        <Link to="/" className="flex items-center gap-3 font-serif text-lg leading-tight text-primary sm:text-xl">
+          <img src={logo} alt="BUET logo" width={44} height={44} className="size-9 sm:size-11" />
+          <span>Women <span className="italic text-orange">of</span> <span className="font-bold">BUET</span></span>
         </Link>
         <nav aria-label="Main" className="flex shrink-0 items-center gap-5 sm:gap-8">
           <Link to="/" className={navLink} activeProps={activeNav} activeOptions={{ exact: true }}>
@@ -33,7 +36,10 @@ export function SiteFooter() {
   return (
     <footer className="mt-20 bg-primary text-primary-foreground">
       <div className="mx-auto flex max-w-5xl flex-col gap-2 px-5 py-10 sm:flex-row sm:items-center sm:justify-between">
-        <p className="font-serif text-lg">Women of BUET</p>
+        <p className="flex items-center gap-3 font-serif text-lg">
+          <img src={logo} alt="" width={32} height={32} className="size-8 rounded-full bg-white p-0.5" />
+          Women of BUET
+        </p>
         <p className="text-sm text-primary-foreground/75">
           Celebrating the alumnae of Bangladesh University of Engineering and Technology.{" "}
           <a href={SUBMIT_FORM_URL} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-primary-foreground">
