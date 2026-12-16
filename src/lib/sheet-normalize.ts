@@ -97,11 +97,9 @@ export function drivePhotoUrl(link: string): string {
 const toSlug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 /**
- * Turns sheet rows into public profiles. A row is published only when it has a name, a recognised
- * department or HSC batch, and the right consent (unless requireConsent is off): self-submissions
- * need the "consent to publication" box ticked; nominations by someone else (the person is not
- * filling in the form) need only the "information provided is accurate" confirmation. A later
- * submission replaces an earlier one for the same person.
+ * Turns sheet rows into public profiles. A row is published only when it has a first and last name,
+ * a recognised department or HSC batch, and the "information provided is accurate" confirmation
+ * (unless requireConsent is off). A later submission replaces an earlier one for the same person.
  */
 export function rowsToProfiles(rows: string[][], options: { requireConsent?: boolean } = {}): AlumnaProfile[] {
   const { requireConsent = true } = options;
@@ -112,17 +110,16 @@ export function rowsToProfiles(rows: string[][], options: { requireConsent?: boo
 
   const byPerson = new Map<string, AlumnaProfile>();
   for (const row of rows.slice(1)) {
+    // Both a first and a last name are required; rows missing either are skipped.
+    if (clean(cell(row, "first")) === "" || clean(cell(row, "last")) === "") continue;
     const name = tidyName(cell(row, "first"), cell(row, "last"));
     const department = normalizeDepartment(cell(row, "dept"));
     const yearText = clean(cell(row, "year"));
     const batch = /^(19|20)\d{2}$/.test(yearText) ? Number(yearText) : null;
     if (name === "" || (department === "" && batch === null)) continue;
-    if (requireConsent) {
-      const declaration = cell(row, "consent");
-      const entry = clean(cell(row, "entry"));
-      const isSelf = entry === "" || /^self\b/i.test(entry);
-      if (!(isSelf ? /consent to publication/i : /information provided is accurate/i).test(declaration)) continue;
-    }
+    // Every entry needs the "information provided is accurate" confirmation. Self-submissions are
+    // not also required to tick "consent to publication" (the form does not reliably record it).
+    if (requireConsent && !/information provided is accurate/i.test(cell(row, "consent"))) continue;
 
     const areaText = cell(row, "areas");
     const country = clean(cell(row, "country"));

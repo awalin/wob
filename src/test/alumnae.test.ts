@@ -85,12 +85,7 @@ describe("sheet rules", () => {
     expect(parseCsv('a,"b, ""c""\nd"\r\ne,f\n')).toEqual([["a", 'b, "c"\nd'], ["e", "f"]]);
   });
 
-  it("publishes only rows with consent to publication", () => {
-    const out = rowsToProfiles([header, row("Amina", "Rahman", "CE", "2002", PUBLISH), row("Bela", "Khan", "CE", "2003", "I confirm that the information provided is accurate.")]);
-    expect(out.map((p) => p.name)).toEqual(["Amina Rahman"]);
-  });
-
-  it("publishes nominations of another alumna on the accuracy confirmation alone", () => {
+  it("publishes self-submissions and nominations on the accuracy confirmation, with or without publication consent", () => {
     const ACCURATE = "I confirm that the information provided is accurate to the best of my knowledge., I consent to being contacted by the organizing committee for further information and verification.";
     const withEntry = (entry: string, r: string[]) => [entry, ...r];
     const out = rowsToProfiles([
@@ -98,8 +93,14 @@ describe("sheet rules", () => {
       withEntry("Another BUET alumna whom you found inspiring", row("Homaira", "Khatun", "Architecture", "1977", ACCURATE)),
       withEntry("Self", row("Bela", "Khan", "CE", "2003", ACCURATE)),
       withEntry("Self", row("Amina", "Rahman", "CE", "2002", PUBLISH)),
+      withEntry("Self", row("Nora", "Ali", "CE", "2004", "I consent to being contacted.")),
     ]);
-    expect(out.map((p) => p.name).sort()).toEqual(["Amina Rahman", "Homaira Khatun"]);
+    expect(out.map((p) => p.name).sort()).toEqual(["Amina Rahman", "Bela Khan", "Homaira Khatun"]);
+  });
+
+  it("skips rows missing a first or last name", () => {
+    const out = rowsToProfiles([header, row("Amina", "", "CE", "2002", PUBLISH), row("", "Rahman", "CE", "2002", PUBLISH), row("Bela", "Khan", "CE", "2003", PUBLISH)]);
+    expect(out.map((p) => p.name)).toEqual(["Bela Khan"]);
   });
 
   it("never exposes email addresses or phone numbers", () => {
