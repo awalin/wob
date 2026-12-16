@@ -21,6 +21,39 @@ npm i
 npm run dev
 ```
 
+## Build and publish
+
+The site is static and is published to GitHub Pages (target domain: womenofbuet.com).
+
+**Update the alumnae data.** The full sheet has private contact columns, so it is never committed. Only public fields are.
+
+```sh
+# 1. Export the full Google Sheet as CSV to data/private/alumnae.csv (gitignored)
+# 2. Generate the public data and download profile photos
+npm run data
+# 3. Commit the public output only
+git add src/data/alumnae.json public/photos
+git commit -m "Update alumnae data"
+```
+
+**Build locally.**
+
+```sh
+npm install
+npm run build                 # output: .output/public
+SITE_BASE=/wob/ npm run build # same, for the github.io/wob/ address
+npx serve .output/public      # preview (do not use `npm run preview`)
+```
+
+**Publish.** Every push to `main` builds and deploys through `.github/workflows/deploy.yml`.
+
+```sh
+git -c credential.helper= -c "credential.helper=!gh auth git-credential" push origin main
+gh run watch
+```
+
+`SITE_BASE=/wob/` is set in the workflow while the site is served at `inspiringbuetalumnae.github.io/wob/`. Remove it once womenofbuet.com points at GitHub Pages (four `A` records for `@` to `185.199.108.153`, `.109.153`, `.110.153`, `.111.153`, and a `www` CNAME to `inspiringbuetalumnae.github.io`).
+
 ## Built with
 
 - TanStack Start
