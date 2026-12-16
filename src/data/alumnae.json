@@ -42,6 +42,26 @@
     ]
   },
   {
+    "slug": "tashfeena-taufiq",
+    "name": "Tashfeena Taufiq",
+    "department": "Civil Engineering",
+    "batch": 2001,
+    "areas": [
+      "Academia, Research & Education"
+    ],
+    "jobTitle": "Middle school math teacher",
+    "company": "Lake Dallas Middle School",
+    "photoUrl": "",
+    "country": "United States",
+    "experience": "Less than 5 years",
+    "degree": "",
+    "bio": "After graduating from BUET, Tashfeena Taufiq worked in landfill research until 2011 before taking time off to raise her two children. She returned to the workforce in 2019, earned her teaching certification, and currently teaches Pre-Algebra and Algebra to eighth-grade students at Lake Dallas Middle School.",
+    "achievements": "",
+    "links": [
+      "https://www.ldisd.net/about-us/directory?const_search_group_ids=&const_search_role_ids=&const_search_keyword=&const_search_first_name=Tashfeena&const_search_last_name="
+    ]
+  },
+  {
     "slug": "nasima-bhuiyan",
     "name": "Nasima Bhuiyan",
     "department": "Civil Engineering",
@@ -59,25 +79,6 @@
     "experience": "5 -15 years",
     "degree": "",
     "bio": "Nasima Bhuiyan is a Civil Engineer who earned her B.Sc. in Civil Engineering from BUET (2000 batch), a Master's in Civil (Environmental) Engineering from California State University, Fullerton (2010), and a Ph.D. in Civil (Transportation) Engineering from California State University, Long Beach (2018). Since 2006, she has taught at multiple institutions in both Bangladesh and the United States. She currently works as a Senior Transportation Engineer at the California Department of Transportation (Caltrans), where she applies her expertise to engineering, technology, innovation, and research.",
-    "achievements": "",
-    "links": []
-  },
-  {
-    "slug": "fatema",
-    "name": "Fatema",
-    "department": "Chemical Engineering",
-    "batch": 2005,
-    "areas": [
-      "Academia, Research & Education",
-      "Environment & Sustainability"
-    ],
-    "jobTitle": "Assistant professor",
-    "company": "Buet",
-    "photoUrl": "/photos/fatema.jpg",
-    "country": "Bangladesh",
-    "experience": "5 -15 years",
-    "degree": "",
-    "bio": "Kaniz Fatema earned both her Bachelor’s and Master’s degrees in Chemical Engineering from the Bangladesh University of Engineering and Technology (BUET). She is currently pursuing her Ph.D. at Stony Brook University, New York. Her research interests span a diverse range of interdisciplinary areas, including soft materials, biomaterials for drug delivery, aneurysm embolization, vascular occlusion, environmental sustainability, and computational modeling of battery electrolytes.\nHer long-term vision is to contribute to building a healthier, safer, and more sustainable future for her country by advancing environmentally responsible technologies and developing affordable, accessible medical solutions. Through research and innovation, she aspires to address critical challenges in healthcare and environmental protection, ultimately improving public health and quality of life.",
     "achievements": "",
     "links": []
   },
@@ -723,6 +724,25 @@
     "links": []
   },
   {
+    "slug": "dr-zareen-habiba-islam",
+    "name": "Dr. Zareen Habiba Islam",
+    "department": "Architecture",
+    "batch": 2000,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Academia, Research & Education"
+    ],
+    "jobTitle": "Assistant Professor",
+    "company": "University of Asia Pacific",
+    "photoUrl": "/photos/dr-zareen-habiba-islam.jpg",
+    "country": "",
+    "experience": "16 - 30 years",
+    "degree": "",
+    "bio": "Dr. Zareen Habiba Islam is an architect, academic, and researcher serving as an Assistant Professor in the Department of Architecture at the University of Asia Pacific (UAP), Dhaka, Bangladesh. She completed her Bachelor of Architecture (B.Arch.) from the University of Asia Pacific in 2005 and Master of Architecture (M.Arch.) from Bangladesh University of Engineering and Technology (BUET) in 2012. She subsequently completed her PhD at BUET in December 2025, focusing on the embodied livability of marginalized women in Dhaka’s slums.\n\nHer academic and research interests encompass housing, human–environment relationships, social and behavioural aspects of architecture, gendered spaces, and urban livability. Her research critically explores how social structures, spatial conditions, and everyday experiences shape people’s interactions with the built environment, particularly in the context of Global South cities. Through her teaching, research, and publications, she contributes to advancing socially responsive architectural education and urban discourse.",
+    "achievements": "",
+    "links": []
+  },
+  {
     "slug": "nusrat-sultana",
     "name": "Nusrat Sultana",
     "department": "Computer Science & Engineering",
@@ -741,25 +761,6 @@
     "links": [
       "https://au.linkedin.com/in/nusratsultana"
     ]
-  },
-  {
-    "slug": "sarah-shehnaz-bipasha",
-    "name": "Sarah Shehnaz Bipasha",
-    "department": "Architecture",
-    "batch": 2003,
-    "areas": [
-      "Engineering, Architecture & Planning",
-      "Government & Public Service"
-    ],
-    "jobTitle": "Lieutenant Colonel, Staff Officer-1 (Architect)",
-    "company": "Bangladesh Army",
-    "photoUrl": "/photos/sarah-shehnaz-bipasha.jpg",
-    "country": "Bangladesh",
-    "experience": "16 - 30 years",
-    "degree": "",
-    "bio": "Lieutenant Colonel Sarah Shehnaz Bipasha was commissioned into the Corps of Engineers of the Bangladesh Army in June 2007 through the 56 Long Course. She has served in operational, staff, instructional, and architectural appointments, including at the Bangladesh Military Academy, two Divisional Engineering units, the Engineer-in-Chief’s Branch, and the United Nations Mission in Mali (MINUSMA). Currently serving as Staff Officer Grade-1 (Architect), she is the first and most senior commissioned officer architect in the Bangladesh Army, contributing to military infrastructure planning and development.\n\nShe holds a Bachelor of Architecture from BUET and a Master’s in Sustainable Environmental Management and Development from the University of Dhaka, graduating third overall, and is pursuing a second Master’s in Architecture at BUP. Her interests include climate-responsive architecture, sustainable design, energy efficiency, biophilic environments, and resilient infrastructure. Outside her profession, creativity, craftsmanship, nature, and motherhood shape her journey of resilience and continuous growth.",
-    "achievements": "",
-    "links": []
   },
   {
     "slug": "hoshne-banu",
@@ -1422,6 +1423,26 @@
     ]
   },
   {
+    "slug": "shaon-yasmin",
+    "name": "Shaon Yasmin",
+    "department": "Materials & Metallurgical Engineering",
+    "batch": 2001,
+    "areas": [
+      "Government & Public Service"
+    ],
+    "jobTitle": "Senior Engineer",
+    "company": "Environment and Climate Change Canada, Government of Canada",
+    "photoUrl": "",
+    "country": "Canada",
+    "experience": "16 - 30 years",
+    "degree": "Bachelors",
+    "bio": "She came to Canada in 2008, shortly after completing her undergraduate degree, to pursue a master's at McMaster University with Research Assistant (RA) and Teaching Assistant (TA) funding. As the youngest in her family, she had never lived away from home before, so moving to a new country all by herself was quite an adventure. The Canadian winter was no joke either! During her first semester, there were many evenings when she thought she would buy a return ticket home that very night. Back in the days of calling cards, conversations with family back home gave her the strength to get through those difficult early days.\n\nShe completed her master's degree in 2010, specializing in molecular dynamics modelling of interphase boundaries in tin-based materials, studying how materials behave at the atomic level.\n\nNearly 18 years later, Canada is home. She currently works with the federal government at Environment and Climate Change Canada, in the regulatory sector, contributing to the management of greenhouse gas (GHG) emissions from the oil and gas industry.\n\nFrom a young graduate figuring out life in a new country to building a career in Canada's federal public service, it has been quite a journey, with plenty of learning, challenges, and a few cold Canadian winters along the way!",
+    "achievements": "",
+    "links": [
+      "https://www.linkedin.com/in/shaonyasmin?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+    ]
+  },
+  {
     "slug": "homaira-zaman",
     "name": "Homaira Zaman",
     "department": "Architecture",
@@ -1532,6 +1553,24 @@
       "https://today.thefinancialexpress.com.bd/metro-news/97pc-people-brought-under-sanitation-coverage",
       "https://www.thedailystar.net/easy-access-must-for-sustainable-dev-51807"
     ]
+  },
+  {
+    "slug": "homayara-akter",
+    "name": "Homayara Akter",
+    "department": "Computer Science & Engineering",
+    "batch": 1999,
+    "areas": [
+      "Engineering, Architecture & Planning"
+    ],
+    "jobTitle": "Principal software engineer",
+    "company": "Johnson Controls Inc",
+    "photoUrl": "",
+    "country": "United States",
+    "experience": "16 - 30 years",
+    "degree": "Masters",
+    "bio": "Principal software engineer with cyber security specialist",
+    "achievements": "",
+    "links": []
   },
   {
     "slug": "habibatur-rahman-iffat",
@@ -2043,25 +2082,6 @@
     ]
   },
   {
-    "slug": "saeeda-nazneen",
-    "name": "Saeeda Nazneen",
-    "department": "Civil Engineering",
-    "batch": 1976,
-    "areas": [
-      "Engineering, Architecture & Planning",
-      "Government & Public Service"
-    ],
-    "jobTitle": "Retired Chief Engineer",
-    "company": "Bangladesh Water Development Board",
-    "photoUrl": "",
-    "country": "United States",
-    "experience": "More than 30 years",
-    "degree": "Masters",
-    "bio": "We the 76-77 batch started our BUET journey in January,78 with 9 girls among 500 students and had our graduation in July’82 . Being an average civil engineering student with no high ambitions for good results or any ambitious career plans , BUET life and service life were not that difficult or complicated for me. The most amazing part of my undergrad is getting Dr. Jamilur Reza Choudhury Sir as my thesis supervisor with two toppers of our class as thesis mates. After graduating started Masters in Structural Engineering in September’82 and did Masters thesis under Dr. Azadur Rahman Sir. In the meantime joined BWDB following the steps of Dora Apa( Engineer Khaleda Shahriar Kabir) as design engineer in Teesta Barrage Project in January’84. In 80’s Planning , designing hundreds of structures and then drafting the final drawings were done manually. It was tedious but very enjoyable work. After the Teesta project’s completion, got involved in design and planning projects and feasibility studies for uncountable numbers of hydraulic structures for flood control, drainage, irrigation, river erosion protection, river dredging, land reclamation, town protection across Bangladesh and that journey ended in July’17 as Chief Engineer, Design after more than 34 years. Naturally in this long journey there were many ups and downs. But Alhamdulillah had good family life, raised two daughters, one a BUET graduate (01 batch civil engineer ), other a doctor from DMCH and both living in USA. Overall it is a satisfying journey.",
-    "achievements": "",
-    "links": []
-  },
-  {
     "slug": "umme-kulsum-navera",
     "name": "Umme Kulsum Navera",
     "department": "Water Resources Engineering",
@@ -2542,6 +2562,73 @@
     "achievements": "First Bangladeshi direct-hire female professional in a global leading role in Nestle",
     "links": [
       "https://www.linkedin.com/in/nazia-sultana-85424b19/"
+    ]
+  },
+  {
+    "slug": "rowshan-mamtaz",
+    "name": "Rowshan Mamtaz",
+    "department": "Civil Engineering",
+    "batch": 1984,
+    "areas": [
+      "Academia, Research & Education"
+    ],
+    "jobTitle": "Professor",
+    "company": "Bangladesh University of Engineering and Technology",
+    "photoUrl": "/photos/rowshan-mamtaz.jpg",
+    "country": "Bangladesh",
+    "experience": "More than 30 years",
+    "degree": "Masters",
+    "bio": "Professor Dr. Rowshan Mamtaz is a distinguished academic, environmental engineer, and pioneering woman in engineering education in Bangladesh. She holds the distinction of being the first female professor in the Department of Civil Engineering at BUET.\nProfessor Mamtaz earned both her Bachelor's and Master's degrees in Civil Engineering from BUET before completing her PhD in Environmental Engineering at the University of Strathclyde, United Kingdom. She has built a distinguished academic career at BUET, contributing to teaching, research, and institutional leadership in environmental engineering.\nThroughout her career, Professor Mamtaz has held several significant leadership positions. She served as the first female Director of the Centre for Environmental and Resource Management (CERM) from 2014 to 2019 and became the first female Director of the International Training Network (ITN-BUET) in December 2024. Through her leadership, she has made significant contributions to strengthening research, professional training, and capacity development in water, sanitation, and hygiene (WASH).\nShe also served as the Provost of BUET Chattri Hall (xx-xx).\nBeyond BUET, Professor Mamtaz's professional journey also took her to Australia, where she worked for an engineering consulting company while living close to her only daughter. This chapter of her career reflects her ability to adapt her professional expertise to a different working environment while prioritising family commitments. Her experience illustrates how women can navigate different career paths and make personal choices without giving up their professional identities.",
+    "achievements": "Leadership milestones: \n• First female professor in Civil Engineering at BUET. She broke a historic gender barrier in the Department of Civil Engineering at Bangladesh University of Engineering and Technology.\n• First female Director of CERM. She led the Centre for Environmental and Resource Management from 2014 to 2019.\n• First female Director of ITN-BUET. Taking on this role in December 2024, she became the first woman to lead the International Training Network at BUET.",
+    "links": []
+  },
+  {
+    "slug": "ismat-hossain",
+    "name": "Ismat Hossain",
+    "department": "Architecture",
+    "batch": 1993,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Academia, Research & Education",
+      "Environment & Sustainability"
+    ],
+    "jobTitle": "Doctoral student and Adjunct Assistant Professor",
+    "company": "Department of Architecture, University of Wisconsin Milwaukee",
+    "photoUrl": "/photos/ismat-hossain.jpg",
+    "country": "United States",
+    "experience": "16 - 30 years",
+    "degree": "Bachelors",
+    "bio": "Ismat is an architect and educator. She is currently a Doctoral student at the Department of Architecture at UW-Milwaukee and also teaches there as an Adjunct Assistant Professor. Ismat has an interdisciplinary approach towards her work and believes in meaningful collaboration between theory, research and design. She completed her B. Arch from the Bangladesh University of Engineering and Technology in 2001 and jointly founded the architectural practice DESHi. In 2002, competing with several other leading practices, DESHi won the joint first prize for the design of the North South University Campus in Bashundhara. In 2005 Ismat enrolled in the M. Arch program at the Dessau Institute of Architecture in Germany. Her master’s thesis titled “Reciprocal Places: the performative ‘becoming’ of ‘correlate space’”, examines issues of space, identity and diaspora as it coalesces across time and place. After completing her master’s degree in architecture she was offered an internship at Zaha Hadid and Associates in London. While in London she applied for a teaching position at North South University. Ismat always wanted to establish her practice in Bangladesh, so she came back and joined the newly formed Department of Architecture at NSU in 2006. Ismat has extensive experience as a practicing architect and has won multiple design awards. Ismat became a mother in 2007 and had her second child in 2011. In 2014 she established her own design practice titled SHWO. As she raised her two children, she also built a dedicated career in academia and contributed largely to the growth of the department at NSU. Ismat’s research interests cover areas in indigenous building practices, diaspora and place-making, marginalized communities and settlements, urban ecology and landscape, responsive environments and sensory perceptions of space, sustainability and green roof design, aging and the built environment, post-occupancy evaluations, alternate housing models. She has vast experience as an architect, full-time faculty, design mentor, facilitator, curating exhibitions, and competition juror.  In 2023 Ismat enrolled in the PhD program UW-Milwaukee. Her current research investigates aging and the built environment in context of shifting demographics and a post-capitalist, climate disaster prone world. In addition to working towards her PhD, she is also completing the final semester for a Graduate Certificate in Applied Gerontology at UWM.",
+    "achievements": "2026\nARCC King Student Medal for Excellence in Architectural + Environmental Design Research\n2026\nHelen Bader Age and Community Scholarship\n2026\nNana Kirk Student Travel Scholarship \n2023\nChancellor’s Graduate Award\n2009\nBerger Award for Excellence in Architecture\nFor the design of the residence ‘Kolyan’ Commendation Award \nInternational Design Competition for the Liberation War Museum, Agargaon Dhaka\n2002\nJoint-First Prize \nInternational Design Competition for the North South University Campus at Dhaka",
+    "links": [
+      "https://www.linkedin.com/in/ismat-hossain-129289b0/"
+    ]
+  },
+  {
+    "slug": "renoa-choudhury",
+    "name": "Renoa Choudhury",
+    "department": "Mechanical Engineering",
+    "batch": 2012,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Academia, Research & Education",
+      "Science, Technology & Innovation"
+    ],
+    "jobTitle": "T32 Postdoctoral Fellow",
+    "company": "University of Florida",
+    "photoUrl": "/photos/renoa-choudhury.jpg",
+    "country": "United States",
+    "experience": "Less than 5 years",
+    "degree": "Bachelors",
+    "bio": "Dr. Renoa Choudhury is a T32 Postdoctoral Trainee in the NIH-funded Translational Research in Aging and Mobility (TRAM) program at the University of Florida (UF). She is a mechanical engineer by education and a movement scientist by training. Her research focuses on identifying biomechanical targets to guide interventions in aging and rehabilitation.\nShe earned her B.Sc. in Mechanical Engineering from BUET in 2017. After working as a Production Engineer at BAT Bangladesh, she moved to the United States in 2019, earning her M.Sc. and Ph.D. in Mechanical Engineering from the University of Central Florida. A defining moment in her doctoral journey came when she took portable force plates and accelerometers beyond the laboratory to conduct fall risk assessments in senior living communities across Central Florida. Working directly with older adults, she discovered her passion for understanding human movement and applying her engineering knowledge to address real-world challenges in aging and mobility.\nIn 2024, she joined Virginia Tech as a Postdoctoral Associate, investigating movement adaptations and rehabilitation outcomes following musculoskeletal disease, injury, and surgery. Her growing curiosity about the neural control of movement led her to pursue her current traineeship at the UF College of Medicine, where she integrates biomechanics, neuroimaging, and machine learning to investigate mobility decline in older adults with mild cognitive impairment.\nHer long-term goal is to become an independent investigator in aging and fall prevention research and translate neuromechanical insights into scalable, technology-driven interventions that promote mobility and healthy aging. She is also passionate about supporting future scientists and engineers and making biomechanics more accessible through mentorship and STEM outreach.",
+    "achievements": "Dr. Renoa Choudhury has earned several competitive research fellowships, scholarships, and professional recognitions throughout her academic career.\nDuring her doctoral training at the University of Central Florida (2020-2024), she was awarded the UCF Multidisciplinary Doctoral Fellowship, the Frank M. Hubbard Engineering Scholarship, the David T. and Jane M. Donaldson Memorial Scholarship, and an NIH Administrative Supplement as a predoctoral trainee. She also received the Judges' Choice Award at the 2021 UCF Student Scholar Symposium.\nAfter completing her Ph.D., he secured the NIH Research Supplement to Promote Diversity in Health-Related Research in 2024, funded by the National Institute of Arthritis and Musculoskeletal and Skin Diseases, to pursue postdoctoral research in biomechanics and orthopedic rehabilitation at Virginia Tech. In 2025, she was named a Research and Innovation Postdoctoral Scholar by Virginia Tech’s Office of Research and Innovation and received the NextGen Biomechanics Travel Award from the American Society of Biomechanics.\nMost recently, she was awarded a competitive NIH-funded T32 traineeship in the Translational Research in Aging and Mobility (TRAM) program at the University of Florida, supported by the National Institute on Aging. Through this traineeship, she is expanding her expertise in neuroscience and machine learning to establish an independent research career focused on reserving mobility, preventing falls, and promoting healthy aging.\nHer scientific contributions include more than 10 peer-reviewed journal articles and four full-length peer-reviewed conference papers, as well as research presentations at national and international scientific conferences.\nBeyond her research accomplishments, Dr. Choudhury has mentored several undergraduate, graduate, and medical students in research settings and served as a mentor in the Empowerment in Motion Mentoring Program. She has also contributed to making science more accessible through STEM outreach initiatives such as National Biomechanics Day and Scientist in Every Florida School.",
+    "links": [
+      "https://www.linkedin.com/in/renoa/",
+      "https://scholar.google.com/citations?user=a5pf9AcAAAAJ&hl=en",
+      "https://directory.ufhealth.org/choudhury-renoa",
+      "https://hobi.med.ufl.edu/education/translational-research-in-aging-and-mobility-postdoctoral-training-program/fellows/",
+      "https://www.research.vt.edu/about/postdoctoral-associates/research-innovation-postdoctoral-scholar-program/current-scholars/choudhury-renoa.html",
+      "https://grad.cecs.ucf.edu/fellowships/"
     ]
   }
 ]
