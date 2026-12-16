@@ -58,7 +58,6 @@ function Profile() {
     ["Current job title", a.jobTitle],
     ["Current company", a.company],
     ["Professional experience", a.experience],
-    ["Highest degree from BUET", a.degree],
     ["Country of residence", a.country],
   ].filter(([, value]) => value !== "");
 

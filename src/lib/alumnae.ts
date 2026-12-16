@@ -14,7 +14,6 @@ export type AlumnaSummary = {
 export type AlumnaProfile = AlumnaSummary & {
   country: string;
   experience: string;
-  degree: string;
   bio: string;
   achievements: string;
   links: string[];

@@ -39,7 +39,6 @@ const COLUMNS = {
   achievements: "significant achievements",
   links: "relevant links",
   consent: "declaration",
-  degree: "highest degree",
   photo: "recent portrait",
 } as const;
 
@@ -139,7 +138,6 @@ export function rowsToProfiles(rows: string[][], options: { requireConsent?: boo
       photoUrl: drivePhotoUrl(cell(row, "photo")),
       country: COUNTRIES[country.toLowerCase()] ?? country,
       experience: experience === "" || /year/i.test(experience) ? experience : `${experience} years`,
-      degree: clean(cell(row, "degree")),
       bio: cell(row, "bio").trim(),
       achievements: cell(row, "achievements").trim(),
       links: [...new Set(links)],
