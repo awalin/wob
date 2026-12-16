@@ -54,6 +54,7 @@ function Index() {
       </PageHero>
 
       <section className="mx-auto max-w-5xl px-5 py-14">
+        <img src={`${import.meta.env.BASE_URL}buet-logo.png`} alt="BUET logo" width={96} height={96} className="mb-5 size-20 sm:size-24" />
         <h2 className="font-serif text-3xl font-bold text-primary sm:text-4xl">
           We are <span className="font-normal italic text-orange">builders.</span>
         </h2>
