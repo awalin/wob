@@ -2,6 +2,8 @@ import { Link } from "@tanstack/react-router";
 
 import { SUBMIT_FORM_URL } from "@/lib/site";
 
+const whiteLogo = `${import.meta.env.BASE_URL}BUETLogo_White.png`;
+
 const navLink =
   "border-b-2 border-transparent py-1 text-sm font-medium text-foreground/80 transition-colors hover:text-primary sm:text-base";
 const activeNav = { className: "border-tomato! text-foreground! font-semibold" };
@@ -52,7 +54,9 @@ export function PageHero({ title, subtitle, children }: { title: string; subtitl
         <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-8 -z-10 hidden w-[34%] items-end gap-4 lg:flex">
           <span className="h-[68%] flex-1 rounded-t-full bg-orange" />
           <span className="h-[88%] flex-1 rounded-t-full bg-mustard" />
-          <span className="h-[56%] flex-1 rounded-t-full bg-tomato" />
+          <span className="flex h-[56%] flex-1 items-start justify-center rounded-t-full bg-tomato pt-[18%]">
+              <img src={whiteLogo} alt="" className="w-[70%]" />
+            </span>
         </div>
         <div className="lg:max-w-[60%]">
         <h1 className="font-serif text-4xl leading-tight font-bold sm:text-5xl">{title}</h1>
@@ -66,7 +70,9 @@ export function PageHero({ title, subtitle, children }: { title: string; subtitl
         <div aria-hidden="true" className="mt-8 flex h-24 items-end justify-end gap-3 lg:hidden">
           <span className="h-[75%] w-14 rounded-t-full bg-orange" />
           <span className="h-full w-14 rounded-t-full bg-mustard" />
-          <span className="h-[60%] w-14 rounded-t-full bg-tomato" />
+          <span className="flex h-[60%] w-14 items-start justify-center rounded-t-full bg-tomato pt-3">
+            <img src={whiteLogo} alt="" className="w-[70%]" />
+          </span>
         </div>
       </div>
     </section>
