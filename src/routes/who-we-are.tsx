@@ -31,19 +31,6 @@ function WhoWeAre() {
     <>
       <PageHero title="Who We Are" subtitle="Every woman has a story. Every story has the power to inspire." />
       <div className="mx-auto max-w-5xl space-y-8 px-5 py-10">
-        <section>
-          <p className={p}>
-            BUET has nurtured generations of remarkable people, yet the achievements of its women, historically
-            underrepresented at the institution, often remain outside the spotlight. Women of BUET is a space to
-            recognise, share and celebrate their stories across engineering, architecture, research, education,
-            entrepreneurship, the arts and public service.
-          </p>
-          <p className={p}>
-            As BUET marks 150 years, we bring together women across generations, from those who paved the way to those
-            shaping the future.
-          </p>
-        </section>
-
         <div className="grid gap-5 md:grid-cols-3">
           <section className={card}>
             <h2 className={cardTitle}>How We Put This Together</h2>
@@ -73,8 +60,8 @@ function WhoWeAre() {
           <section className={card}>
             <h2 className={cardTitle}>Our Approach</h2>
             <p className={cardText}>
-              Profiles draw on information from alumni, nominators and public sources. We aim to be accurate, welcome
-              corrections, and seek to celebrate BUET women, not to rank or compare them.
+              BUET has nurtured generations of remarkable people, yet the achievements of its women, historically underrepresented at the institution, often remain outside the spotlight. We aim to be accurate, welcome
+              corrections, and seek to celebrate BUET women, not to rank or compare them. Profiles draw on information from alumni, nominators and public sources. 
             </p>
           </section>
         </div>

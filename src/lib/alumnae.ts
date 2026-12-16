@@ -36,7 +36,11 @@ export function getFeatured<T extends AlumnaSummary>(list: T[], count = FEATURED
     .slice(0, count);
 }
 
-/** Directory order: alphabetical by first name; year filters the HSC batch, and 0 and dept "" mean no filter. */
+/** Earliest batch first, then alphabetical; alumnae without a batch come last. */
+const byBatchThenName = (a: AlumnaSummary, b: AlumnaSummary) =>
+  (a.batch ?? Infinity) - (b.batch ?? Infinity) || byName(a, b);
+
+/** Directory order: earliest HSC batch first, then by first name; year filters the HSC batch, and 0 and dept "" mean no filter. */
 export function filterAlumnae<T extends AlumnaSummary>(list: T[], filters: { year?: number; dept?: string; q?: string } = {}): T[] {
   const { year = 0, dept = "", q = "" } = filters;
   const terms = q.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
@@ -46,7 +50,7 @@ export function filterAlumnae<T extends AlumnaSummary>(list: T[], filters: { yea
       const text = [a.name, a.department, a.batch, ...a.areas, a.jobTitle, a.company].join(" ").toLocaleLowerCase();
       return terms.every((term) => text.includes(term));
     })
-    .sort(byName);
+    .sort(byBatchThenName);
 }
 
 export function paginate<T>(list: T[], page: number, size = PAGE_SIZE) {

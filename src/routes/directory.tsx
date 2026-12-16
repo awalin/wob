@@ -52,7 +52,7 @@ function Directory() {
 
   return (
     <>
-      <PageHero title="Directory" subtitle="Every alumna in our community, listed alphabetically. Select a profile to read her full story."/>
+      <PageHero title="Directory" subtitle="Every alumna in our community, listed by year, earliest first. Select a profile to read her full story."/>
 
       <section>
         <div className="mx-auto max-w-5xl px-5 py-10">

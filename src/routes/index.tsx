@@ -54,14 +54,15 @@ function Index() {
       </PageHero>
 
       <section>
-        <div className="mx-auto max-w-5xl px-5 py-14">
+        <div className="mx-auto max-w-5xl px-5 py-10">
         <h2 className="font-serif text-3xl font-bold text-primary sm:text-4xl">
           We are <span className="font-normal italic text-orange">builders.</span>
         </h2>
-        <p className="font-serif text-lg leading-relaxed font-light">
-          For decades, women graduating from Bangladesh University of Engineering and Technology had gone on to
-          lead in industry, research, public service and design. This is a place to find them, celebrate them and
-          learn from their paths.
+        <p className="mt-5 font-serif text-lg leading-relaxed font-light">
+      For decades, women graduating from Bangladesh University of Engineering and Technology had lead in industry, research, public service and design. This is a space to recognise, share and celebrate their stories.
+
+
+          As BUET marks 150 years, we bring together women across generations, from those who paved the way to those shaping the future.
         </p>
         </div>
       </section>
