@@ -52,13 +52,14 @@ function Directory() {
 
   return (
     <>
-      <PageHero title="Directory" />
+      <PageHero title="Directory">
+        <p className="max-w-2xl font-serif text-lg leading-relaxed font-light">
+            Every alumna in our community, listed alphabetically. Select a profile to read her full story.
+          </p>
+      </PageHero>
 
       <section className="bg-secondary/60">
         <div className="mx-auto max-w-5xl px-5 py-10">
-          <p className="max-w-2xl font-serif text-lg leading-relaxed font-light">
-            Every alumna in our community, listed alphabetically. Select a profile to read her full story.
-          </p>
           <div className="mt-8 flex flex-col gap-6 lg:flex-row lg:items-end">
             <div className="flex min-w-0 flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-end sm:gap-6">
             <label className="flex flex-col text-sm text-muted-foreground">
