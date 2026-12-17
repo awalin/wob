@@ -42,7 +42,7 @@ export const Route = createFileRoute("/our-stories")({
 });
 
 const selectClass =
-  "w-full border-0 border-b-2 border-foreground/40 bg-transparent py-2 pr-8 text-base text-foreground focus:border-primary focus:outline-hidden";
+  "w-full border-0 border-b-2 border-foreground/40 bg-transparent py-2 pr-6 text-sm text-foreground focus:border-primary focus:outline-hidden";
 
 function Directory() {
   const { page, year, gradYear, dept, q } = Route.useSearch();
@@ -57,9 +57,8 @@ function Directory() {
 
       <section>
         <div className="mx-auto max-w-5xl px-5 py-10">
-          <div className="mt-8 flex flex-col gap-6 lg:flex-row lg:items-end">
-            <div className="min-w-0">
-            <div className="grid grid-cols-1 gap-4 sm:grid-cols-3 sm:gap-6">
+          <div className="mt-8">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-[1fr_1fr_1.4fr_1.6fr] lg:items-end lg:gap-5">
             <label className="flex flex-col text-sm text-muted-foreground">
               HSC Year
               <select
@@ -99,20 +98,10 @@ function Directory() {
                 ))}
               </select>
             </label>
-            </div>
-            {/* Fixed-height row so the layout doesn't jump when the link appears. */}
-            <div className="mt-3 h-6">
-              {filtered ? (
-                <Link to="/our-stories" className="text-sm font-medium text-primary underline underline-offset-4">
-                  Clear all
-                </Link>
-              ) : null}
-            </div>
-            </div>
             <form
               role="search"
               aria-label="Directory search"
-              className="w-full lg:ml-auto lg:w-72 lg:shrink-0"
+              className="w-full min-w-0"
               onSubmit={(event) => {
                 event.preventDefault();
                 const query = String(new FormData(event.currentTarget).get("q") ?? "").trim();
@@ -128,13 +117,22 @@ function Directory() {
                   type="search"
                   defaultValue={q}
                   placeholder="Name, company, or keyword"
-                  className="min-w-0 flex-1 border-0 border-b-2 border-foreground/40 bg-transparent py-2 text-base text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-hidden"
+                  className="min-w-0 flex-1 border-0 border-b-2 border-foreground/40 bg-transparent py-2 text-sm text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-hidden"
                 />
                 <button type="submit" className="shrink-0 rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
                   Search
                 </button>
               </div>
             </form>
+          </div>
+          {/* Fixed-height row so the layout doesn't jump when the link appears. */}
+          <div className="mt-3 h-6">
+            {filtered ? (
+              <Link to="/our-stories" className="text-sm font-medium text-primary underline underline-offset-4">
+                Clear all
+              </Link>
+            ) : null}
+          </div>
           </div>
         </div>
       </section>
