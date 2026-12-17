@@ -20,7 +20,7 @@ export function SiteHeader() {
             Home
           </Link>
           <Link to="/directory" className={navLink} activeProps={activeNav}>
-            Directory
+            Our Stories
           </Link>
           <Link to="/who-we-are" className={navLink} activeProps={activeNav}>
             Who We Are

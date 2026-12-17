@@ -41,7 +41,7 @@ function Index() {
           to="/directory"
           className="mt-6 inline-flex rounded-full bg-primary px-7 py-3 text-lg font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
         >
-          Browse the directory
+          Browse Our Stories
         </Link>
         <a
           href={SUBMIT_FORM_URL}
@@ -77,7 +77,7 @@ function Index() {
             ))}
           </div>
           <Link to="/directory" className="mt-8 inline-block font-medium text-primary underline underline-offset-4 hover:text-tomato">
-            See all {alumnae.length} alumnae in the directory
+            See all {alumnae.length} alumnae in Our Stories
           </Link>
         </div>
       </section>

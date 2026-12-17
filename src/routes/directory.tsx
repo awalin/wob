@@ -18,7 +18,7 @@ const searchSchema = z.object({
   q: z.string().default("").catch(""),
 });
 
-const description = "Browse all Women of BUET alumnae. Search the directory and filter by year of HSC, year of graduation or department.";
+const description = "Browse all Women of BUET alumnae. Search Our Stories and filter by year of HSC, year of graduation or department.";
 
 export const Route = createFileRoute("/directory")({
   validateSearch: searchSchema,
@@ -28,9 +28,9 @@ export const Route = createFileRoute("/directory")({
   },
   head: () => ({
     meta: [
-      { title: "Directory — Women of BUET" },
+      { title: "Our Stories — Women of BUET" },
       { name: "description", content: description },
-      { property: "og:title", content: "Directory — Women of BUET" },
+      { property: "og:title", content: "Our Stories — Women of BUET" },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -53,7 +53,7 @@ function Directory() {
 
   return (
     <>
-      <PageHero title="Directory" subtitle="Every alumna in our community, listed by year, earliest first. Select a profile to read her full story."/>
+      <PageHero title="Our Stories" subtitle="Every alumna in our community, listed by year, earliest first. Select a profile to read her full story."/>
 
       <section>
         <div className="mx-auto max-w-5xl px-5 py-10">
