@@ -42,7 +42,7 @@ export const Route = createFileRoute("/our-stories")({
 });
 
 const selectClass =
-  "w-full border-0 border-b-2 border-foreground/40 bg-transparent py-2 pr-8 text-base text-foreground focus:border-primary focus:outline-hidden sm:w-auto";
+  "w-full border-0 border-b-2 border-foreground/40 bg-transparent py-2 pr-8 text-base text-foreground focus:border-primary focus:outline-hidden";
 
 function Directory() {
   const { page, year, gradYear, dept, q } = Route.useSearch();
@@ -58,7 +58,8 @@ function Directory() {
       <section>
         <div className="mx-auto max-w-5xl px-5 py-10">
           <div className="mt-8 flex flex-col gap-6 lg:flex-row lg:items-end">
-            <div className="flex min-w-0 flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-end sm:gap-6">
+            <div className="min-w-0">
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-3 sm:gap-6">
             <label className="flex flex-col text-sm text-muted-foreground">
               HSC Year
               <select
@@ -98,11 +99,15 @@ function Directory() {
                 ))}
               </select>
             </label>
-            {filtered ? (
-              <Link to="/our-stories" className="py-2 text-sm font-medium text-primary underline underline-offset-4">
-              Clear all
-              </Link>
-            ) : null}
+            </div>
+            {/* Fixed-height row so the layout doesn't jump when the link appears. */}
+            <div className="mt-3 h-6">
+              {filtered ? (
+                <Link to="/our-stories" className="text-sm font-medium text-primary underline underline-offset-4">
+                  Clear all
+                </Link>
+              ) : null}
+            </div>
             </div>
             <form
               role="search"
