@@ -64,7 +64,7 @@ function Index() {
 
           As BUET marks 150 years, we bring together women across generations, from those who paved the way to those shaping the future.
         </p>
-        </div>b
+        </div>
       </section>
 
       <section className="bg-secondary/60">
