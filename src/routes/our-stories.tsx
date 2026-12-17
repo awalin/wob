@@ -18,7 +18,7 @@ const searchSchema = z.object({
   q: z.string().default("").catch(""),
 });
 
-const description = "Browse all Women of BUET alumnae. Search Our Stories and filter by year of HSC, year of graduation or department.";
+const description = "Browse all Women of BUET alumnae. Search Our Stories and filter by HSC year, graduation year or department.";
 
 export const Route = createFileRoute("/our-stories")({
   validateSearch: searchSchema,
@@ -60,7 +60,7 @@ function Directory() {
           <div className="mt-8 flex flex-col gap-6 lg:flex-row lg:items-end">
             <div className="flex min-w-0 flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-end sm:gap-6">
             <label className="flex flex-col text-sm text-muted-foreground">
-              Year of HSC
+              HSC Year
               <select
                 className={selectClass}
                 value={year}
@@ -73,7 +73,7 @@ function Directory() {
               </select>
             </label>
             <label className="flex flex-col text-sm text-muted-foreground">
-              Year of Graduation
+              Graduation Year
               <select
                 className={selectClass}
                 value={gradYear}
