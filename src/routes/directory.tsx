@@ -6,18 +6,19 @@ import { AlumnaCard } from "@/components/alumna-card";
 import { PageHero } from "@/components/site-chrome";
 import { LoadError, NotFound } from "@/components/route-states";
 import { alumnaeListQuery } from "@/lib/alumnae-queries";
-import { filterAlumnae, listDepartments, listYears, PAGE_SIZE, paginate } from "@/lib/alumnae";
+import { filterAlumnae, listDepartments, listGraduationYears, listYears, PAGE_SIZE, paginate } from "@/lib/alumnae";
 
-const defaults = { page: 1, year: 0, dept: "", q: "" };
+const defaults = { page: 1, year: 0, gradYear: 0, dept: "", q: "" };
 
 const searchSchema = z.object({
   page: z.number().int().default(1).catch(1),
   year: z.number().int().default(0).catch(0),
+  gradYear: z.number().int().default(0).catch(0),
   dept: z.string().default("").catch(""),
   q: z.string().default("").catch(""),
 });
 
-const description = "Browse all Women of BUET alumnae. Search the directory and filter by year of admission or department.";
+const description = "Browse all Women of BUET alumnae. Search the directory and filter by year of HSC, year of graduation or department.";
 
 export const Route = createFileRoute("/directory")({
   validateSearch: searchSchema,
@@ -44,11 +45,11 @@ const selectClass =
   "w-full border-0 border-b-2 border-foreground/40 bg-transparent py-2 pr-8 text-base text-foreground focus:border-primary focus:outline-hidden sm:w-auto";
 
 function Directory() {
-  const { page, year, dept, q } = Route.useSearch();
+  const { page, year, gradYear, dept, q } = Route.useSearch();
   const navigate = Route.useNavigate();
   const { data: alumnae } = useSuspenseQuery(alumnaeListQuery());
-  const result = paginate(filterAlumnae(alumnae, { year, dept, q }), page);
-  const filtered = year !== 0 || dept !== "" || q !== "";
+  const result = paginate(filterAlumnae(alumnae, { year, gradYear, dept, q }), page);
+  const filtered = year !== 0 || gradYear !== 0 || dept !== "" || q !== "";
 
   return (
     <>
@@ -59,7 +60,7 @@ function Directory() {
           <div className="mt-8 flex flex-col gap-6 lg:flex-row lg:items-end">
             <div className="flex min-w-0 flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-end sm:gap-6">
             <label className="flex flex-col text-sm text-muted-foreground">
-              Year of Admission
+              Year of HSC
               <select
                 className={selectClass}
                 value={year}
@@ -67,6 +68,19 @@ function Directory() {
               >
                 <option value={0}>All years</option>
                 {listYears(alumnae).map((y) => (
+                  <option key={y} value={y}>{y}</option>
+                ))}
+              </select>
+            </label>
+            <label className="flex flex-col text-sm text-muted-foreground">
+              Year of Graduation
+              <select
+                className={selectClass}
+                value={gradYear}
+                onChange={(e) => navigate({ to: ".", search: (prev) => ({ ...prev, gradYear: Number(e.target.value), page: 1 }) })}
+              >
+                <option value={0}>All years</option>
+                {listGraduationYears(alumnae).map((y) => (
                   <option key={y} value={y}>{y}</option>
                 ))}
               </select>
@@ -134,11 +148,11 @@ function Directory() {
 
         {result.totalPages > 1 ? (
           <nav aria-label="Pagination" className="mt-12 flex flex-wrap items-center justify-center gap-2">
-            <PageLink page={result.page - 1} disabled={result.page === 1} label="Previous" year={year} dept={dept} q={q} />
+            <PageLink page={result.page - 1} disabled={result.page === 1} label="Previous" year={year} gradYear={gradYear} dept={dept} q={q} />
             {Array.from({ length: result.totalPages }, (_, i) => i + 1).map((n) => (
-              <PageLink key={n} page={n} current={n === result.page} label={String(n)} ariaLabel={`Page ${n}`} year={year} dept={dept} q={q} />
+              <PageLink key={n} page={n} current={n === result.page} label={String(n)} ariaLabel={`Page ${n}`} year={year} gradYear={gradYear} dept={dept} q={q} />
             ))}
-            <PageLink page={result.page + 1} disabled={result.page === result.totalPages} label="Next" year={year} dept={dept} q={q} />
+            <PageLink page={result.page + 1} disabled={result.page === result.totalPages} label="Next" year={year} gradYear={gradYear} dept={dept} q={q} />
           </nav>
         ) : null}
       </section>
@@ -147,7 +161,7 @@ function Directory() {
 }
 
 function PageLink(props: {
-  page: number; label: string; year: number; dept: string; q: string;
+  page: number; label: string; year: number; gradYear: number; dept: string; q: string;
   ariaLabel?: string; current?: boolean; disabled?: boolean;
 }) {
   const base = "inline-flex min-w-10 items-center justify-center rounded-md border px-3 py-2 text-sm font-medium";
@@ -157,7 +171,7 @@ function PageLink(props: {
   return (
     <Link
       to="/directory"
-      search={{ page: props.page, year: props.year, dept: props.dept, q: props.q }}
+      search={{ page: props.page, year: props.year, gradYear: props.gradYear, dept: props.dept, q: props.q }}
       aria-label={props.ariaLabel ?? `${props.label} page`}
       aria-current={props.current ? "page" : undefined}
       className={`${base} ${props.current ? "border-primary bg-primary text-primary-foreground" : "border-border text-primary hover:bg-secondary"}`}

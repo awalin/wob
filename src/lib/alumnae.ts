@@ -4,6 +4,8 @@ export type AlumnaSummary = {
   name: string;
   department: string;
   batch: number | null;
+  /** Year of Bachelors graduation; left out when the sheet has none. */
+  graduationYear?: number;
   areas: string[];
   jobTitle: string;
   company: string;
@@ -13,7 +15,6 @@ export type AlumnaSummary = {
 
 export type AlumnaProfile = AlumnaSummary & {
   country: string;
-  graduationYear: number | null;
   bio: string;
   achievements: string;
   links: string[];
@@ -41,13 +42,13 @@ const byBatchThenName = (a: AlumnaSummary, b: AlumnaSummary) =>
   (a.batch ?? Infinity) - (b.batch ?? Infinity) || byName(a, b);
 
 /** Directory order: earliest HSC batch first, then by first name; year filters the HSC batch, and 0 and dept "" mean no filter. */
-export function filterAlumnae<T extends AlumnaSummary>(list: T[], filters: { year?: number; dept?: string; q?: string } = {}): T[] {
-  const { year = 0, dept = "", q = "" } = filters;
+export function filterAlumnae<T extends AlumnaSummary>(list: T[], filters: { year?: number; gradYear?: number; dept?: string; q?: string } = {}): T[] {
+  const { year = 0, gradYear = 0, dept = "", q = "" } = filters;
   const terms = q.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
   return list
-    .filter((a) => (year === 0 || a.batch === year) && (dept === "" || a.department === dept))
+    .filter((a) => (year === 0 || a.batch === year) && (gradYear === 0 || a.graduationYear === gradYear) && (dept === "" || a.department === dept))
     .filter((a) => {
-      const text = [a.name, a.department, a.batch, ...a.areas, a.jobTitle, a.company].join(" ").toLocaleLowerCase();
+      const text = [a.name, a.department, a.batch, a.graduationYear ?? "", ...a.areas, a.jobTitle, a.company].join(" ").toLocaleLowerCase();
       return terms.every((term) => text.includes(term));
     })
     .sort(byBatchThenName);
@@ -66,6 +67,9 @@ export function paginate<T>(list: T[], page: number, size = PAGE_SIZE) {
 
 export const listYears = (list: AlumnaSummary[]) =>
   [...new Set(list.flatMap((a) => (typeof a.batch === "number" && Number.isInteger(a.batch) ? [a.batch] : [])))].sort((a, b) => a - b);
+
+export const listGraduationYears = (list: AlumnaSummary[]) =>
+  [...new Set(list.flatMap((a) => (typeof a.graduationYear === "number" && Number.isInteger(a.graduationYear) ? [a.graduationYear] : [])))].sort((a, b) => a - b);
 
 export const listDepartments = (list: AlumnaSummary[]) =>
   [...new Set(list.map((a) => a.department).filter(Boolean))].sort((a, b) => a.localeCompare(b));

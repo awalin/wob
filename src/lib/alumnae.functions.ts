@@ -6,8 +6,8 @@ import profiles from "@/data/alumnae.json";
 const all = profiles as AlumnaProfile[];
 
 export async function listAlumnae(): Promise<AlumnaSummary[]> {
-  return all.map(({ slug, name, department, batch, areas, jobTitle, company, photoUrl }) => ({
-    slug, name, department, batch, areas, jobTitle, company, photoUrl,
+  return all.map(({ slug, name, department, batch, graduationYear, areas, jobTitle, company, photoUrl }) => ({
+    slug, name, department, batch, ...(graduationYear ? { graduationYear } : {}), areas, jobTitle, company, photoUrl,
   }));
 }
 

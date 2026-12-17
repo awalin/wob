@@ -138,7 +138,7 @@ export function rowsToProfiles(rows: string[][], options: { requireConsent?: boo
       company: clean(cell(row, "org")),
       photoUrl: drivePhotoUrl(cell(row, "photo")),
       country: COUNTRIES[country.toLowerCase()] ?? country,
-      graduationYear,
+      ...(graduationYear === null ? {} : { graduationYear }),
       bio: cell(row, "bio").trim(),
       achievements: cell(row, "achievements").trim(),
       links: [...new Set(links)],

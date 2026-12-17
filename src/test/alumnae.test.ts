@@ -81,6 +81,9 @@ describe("sheet rules", () => {
     expect(out.map((p) => p.batch)).toEqual([1998, null]);
     expect(filterAlumnae(out, { year: 1998 }).map((p) => p.name)).toEqual(["Amina Rahman"]);
     expect(filterAlumnae(out, { year: 2004 })).toEqual([]);
+    expect(out[0]?.graduationYear).toBe(2004);
+    expect(out[1] && "graduationYear" in out[1]).toBe(true);
+    expect(filterAlumnae(out, { gradYear: 2004 }).map((p) => p.name)).toEqual(["Amina Rahman"]);
   });
 
   it("reads quoted CSV cells with commas and line breaks", () => {
