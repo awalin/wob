@@ -109,7 +109,7 @@ function Directory() {
               }}
             >
               <label htmlFor="directory-search" className="text-sm text-muted-foreground">Search alumnae</label>
-              <div className="flex items-stretch gap-2">
+              <div className="flex items-center gap-2">
                 <input
                   key={q}
                   id="directory-search"
@@ -119,7 +119,7 @@ function Directory() {
                   placeholder="Name, company, or keyword"
                   className="min-w-0 flex-1 border-0 border-b-2 border-foreground/40 bg-transparent py-2 text-sm text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-hidden"
                 />
-                <button type="submit" className="shrink-0 rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                <button type="submit" className="shrink-0 rounded-full bg-primary px-3.5 py-1 text-xs font-medium text-primary-foreground hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
                   Search
                 </button>
               </div>
