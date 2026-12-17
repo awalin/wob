@@ -86,6 +86,11 @@ describe("sheet rules", () => {
     expect(filterAlumnae(out, { gradYear: 2004 }).map((p) => p.name)).toEqual(["Amina Rahman"]);
   });
 
+  it("keeps rows without an HSC year or a recognised department", () => {
+    const out = rowsToProfiles([header, row("Nadia", "Islam", "", "", PUBLISH)]);
+    expect(out.map((p) => [p.name, p.batch, p.department])).toEqual([["Nadia Islam", null, ""]]);
+  });
+
   it("reads quoted CSV cells with commas and line breaks", () => {
     expect(parseCsv('a,"b, ""c""\nd"\r\ne,f\n')).toEqual([["a", 'b, "c"\nd'], ["e", "f"]]);
   });

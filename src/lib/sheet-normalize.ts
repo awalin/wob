@@ -97,8 +97,8 @@ const toSlug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replac
 
 /**
  * Turns sheet rows into public profiles. A row is published only when it has a first and last name,
- * a recognised department or HSC batch, and the "information provided is accurate" confirmation
- * (unless requireConsent is off). A later submission replaces an earlier one for the same person.
+ * and the "information provided is accurate" confirmation (unless requireConsent is off). Department
+ * and HSC year are optional. A later submission replaces an earlier one for the same person.
  */
 export function rowsToProfiles(rows: string[][], options: { requireConsent?: boolean } = {}): AlumnaProfile[] {
   const { requireConsent = true } = options;
@@ -115,7 +115,7 @@ export function rowsToProfiles(rows: string[][], options: { requireConsent?: boo
     const department = normalizeDepartment(cell(row, "dept"));
     const yearText = clean(cell(row, "year"));
     const batch = /^(19|20)\d{2}$/.test(yearText) ? Number(yearText) : null;
-    if (name === "" || (department === "" && batch === null)) continue;
+    if (name === "") continue;
     // Every entry needs the "information provided is accurate" confirmation. Self-submissions are
     // not also required to tick "consent to publication" (the form does not reliably record it).
     if (requireConsent && !/information provided is accurate/i.test(cell(row, "consent"))) continue;
