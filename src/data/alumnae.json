@@ -174,7 +174,7 @@
     "photoUrl": "/photos/awalin-sopan.jpg",
     "country": "United States",
     "graduationYear": 2007,
-    "bio": "Awalin Sopan is an AI and cybersecurity leader, visual artist, and community leader whose work bridges cutting-edge technology with human-centered storytelling. She is the Founder/CTO of SuprimaLabs for women's health, Chief AI Officer of MathForce, and Principal AI Engineer at a Fortune 500 company, where she leads the Cybersecurity AI Charter for secure agentic AI and threat modeling. Previously, she made history as the first Bangladeshi to serve as a White House Presidential Innovation Fellow, building an analytics platform for SBA to serve underserved communities to recover from the pandemic, and co-leading the GSA Responsible AI Community of Practice. Her background also includes principal data science roles at Sophos AI and Mandiant, peer-reviewed publications, and Computer Science post-graduate degree from the University of Maryland. Beyond technology, she celebrates her heritage through embroidery and painting, blending technical authority with creative intuition.",
+    "bio": "Awalin Nabila Sopan is a Principal AI Engineer at a Fortune 500 company, where she leads the Cybersecurity AI Charter. With a focus on secure agentic AI, multi-agent architectures, and AI pipeline threat modeling, she directs enterprise initiatives that bridge cutting-edge AI with rigorous security engineering. As means to use technology for social good, she also serves as Founder of SuprimaLabs (healthcare), Chief AI Officer of MathForce (education), and Fractional CTO in collaboration with bAILAbs.ai (environemnt), focusing on cyber-physical threat modeling for critical infrastructure.\n\nA former White House Presidential Innovation Fellow (2022–2023), Awalin served as Head of Data Science and Analytics at the U.S. Small Business Administration and Responsible AI initiatives as s senior advisor to the Biden Administration, helping under-served community recover from the pandemic. Previously, she built machine learning and cyber-defense applications for Google SecOps. \n\nAwalin holds a Master’s degree in Computer Science from the University of Maryland, College Park, where she conducted research in the Human-Computer Interaction Lab. She has published peer-reviewed work in IEEE VIS, KDD, and SIGCHI and spoken at the Grace Hopper Celebration and NASA Data Science Summit. Outside of technology, she is an artist and founder of Shopan with Ink & Needle.",
     "achievements": "White House Presidential Innovation Fellow, 2022: https://presidentialinnovationfellows.gov/projects/sba-synthesize-data-for-equitable-access/ \n\n\nSilicon Valley Women in Tech Finalist 2019, DC FemTech 2018\n\nLinkedIn: https://www.linkedin.com/in/awalinsopan/ \n\nGoogle Scholar: https://scholar.google.com/citations?user=lVYmUdEAAAAJ&hl=en \n\nhttps://www.humansofpublicservice.org/story/awalin-nabila-sopan",
     "links": [
       "https://presidentialinnovationfellows.gov/projects/sba-synthesize-data-for-equitable-access/",
@@ -3424,6 +3424,236 @@
     "links": [
       "https://scholar.google.com/citations?hl=en&user=2MZfZXEAAAAJ",
       "https://www.linkedin.com/in/zebun-nasreen-ahmed-6114271a/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3B7ZhLW5EaR%2BmILcqNlVZhuw%3D%3D"
+    ]
+  },
+  {
+    "slug": "dr-sumaiya-nazneen",
+    "name": "Dr. Sumaiya Nazneen",
+    "department": "Computer Science & Engineering",
+    "batch": 2005,
+    "areas": [
+      "Academia, Research & Education",
+      "Science, Technology & Innovation"
+    ],
+    "jobTitle": "Postdoctoral Research Fellow",
+    "company": "- Department of Biomedical Informatics, Harvard Medical School, USA. - Department of Neurology, Brigham and Women’s Hospital, USA.",
+    "photoUrl": "/photos/dr-sumaiya-nazneen.jpg",
+    "country": "United States",
+    "graduationYear": 2011,
+    "bio": "In July 2026, a scientific study investigating the genetic mechanisms of Parkinson’s disease appeared on the cover of Cell Genomics, attracting attention from Harvard Medical School, Mass General Brigham and the wider international scientific community. Behind this research is Dr. Sumaiya Nazeen, a Bangladeshi computational scientist whose work brings together engineering, genetics and medical science.\n\nAt Harvard Medical School and Brigham and Women’s Hospital, Sumaiya develops computational and statistical methods to uncover the genetic foundations of complex human diseases. Her research, alongside her affiliation with the Broad Institute of MIT and Harvard, contributes to a deeper understanding of disease mechanisms. Her scientific publications include contributions to leading journals such as Cell, Cell Genomics, Genome Biology, Blood and eLife.\n\nScientific excellence has been a defining characteristic of Sumaiya’s academic life. A recipient of the Chancellor’s and Prime Minister’s Gold Medals at BUET, she subsequently earned the prestigious International Fulbright Science and Technology Fellowship, completing her master’s and doctorate in Computer Science at MIT. Her research has also earned her the Ludwig Center Fellowship and Sudarsky Scholar Award.\n\nDespite her international accomplishments, Sumaiya maintains an active connection with Bangladesh through academic engagements, invited lectures at BUET and expert discussions on the future of higher education.\n\nFrom engineering classrooms in Bangladesh to the frontiers of genomic medicine, her work illustrates the extraordinary possibilities that emerge when scientific disciplines intersect in the pursuit of improving human lives.",
+    "achievements": "**Awards & Honours**\n- Alumni Excellence Award in Research & Academia, Holy Cross College.\n- Sudarsky Scholar Award, Brigham and Women’s Hospital.\n- Ludwig Center for Molecular Oncology Graduate Fellowship, MIT.\n- International Fulbright Science and Technology Fellowship (2012–2015).\n- Chancellor’s Award, Prime Minister’s Gold Medal and Departmental Gold Medal, BUET (2011).\n- Dean’s List and University Merit Scholarships throughout BUET.\n\n**Publications & Research Recognitions**\n- Published in leading scientific journals, including Cell, Cell Genomics, Genome Biology, Blood and eLife.\n- First-author research on Parkinson’s disease featured on the cover of Cell Genomics (2026).\n- Research featured by Harvard Medical School, Harvard Gazette, Mass General Brigham and the Broad Institute.\n- Featured in the international “Faces of Cell” series (2023).\n- Invited speaker at MIT, BUET and the Broad Institute.",
+    "links": [
+      "https://nazeen.csail.mit.edu/"
+    ]
+  },
+  {
+    "slug": "sultana-rebeka-akhter",
+    "name": "Sultana Rebeka Akhter",
+    "department": "Civil Engineering",
+    "batch": 1995,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Academia, Research & Education",
+      "Science, Technology & Innovation",
+      "Social Impact & Community Development",
+      "Environment & Sustainability",
+      "Government & Public Service",
+      "Arts, Culture & Creative Practices",
+      "Corporate Leadership"
+    ],
+    "jobTitle": "Doctoral Researcher and Teaching Associates",
+    "company": "Vrije Universiteit Brussel, Belgium",
+    "photoUrl": "",
+    "country": "Belgium",
+    "graduationYear": 2002,
+    "bio": "Sultana Rebeka Akhter’s journey reflects the power of perseverance, purposeful leadership, adaptability, lifelong learning and the courage to redefine success. A proud BUET alumna, she earned a bachelor’s and a master’s in Civil and in Environmental Engineering, subsequently expanding her expertise through an MBA and a master’s in Management.\n\nWith over 19 years of professional experience, her career spans engineering, public service, international development, environmental sustainability and academia. A unique contribution as Program Leader was to establish affordable, low-tech, community-shared rainwater-harvesting solutions for red alert arsenic prone rural areas in Bangladesh. At LGED, a significant milestone was developing the Coastal Town Infrastructure Improvement Project, one of Bangladesh’s first Green Climate Fund (GCF)-supported projects. As Mission Environmental Officer and Climate Integration Lead at USAID Bangladesh, she oversaw environmental and climate integration across more than 50 development projects, bridging USAID’s development priorities with Bangladesh’s needs and opportunities. Her contributions earned her the prestigious USAID Meritorious Honor Award in 2017.\n\nShe always shows the courage to pursue her ambitions on her own terms. In 2007, she declined a fully funded scholarship for a master’s followed by a PhD at Ohio State University, USA, to prioritize family and motherhood. Relocating to Belgium in 2018, she embraced professional reinvention after holding a senior leadership position. Currently pursuing doctoral research at Vrije Universiteit Brussel, she contributes to European sustainability and circular economy policy discourse while sharing her knowledge with future generations.\nBeyond professional accomplishments, Rebeka cherishes motherhood, family bonding and travelling. Exploring diverse cultures has broadened her perspectives, deepened her empathy and taught her to appreciate differences without judgement.\n\nFor inspiring female BUETians and women in STEM, her journey demonstrates that ambition and family values can coexist. Success transcends timelines, positions and achievements; it lies in the courage to evolve, pursue passions, embrace change with humility, contribute meaningfully to society and remain true to one’s own values.",
+    "achievements": "USAID Meritorious Honor Award in 2017",
+    "links": [
+      "https://www.linkedin.com/in/rebeka-akhter-a8225820/"
+    ]
+  },
+  {
+    "slug": "dhara-mallik",
+    "name": "Dhara Mallik",
+    "department": "Electrical & Electronic Engineering",
+    "batch": 2008,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Science, Technology & Innovation",
+      "Social Impact & Community Development"
+    ],
+    "jobTitle": "Sr Technical Specialist - Software Infrastructure and Architecture",
+    "company": "Cummins Inc",
+    "photoUrl": "/photos/dhara-mallik.jpg",
+    "country": "United States",
+    "graduationYear": 2014,
+    "bio": "Dhara Mallik is a proud alumna of Bangladesh University of Engineering and Technology (BUET), where she earned Bachelor of Science in Electrical and Electronic Engineering in 2014, followed by a master’s degree in Electrical and Computer Engineering from Purdue University, Indianapolis. Born and raised in Bangladesh, she grew up understanding that privilege carries responsibility, a value reflected in her support for underserved communities in Bangladesh and the downtown Indianapolis area.\n\nOver nine years at Cummins Inc., Dhara has grown from an Electronic Controls Engineer into a Senior Technical Specialist and Subject Matter Expert in Electronic Tool Interface engineering. Her work spans embedded software, AUTOSAR-based ECU tool interfaces, diagnostics, cybersecurity, ECU virtualization, validation frameworks, and systems architecture for commercial vehicle platforms. She has led global technical initiatives, influenced enterprise architecture decisions, developed standards-based specifications, delivered technical training, and supported OEM and cross-functional engineering stakeholders.\n\nDhara is also a mother of two. Becoming a parent early in her career, navigating COVID-19, sleepless nights, childhood illnesses, and demanding deadlines tested her endurance. Choosing to remain a full-time engineer, she discovered that empathy—once seen as a weakness—was one of her greatest strengths. Motherhood deepened her resilience, compassion, and commitment to helping others grow. Through mentoring, technical leadership, women’s professional engagement, and community service, Dhara strives to leave the world better than she found it.",
+    "achievements": "",
+    "links": [
+      "https://www.linkedin.com/in/dhara-mallik/"
+    ]
+  },
+  {
+    "slug": "sadia-afroz",
+    "name": "Sadia Afroz",
+    "department": "Computer Science & Engineering",
+    "batch": 2001,
+    "areas": [
+      "Academia, Research & Education",
+      "Science, Technology & Innovation",
+      "Corporate Leadership"
+    ],
+    "jobTitle": "Director of AI Research",
+    "company": "Gen Digital (former Symantec",
+    "photoUrl": "/photos/sadia-afroz.jpg",
+    "country": "United States",
+    "graduationYear": 2007,
+    "bio": "Dr. Sadia Afroz’s journey began at BUET, where she graduated in Computer Science and Engineering in 2007. A year later, she left Bangladesh for the United States to pursue graduate studies, embarking on a journey that would take her far beyond anything she had imagined for herself.\n\nSadia has always been fascinated by the human side of technology. How do people deceive one another online? Can we protect people from scams? Can we build intelligent machines that we can trust? These questions have shaped her career as a computer scientist.\n\nAfter earning her PhD from Drexel University, she pursued an academic career at UC Berkeley and the International Computer Science Institute. Her research earned several international awards, including the Privacy Enhancing Technologies Award and the ACM SIGSAC Doctoral Dissertation Award Runner-Up distinction.\n\nDriven by a desire to bring scientific discoveries into everyday life, Sadia transitioned to industry, where she led the development of Norton Genie, an AI-powered scam detection assistant. Today, she leads AI research for financial wellness at Gen Digital and works on emerging challenges in AI safety and security.\n\nSadia lives in New York City with her family and is a mother of two young boys. Looking back at the young woman who once walked the halls of BUET, she often marvels at where life has taken her. In many ways, she is living a life beyond her wildest dreams, and she hopes that young women following in her footsteps will dare to dream even bigger.",
+    "achievements": "* ACM SIGSAC Doctoral Dissertation Award, Runner-Up (2014) — International recognition for her doctoral research on deception and online identity. \n* Privacy Enhancing Technologies Award (2013) — For pioneering research on protecting individuals’ anonymity through their writing styles. \n* Best Student Paper Award (2012) — Privacy Enhancing Technologies Symposium. \n* Secured over $6 million in research funding from the U.S. National Science Foundation and DARPA to advance cybersecurity and machine learning research.\n* Published 45+ peer-reviewed research papers, receiving over 4,000 academic citations.\n* Led the development of Norton Genie, an AI-powered scam detection assistant that helps consumers protect themselves against online fraud.\n* Named co-inventor on a U.S. patent for AI-powered cybersecurity technology.\n* Currently leads AI research for financial wellness at Gen Digital, working to make artificial intelligence safer, more trustworthy, and accessible to everyday consumers.",
+    "links": [
+      "https://www.linkedin.com/in/sadia-afroz-sheetal/"
+    ]
+  },
+  {
+    "slug": "nilufar-begum",
+    "name": "Nilufar Begum",
+    "department": "Mechanical Engineering",
+    "batch": 1990,
+    "areas": [
+      "Engineering, Architecture & Planning"
+    ],
+    "jobTitle": "Graphics Software Engineer",
+    "company": "Intel Corporation, Folsom, CA",
+    "photoUrl": "/photos/nilufar-begum.jpg",
+    "country": "United States",
+    "graduationYear": 1997,
+    "bio": "Nilufar Begum – Professional Bio\n\nNilufar Begum is an experienced Graphics software engineer and technology professional with over 19 years of experience at Intel Corporation. She holds a Bachelor’s degree in Mechanical Engineering from Bangladesh University of Engineering and Technology (BUET) and a Master’s degree in Computer Science from California State University, East Bay.\n\nThroughout her career at 19 years at Intel, Nilufar has specialized in graphics software engineering, GPU driver development, system-level debugging, hardware and software validation, test automation, and artificial intelligence applications. She served as a System Debug Lead for multiple generations of Intel platforms and collaborated with global engineering teams, including Microsoft, to resolve complex technical challenges. She received two Intel Division Recognition Awards for her contributions to product development and quality.",
+    "achievements": "Nilufar Begum is an experienced Graphics software engineer and technology professional with over 19 years of experience at Intel Corporation. \n\nBeyond her technical career, Nilufar is passionate about women's empowerment, diversity, inclusion, mentorship, and community engagement. She served as President of the Intel Bangladesh Association from 2017 to 2024 and held several leadership positions within the Women at Intel Network (WIN), including Conference Chair and Finance and Marketing Communications Lead.\n\nCurrently based in Folsom, California, Nilufar is committed to continuous learning, technological innovation, and supporting the advancement of women in engineering and technology. Nilufar also organized different community event like Bangla New year, international mother language day etc.",
+    "links": [
+      "https://www.linkedin.com/in/nilufar-begum-593332333/"
+    ]
+  },
+  {
+    "slug": "rubaiya-rumman",
+    "name": "Rubaiya Rumman",
+    "department": "Civil Engineering",
+    "batch": 2008,
+    "areas": [
+      "Academia, Research & Education",
+      "Arts, Culture & Creative Practices"
+    ],
+    "jobTitle": "Postdoctoral Research Fellow",
+    "company": "The University of British Columbia Okanagan",
+    "photoUrl": "/photos/rubaiya-rumman.jpg",
+    "country": "Canada",
+    "graduationYear": 2014,
+    "bio": "Dr. Rubaiya Rumman’s journey has been shaped by a love for learning, a passion for teaching, and a desire to make a meaningful difference through engineering. She completed her undergraduate and master’s degrees in Civil Engineering at Bangladesh University of Engineering and Technology (BUET), graduating first in her undergraduate class and receiving the Prime Minister’s Gold Medal for academic excellence.\n\nHer passion for academia led her to join BUET as a faculty member, where she spent nearly seven years teaching, mentoring students, and pursuing research. Her journey subsequently took her to Canada, where she completed her PhD at the University of British Columbia (UBC) and currently serves as a Postdoctoral Research Fellow.\n\nHer research focuses on sustainable construction materials, transforming industrial waste into environmentally friendly alternatives to conventional cement. Through collaborations with industry and municipal partners, she strives to bridge the gap between academic research and real-world engineering practices, contributing towards a more sustainable future.\n\nBeyond research and teaching, Rubaiya has actively contributed to student leadership, mentorship, and community engagement, including serving as President of the Engineering Graduate Students’ Society at UBC.\n\nAlongside her professional pursuits, she cherishes her role as a mother, enjoys travelling with her family, and nurtures a deep love for music and singing. She believes that success lies not only in personal accomplishments but also in the ability to inspire others, share knowledge, and give back to the community. She remains deeply grateful to her alma mater for laying the foundation for the person she is today.",
+    "achievements": "- Three-Minute Thesis (3MT) Competition – Runner-Up and People’s Choice Awards at both the UBC Okanagan Final and School of Engineering Heat\n- American Concrete Institute (ACI) Foundation Fellowship\n- UBC Okanagan Graduate Research Scholarships\n- Killam Doctoral Scholarship\n- Natural Sciences and Engineering Research Council of Canada (NSERC) – Canada Graduate Scholarship–Doctoral\n- Third Best Paper Award – 9th International Materials Specialty Conference, Canadian Society for Civil Engineering (CSCE)\n- Master Builders Solutions Concrete Materials Scholarship – ACI Foundation\n- International Doctoral Fellowship (IDF), UBC\n- Bangladesh Prime Minister’s Gold Medal Award\n- Dean’s Award, BUET (four times)\n- BUET Academic Merit Scholarship (eight times)\n- President, Engineering Graduate Students’ Society, UBC Okanagan (2025–2026)\n- Enlisted Vocal Artist, Bangladesh Betar (Bangladesh National Radio)",
+    "links": [
+      "https://www.linkedin.com/in/rubaiya-rumman/"
+    ]
+  },
+  {
+    "slug": "samia-tasnim",
+    "name": "Samia Tasnim",
+    "department": "Computer Science & Engineering",
+    "batch": 2004,
+    "areas": [
+      "Academia, Research & Education",
+      "Science, Technology & Innovation"
+    ],
+    "jobTitle": "Assistant Professor",
+    "company": "The University of Toledo",
+    "photoUrl": "",
+    "country": "United States",
+    "graduationYear": 2009,
+    "bio": "From her undergraduate days at BUET to building a career in academia in the United States, Dr. Samia Tasnim’s journey has been one of continuous learning, exploration, and growth, both professionally and personally.\n\nA 2009 graduate of BUET in Computer Science and Engineering, she began her professional career as a software engineer at M&H Informatics (BD) Ltd. (now an IQVIA company). Her interest in research and higher education led her to pursue her master’s and Ph.D. in Computer Science at Florida International University, USA.\n\nShe is currently an Assistant Professor in the Department of Electrical Engineering and Computer Science at The University of Toledo, following her faculty appointment at Florida A&M University. She leads the Reliable and Intelligent Mobile Networks (RIM) Lab, where she and her students explore how artificial intelligence and emerging technologies can address real-world challenges in cybersecurity, intelligent connected systems, and environmental monitoring. Her academic journey encompasses research publications, funded projects, interdisciplinary collaborations, and mentoring the next generation of researchers and engineers.\n\nBeyond research, she is passionate about making computing education more accessible. She leads an initiative funded by the Ohio Department of Higher Education to equip schoolteachers with knowledge and skills in computer science and artificial intelligence.\n\nOn a personal level, she treasures her role as a mother and values the experiences, relationships, and lessons that have accompanied her journey across countries and cultures. She remains deeply connected to her roots in Bangladesh and grateful to BUET for laying the foundation for her personal and professional growth.",
+    "achievements": "",
+    "links": [
+      "https://samiatasnim.github.io/"
+    ]
+  },
+  {
+    "slug": "adrita-islam",
+    "name": "Adrita Islam",
+    "department": "Civil Engineering",
+    "batch": 2009,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Environment & Sustainability",
+      "Government & Public Service",
+      "Corporate Leadership",
+      "Entrepreneurship & Business"
+    ],
+    "jobTitle": "Assistant Program Manager",
+    "company": "Loudoun County",
+    "photoUrl": "/photos/adrita-islam.jpg",
+    "country": "United States",
+    "graduationYear": 2015,
+    "bio": "Adrita Islam is a certified Professional Transportation Planner (PTP), public servant, and entrepreneur. A civil engineering graduate of BUET, she earned her master's degree in Transportation and Urban Engineering from the University of Connecticut.\n\nHer expertise spans current and long-range transportation planning, travel demand modeling, toll modeling, and wildfire evacuation modeling. She has advanced the practical use of activity-based models to measure vehicle miles traveled (VMT), informing sustainability and equity policies. She has also contributed to transportation research through conference presentations and publications cited more than 160 times. She has held leadership and committee roles in organizations including ITE and YPT, and mentored early-career professionals.\n\nShe held progressively senior positions at Fehr & Peers and specialized in traffic and revenue forecasting at CDM Smith. At the height of her consulting career, Adrita chose to take a step back and pursue community-centered work in public service. She became Assistant Program Manager for Transportation Planning at Loudoun County, VA, where she manages planning professionals and helps shape transportation infrastructure and community development.\n\nBeyond engineering, her creative and entrepreneurial ambitions led her to establish Alara Events, an event planning and design business. She also co-hosts Cha Biscuit, a Bengali podcast exploring Bangladeshi culture, women's perspectives, and social issues.\n\nAs a Bangladeshi woman navigating a traditionally male-dominated industry, Adrita has confronted professional barriers and imposter syndrome. Her journey reflects the courage to lead despite self-doubt, embrace reinvention, and define success on her own terms.",
+    "achievements": "- Recipient of the Helene M. Overly Memorial Graduate Scholarship, WTS Connecticut Chapter (2018), recognizing women pursuing graduate studies in transportation.\n- Certified Professional Transportation Planner (PTP).\n- Published and presented transportation research, despite pursuing a career in professional practice rather than academia.\n- Vice President of the Institute of Transportation Engineers (ITE), University of Connecticut student chapter 2017-2018.\n- Served as a committee member of Young Professionals in Transportation (YPT), Sacramento 2021-2023.\n- Founded Alara Events, an event planning and design business.\n- Co-host of Cha Biscuit, a Bangla-language podcast exploring culture, women's perspectives, and social issues.",
+    "links": []
+  },
+  {
+    "slug": "zinan-urmi",
+    "name": "Zinan Urmi",
+    "department": "Civil Engineering",
+    "batch": 2011,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Academia, Research & Education",
+      "Environment & Sustainability"
+    ],
+    "jobTitle": "Mine Waste Consultant",
+    "company": "WSP Canada Inc",
+    "photoUrl": "/photos/zinan-urmi.jpg",
+    "country": "Canada",
+    "graduationYear": 2017,
+    "bio": "Zinan Ara Urmi – A Journey of Learning, Resilience and Contribution\n\nZinan Ara Urmi graduated from the Bangladesh University of Engineering and Technology (BUET) with a Bachelor’s degree in Civil Engineering in 2017, followed by a Master’s degree in Geotechnical Engineering in 2019. Her time at BUET laid the foundation for a journey driven by curiosity, a passion for learning, and a desire to contribute to the field of engineering.\n\nFollowing graduation, she began her professional career in Bangladesh, gaining experience in geotechnical consulting and research. Her academic pursuits subsequently took her to Canada, where she earned a PhD in Civil Engineering, specializing in geohazards, from the Université du Québec à Chicoutimi. This journey across countries and disciplines broadened her perspective and strengthened her commitment to advancing geotechnical engineering.\n\nToday, she works as a Geotechnical Engineer in the Mine Waste Division at WSP Canada, contributing to projects involving mine waste management, tailings storage facilities, slope stability, seepage assessment, and mine design. Beyond her project work, she contributes to the engineering community through professional volunteering and academic peer review.\n\nAlongside her professional journey, she embraces the equally meaningful responsibility of raising her two young children. Balancing motherhood, professional growth, and lifelong learning has taught her that ambition need not follow a linear path.\n\nAs BUET celebrates its 150th anniversary, she remains grateful for the education and experiences that shaped her journey and hopes to inspire future generations to pursue their ambitions with curiosity, resilience, and purpose.",
+    "achievements": "",
+    "links": [
+      "https://www.linkedin.com/in/zinan-ara-urmi-phd-eit-baa786131?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "https://scholar.google.ca/citations?user=23CP8-IAAAAJ&hl=en"
+    ]
+  },
+  {
+    "slug": "tunazzina-islam",
+    "name": "Tunazzina Islam",
+    "department": "Computer Science & Engineering",
+    "batch": 2007,
+    "areas": [
+      "Academia, Research & Education",
+      "Science, Technology & Innovation"
+    ],
+    "jobTitle": "Postdoctoral Research Associate",
+    "company": "University of Southern California (USC) and Information Sciences Institute (ISI)",
+    "photoUrl": "/photos/tunazzina-islam.jpg",
+    "country": "United States",
+    "graduationYear": 2013,
+    "bio": "Tunazzina Islam graduated from the Bangladesh University of Engineering and Technology (BUET) in 2013 with a B.Sc. in Computer Science and Engineering (CSE). Her family encouraged her to dream big, and she moved to the United States to complete an M.S. in Computer Science at Old Dominion University. Her interest in how language shapes social outcomes led her to Purdue University, where she earned her Ph.D. in Computer Science in 2025, becoming a first-generation Ph.D. Her doctoral studies were exceptionally demanding. They took place during a global pandemic, through two pregnancies and two childbirths, and while she was raising two young children with her husband, who was also a Ph.D. student at Purdue. She credits her husband's continuous support and her parents' sacrifices with helping her complete her degree on time. Her Ph.D. thesis proposal on understanding microtargeting patterns on social media received the best poster award at the 2025 AAAI/SIGAI Doctoral Consortium.\n\nTunaz's research lies at the intersection of natural language processing (NLP), large language models, trustworthy AI, and computational social science (CSS). After completing her Ph.D., she served as a Visiting Assistant Professor in Purdue's Department of Computer Science and collaborated with political scientists in Purdue's Governance and Responsible AI Lab (GRAIL). She is currently a Postdoctoral Research Associate in the Thomas Lord Department of Computer Science and the Information Sciences Institute (ISI) at the University of Southern California (USC). Her research has been published at leading NLP, AI, and CSS conferences, including ACL, EMNLP, NAACL, EACL, ICWSM, AACL-IJCNLP, AIES, and ACM WebSci. She is the Principal Investigator (PI) on two grants from the National Artificial Intelligence Research Resource (NAIRR), led by the U.S. National Science Foundation (NSF).\n\nOutside of her professional work, Tunaz is a yogi and an avid traveler who has visited 20 countries. She enjoys hiking, walking, running, and biking in nature. She, her husband, and their two children, ages 5 and 3, love exploring new places together.",
+    "achievements": "* Grants\n- Principal Investigator (PI) on two National Artificial Intelligence Research Resource (NAIRR) grants, 2026-2027\n- Graduate School Summer Research Grant, Purdue University, 2021, 2022, and 2024\n\n* Awards and Honors\n- Best Poster Award, AAAI/SIGAI Doctoral Consortium, 2025\n- Diversity and Inclusion Award, NAACL, 2025\n- Graduate Women in Science Program (WISP) Award, Purdue College of Science, 2025\n- Postdoctoral Travel Award, Purdue University, 2026 \n- Graduate Teaching Award, Department of Computer Science, Purdue University, 2023\n- ACM-W Scholarship, 2022\n- CRA-W Grad Cohort Award, 2022, 2019, 2016.\n- ACM Richard Tapia Scholarship, 2016 and 2017\n- Second Prize, ACM Richard Tapia Student Poster Competition, 2017\n- Grace Hopper Celebration (GHC) Scholar, 2016\n- Outstanding Graduate Researcher Award, Department of Computer Science, Old Dominion University, 2017\n- Modeling and Simulation Fellowship, Old Dominion University, 2016-2018\n- Dean's List Award and University Merit Scholarship, BUET, 2012-2013\n\n* Professional Recognition\n- Area Chair, ACL Rolling Review (ARR), 2025-2026\n- Tutorial Co-Chair, ICWSM, 2025 and 2026\n- Senior Program Committee, ICWSM, 2026-2027\n- Associate Chair, CSCW, 2024-2025\n- Supervised a student project that received a Presentation with Distinction at the Purdue Undergraduate Research Conference, 2026",
+    "links": [
+      "https://tunazislam.github.io/",
+      "https://www.linkedin.com/in/tunazzina-islam-abba343b/"
+    ]
+  },
+  {
+    "slug": "nabila-khandaker",
+    "name": "Nabila Khandaker",
+    "department": "Civil Engineering",
+    "batch": 2012,
+    "areas": [
+      "Engineering, Architecture & Planning"
+    ],
+    "jobTitle": "Water Stuff Engineer",
+    "company": "Arcadis",
+    "photoUrl": "",
+    "country": "United States",
+    "graduationYear": 2017,
+    "bio": "Nabila is an alumna of the Bangladesh University of Engineering and Technology (BUET) and a water resources and environmental engineering professional passionate about sustainable water management, coastal resilience, and environmental protection. Growing up in Bangladesh, a riverine country that experiences recurring floods, she witnessed the challenges posed by water-related disasters. These experiences sparked her interest in understanding water systems and motivated her to pursue a career in water resources engineering.\n \nAfter graduating from BUET, she began her professional career as an Environmental Engineer at Streams Tech Ltd., working on stormwater drainage design, hydrologic and hydraulic analysis, and infrastructure planning. She later moved to the United States to pursue her Ph.D. in Civil Engineering at the University of Texas at Arlington. Her doctoral research focuses on riverine and coastal systems, integrating remote sensing, GIS, and machine learning to study sediment transport, water quality, and coastal dynamics.\n \nCurrently, she works as a Water Staff Engineer at Arcadis, supporting the City of Houston in wastewater hydraulic modeling, sewer capacity assessment, and inflow and infiltration reduction initiatives.\n \nBeyond her professional life, Nabila loves traveling, exploring new places, and experiencing different cultures. Hiking in the mountains and camping outdoors were among her childhood dreams, which she has had the opportunity to fulfill while living in the United States. These experiences have further strengthened her connection with nature.\n \nAs a BUET alumna, she continues to build on her academic foundation while pursuing her passion for engineering, environmental sustainability, and personal exploration.",
+    "achievements": "",
+    "links": [
+      "https://www.linkedin.com/in/nabila-khandaker?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
     ]
   }
 ]
