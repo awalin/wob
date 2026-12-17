@@ -30,10 +30,10 @@ const COLUMNS = {
   last: "last name",
   dept: "department",
   year: "year of hsc",
+  graduation: "year of bachelors graduation",
   country: "current country",
   title: "current/latest designation",
   org: "current/latest organization",
-  experience: "years of professional",
   areas: "primary areas",
   bio: "brief biography",
   achievements: "significant achievements",
@@ -122,7 +122,8 @@ export function rowsToProfiles(rows: string[][], options: { requireConsent?: boo
 
     const areaText = cell(row, "areas");
     const country = clean(cell(row, "country"));
-    const experience = clean(cell(row, "experience"));
+    const graduationText = clean(cell(row, "graduation"));
+    const graduationYear = /^(19|20)\d{2}$/.test(graduationText) ? Number(graduationText) : null;
     const links = (cell(row, "links").match(/https?:\/\/[^\s,;)]+/g) ?? [])
       .map((u) => u.replace(/[.]+$/, ""))
       .filter((u) => !u.includes("/public-profile/settings"));
@@ -137,7 +138,7 @@ export function rowsToProfiles(rows: string[][], options: { requireConsent?: boo
       company: clean(cell(row, "org")),
       photoUrl: drivePhotoUrl(cell(row, "photo")),
       country: COUNTRIES[country.toLowerCase()] ?? country,
-      experience: experience === "" || /year/i.test(experience) ? experience : `${experience} years`,
+      graduationYear,
       bio: cell(row, "bio").trim(),
       achievements: cell(row, "achievements").trim(),
       links: [...new Set(links)],

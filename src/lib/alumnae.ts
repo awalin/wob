@@ -13,7 +13,7 @@ export type AlumnaSummary = {
 
 export type AlumnaProfile = AlumnaSummary & {
   country: string;
-  experience: string;
+  graduationYear: number | null;
   bio: string;
   achievements: string;
   links: string[];

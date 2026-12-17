@@ -53,11 +53,11 @@ function Profile() {
 
   const facts = [
     ["Department", a.department],
-    ["Batch", a.batch ? String(a.batch) : ""],
+    ["Year of HSC", a.batch ? String(a.batch) : ""],
+    ["Year of graduation", a.graduationYear ? String(a.graduationYear) : ""],
     ["Area of contribution", a.areas.join("\n")],
     ["Current job title", a.jobTitle],
     ["Current company", a.company],
-    ["Professional experience", a.experience],
     ["Country of residence", a.country],
   ].filter(([, value]) => value !== "");
 
@@ -94,7 +94,7 @@ function Profile() {
           {a.achievements ? (
             <>
               <h2 className="mt-10 font-serif text-2xl font-bold text-foreground">Achievements &amp; recognition</h2>
-              <p className="mt-4 leading-relaxed wrap-break-word whitespace-pre-line">{a.achievements}</p>
+              <p className="mt-4 font-serif text-lg leading-relaxed font-light wrap-break-word whitespace-pre-line">{a.achievements}</p>
             </>
           ) : null}
           {a.links.length > 0 ? (
