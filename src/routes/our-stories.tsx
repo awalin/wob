@@ -56,8 +56,8 @@ function Directory() {
       <PageHero title="Our Stories" subtitle="Every alumna in our community, listed by year, earliest first. Select a profile to read her full story."/>
 
       <section>
-        <div className="mx-auto max-w-5xl px-5 py-10">
-          <div className="mt-8">
+        <div className="mx-auto max-w-5xl px-5 pt-6 pb-2">
+          <div>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-[1fr_1fr_1.4fr_1.6fr] lg:items-end lg:gap-5">
             <label className="flex flex-col text-sm text-muted-foreground">
               HSC Year
@@ -137,7 +137,7 @@ function Directory() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-5xl px-5 py-10 bg-secondary/60">
+      <section className="mx-auto max-w-5xl px-5 pt-6 pb-10 bg-secondary/60">
         <p className="text-sm text-muted-foreground" aria-live="polite">
           {result.total === 0
             ? "No alumnae match your search or filters."
