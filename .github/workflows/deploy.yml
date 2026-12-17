@@ -42,9 +42,6 @@ jobs:
           git push
       - run: bun install --frozen-lockfile
       - run: bun run build
-        env:
-          # Temporary: serves at inspiringbuetalumnae.github.io/wob/. Remove once womenofbuet.com works.
-          SITE_BASE: /wob/
       - name: SPA fallback and custom domain
         run: |
           cp .output/public/index.html .output/public/404.html
