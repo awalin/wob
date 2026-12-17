@@ -77,7 +77,7 @@ function Index() {
             ))}
           </div>
           <Link to="/our-stories" className="mt-8 inline-block font-medium text-primary underline underline-offset-4 hover:text-tomato">
-            See all {alumnae.length} alumnae in Our Stories
+            See {alumnae.length} of the alumnae in Our Stories
           </Link>
         </div>
       </section>
