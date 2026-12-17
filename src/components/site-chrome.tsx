@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 
 import { SUBMIT_FORM_URL } from "@/lib/site";
 
-const whiteLogo = `${import.meta.env.BASE_URL}BUETLogo_White.png`;
+const logo = `${import.meta.env.BASE_URL}buet-logo.png`;
 
 const navLink =
   "border-b-2 border-transparent py-1 text-sm font-medium text-foreground/80 transition-colors hover:text-primary sm:text-base";
@@ -12,8 +12,11 @@ export function SiteHeader() {
   return (
     <header className="border-b border-border bg-background">
       <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-5 py-5">
-        <Link to="/" className="font-serif text-lg leading-tight text-primary sm:text-xl">
-          Women <span className="italic text-orange">of</span> <span className="font-bold">BUET</span>
+        <Link to="/" className="flex items-center gap-3 font-serif text-lg leading-tight text-primary sm:text-xl">
+          <img src={logo} alt="" width={40} height={40} className="size-9 shrink-0 sm:size-10" />
+          <span>
+            Women <span className="italic text-orange">of</span> <span className="font-bold">BUET</span>
+          </span>
         </Link>
         <nav aria-label="Main" className="flex shrink-0 items-center gap-5 sm:gap-8">
           <Link to="/" className={navLink} activeProps={activeNav} activeOptions={{ exact: true }}>
@@ -57,9 +60,7 @@ export function PageHero({ title, subtitle, children }: { title: string; subtitl
         <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-8 -z-10 hidden w-[34%] items-end gap-4 lg:flex">
           <span className="h-[68%] flex-1 rounded-t-full bg-orange" />
           <span className="h-[88%] flex-1 rounded-t-full bg-mustard" />
-          <span className="flex h-[56%] flex-1 items-start justify-center rounded-t-full bg-tomato pt-[3%]">
-              <img src={whiteLogo} alt="" className="w-[88%]" />
-            </span>
+          <span className="h-[56%] flex-1 rounded-t-full bg-tomato" />
         </div>
         <div className="lg:max-w-[60%]">
         <h1 className="font-serif text-4xl leading-tight font-bold sm:text-5xl">{title}</h1>
@@ -73,9 +74,7 @@ export function PageHero({ title, subtitle, children }: { title: string; subtitl
         <div aria-hidden="true" className="mt-8 flex h-24 items-end justify-end gap-3 lg:hidden">
           <span className="h-[75%] w-14 rounded-t-full bg-orange" />
           <span className="h-full w-14 rounded-t-full bg-mustard" />
-          <span className="flex h-[60%] w-14 items-start justify-center rounded-t-full bg-tomato pt-0.5">
-            <img src={whiteLogo} alt="" className="w-[85%]" />
-          </span>
+          <span className="h-[60%] w-14 rounded-t-full bg-tomato" />
         </div>
       </div>
     </section>
