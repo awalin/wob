@@ -38,7 +38,7 @@ function Index() {
     <>
       <PageHero title="Women of BUET" subtitle="engineers, architects and planners shaping the world">
         <Link
-          to="/directory"
+          to="/our-stories"
           className="mt-6 inline-flex rounded-full bg-primary px-7 py-3 text-lg font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
         >
           Browse Our Stories
@@ -76,7 +76,7 @@ function Index() {
               <AlumnaCard key={a.slug} alumna={a} />
             ))}
           </div>
-          <Link to="/directory" className="mt-8 inline-block font-medium text-primary underline underline-offset-4 hover:text-tomato">
+          <Link to="/our-stories" className="mt-8 inline-block font-medium text-primary underline underline-offset-4 hover:text-tomato">
             See all {alumnae.length} alumnae in Our Stories
           </Link>
         </div>

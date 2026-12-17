@@ -19,7 +19,7 @@ export function SiteHeader() {
           <Link to="/" className={navLink} activeProps={activeNav} activeOptions={{ exact: true }}>
             Home
           </Link>
-          <Link to="/directory" className={navLink} activeProps={activeNav}>
+          <Link to="/our-stories" className={navLink} activeProps={activeNav}>
             Our Stories
           </Link>
           <Link to="/who-we-are" className={navLink} activeProps={activeNav}>

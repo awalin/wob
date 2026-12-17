@@ -63,7 +63,7 @@ function Profile() {
 
   return (
     <article className="mx-auto max-w-5xl px-5 py-10">
-      <Link to="/directory" className="text-sm font-medium text-primary underline underline-offset-4 hover:text-tomato">
+      <Link to="/our-stories" className="text-sm font-medium text-primary underline underline-offset-4 hover:text-tomato">
         ← Back to Our Stories
       </Link>
       <div className="mt-8 grid gap-10 md:grid-cols-[16rem_minmax(0,1fr)]">

@@ -21,7 +21,7 @@ export function NotFound() {
     <div className="mx-auto max-w-5xl px-5 py-20">
       <h1 className="font-serif text-3xl text-primary">We couldn't find that page</h1>
       <p className="mt-3 text-muted-foreground">It may have been moved or the link may be mistyped.</p>
-      <Link to="/directory" className="mt-6 inline-block text-sm font-medium text-primary underline underline-offset-4">
+      <Link to="/our-stories" className="mt-6 inline-block text-sm font-medium text-primary underline underline-offset-4">
         Go to Our Stories
       </Link>
     </div>

@@ -17,6 +17,7 @@ const base = process.env["SITE_BASE"] ?? "/";
 // GitHub Pages is static: prerender every route, including one page per profile.
 const pages = [
   { path: "/" },
+  { path: "/our-stories" },
   { path: "/directory" },
   { path: "/who-we-are" },
   ...(profiles as { slug: string }[]).map((p) => ({ path: `/alumnae/${p.slug}` })),
