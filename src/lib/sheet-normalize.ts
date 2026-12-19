@@ -84,7 +84,15 @@ function tidyName(first: string, last: string) {
 
 export function normalizeDepartment(raw: string): string {
   const key = clean(raw).toLowerCase();
-  return DEPARTMENTS.find(([re]) => re.test(key))?.[1] ?? "";
+  const known = DEPARTMENTS.find(([re]) => re.test(key))?.[1];
+  if (known) return known;
+  // Not a known alias: publish the sheet's own wording (tidied) so the Department filter, which is built
+  // from the published data, picks up new departments without a code change.
+  const tidy = clean(raw)
+    .replace(/^department of\s+/i, "")
+    .replace(/\s*\([^)]*\)\s*$/, "")
+    .replace(/\band\b/gi, "&");
+  return tidy.replace(/(^|[\s.&-])\p{L}/gu, (m) => m.toUpperCase());
 }
 
 /** Google Drive file link -> an image address a page can show (works once the file is viewable by link). */
