@@ -2,6 +2,8 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "0 */4 * * *" # every 4 hours (UTC)
   workflow_dispatch:
     inputs:
       refresh_data:
@@ -24,10 +26,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      # Only the "Run workflow" button reads the sheet. Pushes and edits publish the data already
-      # committed in src/data/alumnae.json, so new form submissions never go live on their own.
+      # The 4-hourly schedule and the "Run workflow" button read the sheet (entries are validated
+      # in the backend). Pushes publish the data already committed in src/data/alumnae.json.
       - name: Refresh public data from the Google Sheet
-        if: github.event_name == 'workflow_dispatch' && inputs.refresh_data
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh_data)
         env:
           ALUMNAE_SHEET_CSV_URL: ${{ secrets.ALUMNAE_SHEET_CSV_URL }}
         run: |
