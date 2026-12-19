@@ -51,7 +51,7 @@ export function SiteFooter() {
       </div>
       <div className="mx-auto max-w-5xl space-y-1 px-5 pb-6 text-xs text-primary-foreground/50">
         <p>Chief Advisors: Dr Charisma Choudhury, Roxana Islam · Outreach: Dr Armana Sabiha Haque Liva, Sabira Enayet</p>
-        <p>Developed by Awalin Sopan · Designed by Nazia Tarannum. Thanks to many more Women of BUET who contributed tho this project.</p>
+        <p>Developed by Awalin Sopan · Designed by Nazia Tarannum. Thanks to all the Women of BUET who contributed to this project.</p>
       </div>
     </footer>
   );
