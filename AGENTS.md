@@ -31,6 +31,7 @@ use the editor.
 
 ## Project rules
 - Alumnae are static: the site deploys to GitHub Pages (womenofbuet.com). `scripts/build-public-data.ts` (`npm run data`) turns the private sheet export at `data/private/alumnae.csv` (gitignored, never commit) into `src/data/alumnae.json`, using `src/lib/sheet-normalize.ts` to decide which rows and columns are public. `src/lib/alumnae.ts` holds every listing rule (featured, filter, sort, pagination). Pages read only through `src/lib/alumnae-queries.ts`. To update the list: re-export the sheet, run `npm run data`, commit `src/data/alumnae.json`, push.
+- Profile photos in `public/photos/` are named `firstname-lastname-hscyear-dept.ext` (parts missing from the sheet are omitted), so people with the same name never share a file. `scripts/build-public-data.ts` owns this naming: it reuses an existing file, renames one saved under the old name-only slug, and otherwise downloads it, taking the extension from the content type. Profile slugs and URLs stay name-based.
 - Directory filters, submitted search (`q`), and page number are URL search params on `/directory`, so views are shareable. Search only public preview text fields and preserve it in pagination; submitting resets to page 1.
 
 - Public `batch` values come exclusively from the sheet’s `Year of HSC`; all year-based listing rules use batch. Keep the existing `year` URL search parameter for shared-link compatibility.
