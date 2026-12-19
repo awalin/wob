@@ -50,10 +50,11 @@ jobs:
           git push
       - run: bun install --frozen-lockfile
       - run: bun run build
-      - name: SPA fallback and custom domain
+        env:
+          SITE_BASE: /wob/
+      - name: SPA fallback
         run: |
           cp .output/public/index.html .output/public/404.html
-          echo "womenofbuet.com" > .output/public/CNAME
           touch .output/public/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
