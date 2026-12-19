@@ -35,11 +35,17 @@ jobs:
         run: |
           mkdir -p data/private
           curl -fsSL "$ALUMNAE_SHEET_CSV_URL" -o data/private/alumnae.csv
-          node scripts/build-public-data.ts
+          # Re-download every photo only on the first scheduled run of the UTC day (and manual runs);
+          # the other runs still fetch photos whose sheet link changed.
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] || [ "$(date -u +%H)" -lt 4 ]; then
+            node scripts/build-public-data.ts --refresh-photos
+          else
+            node scripts/build-public-data.ts
+          fi
           test "$(node -p 'require("./src/data/alumnae.json").length')" -gt 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/data/alumnae.json public/photos
+          git add src/data/alumnae.json data/photo-sources.json public/photos
           git diff --cached --quiet || git commit -m "Update alumnae data from the sheet"
           git push
       - run: bun install --frozen-lockfile

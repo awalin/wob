@@ -88,6 +88,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:description", content: "Celebrating the alumnae of Bangladesh University of Engineering and Technology." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "author", content: "Awalin Sopan, Nazia Tarannum, Armana Liva" },
     ],
     links: [
       {
