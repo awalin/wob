@@ -50,14 +50,14 @@ export function SiteFooter() {
         </p>
       </div>
       <div className="mx-auto max-w-5xl space-y-1 px-5 pb-6 text-xs text-primary-foreground/50">
-        <p>Chief Advisors: Dr Charisma Choudhury, Roxana Islam · Outreach: Dr Armana Sabiha Haque Liva, Sabira Enayet  · Builder: Awalin Sopan · Designer: Nazia Tarannum</p>
-        <p>Thanks to all the Women of BUET who volunteered at this project.</p>
+        <p>Advisory Board: Dr Charisma Choudhury, Roxana Islam, et al · Outreach Leads: Dr Armana Sabiha Haque Liva, Sabira Enayet  · Builder: Awalin Sopan · Designer: Nazia Tarannum</p>
+        <p>Thanks to all the Women of BUET who volunteered for this project.</p>
       </div>
     </footer>
   );
 }
 
-export function PageHero({ title, subtitle, children }: { title: string; subtitle?: string; children?: React.ReactNode }) {
+export function PageHero({ title, subtitle, children }: { title: React.ReactNode; subtitle?: string; children?: React.ReactNode }) {
   return (
     <section className="mx-auto max-w-5xl px-5 pt-8 sm:pt-10">
       <div className="relative isolate overflow-hidden rounded-3xl border border-border bg-background px-6 py-10 text-primary sm:px-10 sm:py-14">

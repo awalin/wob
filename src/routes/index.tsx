@@ -36,7 +36,7 @@ function Index() {
   const featured = getFeatured(alumnae);
   return (
     <>
-      <PageHero title="Women of BUET" subtitle="engineers, architects and planners shaping the world">
+      <PageHero title={<>Women <em className="text-orange">of</em> BUET</>} subtitle="engineers, architects and planners shaping the world">
         <Link
           to="/our-stories"
           className="mt-6 inline-flex rounded-full bg-primary px-7 py-3 text-lg font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
