@@ -254,9 +254,11 @@
     "photoUrl": "",
     "country": "Bangladesh",
     "graduationYear": 2025,
-    "bio": "Currently I am a Machine Learning Engineer at a private company",
+    "bio": "Sushmita Paul is a Machine Learning Engineer at Therap (BD) Ltd., specializing in data science and MLOps. She joined the organization as an Associate Machine Learning Engineer in April 2025 and advanced to a full-time Machine Learning Engineer position in April 2026. She earned her Bachelor of Science in Computer Science from the Bangladesh University of Engineering and Technology (BUET) in March 2025. Her technical interests and skills include Python, PyTorch, and TensorFlow, with a focus on developing practical machine learning solutions. Passionate about artificial intelligence and technological innovation, she continues to expand her knowledge and professional expertise in machine learning. She also engages with emerging developments in AI, including participating in discussions and events focused on AI innovation and its real-world impact.",
     "achievements": "",
-    "links": []
+    "links": [
+      "https://www.linkedin.com/in/sushmita-paul-3b19741a4/"
+    ]
   },
   {
     "slug": "shamma-tasneem",
@@ -410,12 +412,12 @@
       "Arts, Culture & Creative Practices"
     ],
     "jobTitle": "Assistant Professor",
-    "company": "BUET",
-    "photoUrl": "",
+    "company": "URP, BUET",
+    "photoUrl": "/photos/dipita-hossain-2006-urban-regional-planning.jpg?v=3148fd7d",
     "country": "Bangladesh",
     "graduationYear": 2012,
-    "bio": "I have been serving as faculty member at DURP, BUET.  I completed my PhD in 2022-23 from University of Liverpool. In my UG days I had been passionately involved in extra curricular activities and served as the president at Murchhona: BUET. Right now I am serving as the moderator of URP Student association of BUET.",
-    "achievements": "Received Prime Minister Gold Medal 2012-13, Commonwealth Scholarship in 2017 and received Grant from UGC and World Bank for HEAT sub-project as sub-project manager",
+    "bio": "I have been serving as faculty member at DURP, BUET. I completed my PhD in 2022-23 from University of Liverpool. In my UG days I had been passionately involved in extracurricular activities and served as the president at Murchhona: BUET. Right now, I am serving as the moderator of URP Student association of BUET.",
+    "achievements": "Received Prime Minister Gold Medal 2012-13, Commonwealth Scholarship in 2017 and received Grant from UGC and World Bank for HEAT sub-project as sub-project manager.",
     "links": []
   },
   {
@@ -6769,6 +6771,125 @@
     "achievements": "",
     "links": [
       "https://www.aust.edu/arch/faculty_member/ms_asma_siddika"
+    ]
+  },
+  {
+    "slug": "farhana-huq",
+    "name": "Farhana Huq",
+    "department": "Civil Engineering",
+    "batch": 2001,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Academia, Research & Education",
+      "Science, Technology & Innovation",
+      "Environment & Sustainability",
+      "Corporate Leadership"
+    ],
+    "jobTitle": "Groundwater Modeler, Leader, Expert Group",
+    "company": "Hydrogeology and Groundwater Modeling, CDM Smith",
+    "photoUrl": "/photos/farhana-huq-2001-civil-engineering.jpg?v=6b8d4b89",
+    "country": "Germany",
+    "graduationYear": 2007,
+    "bio": "Environmental geoscientist and project leader with a PhD in geosciences and international experience in hydrogeology, groundwater modeling, geochemistry and environmental technologies. Leader of the Expert Group Hydrogeology and Groundwater Modeling for CDM Smith Europe. Experienced in coordinating technical teams, managing stakeholders and delivering national and international projects.\n\nSince May 2021, CDM Smith, Germany: Technical Project Leader for several national and international projects, with a focus on technical coordination and project delivery. Previously, Project Manager at fortiss GmbH (2020–2021); Scientist at the Institute for Energy Technology, Norway (2014–2020); Consultant at IDEA BUSINESS OG (2014); and Research Associate at the University of Tübingen (2009–2013).\n\nVice President of the CDM Smith European Employee Forum (2022–2026). Participated in the accreditation of a bachelor's degree program at the University of Erlangen.\n\nPhD (Dr. rer. nat.), Environmental Geosciences, University of Tübingen (2013); MSc, Applied Environmental Geoscience, University of Tübingen (2009); BSc, Civil Engineering, Bangladesh University of Engineering and Technology (2007).",
+    "achievements": "",
+    "links": []
+  },
+  {
+    "slug": "roshni-a-fatimah",
+    "name": "Roshni-A Fatimah",
+    "department": "Civil Engineering",
+    "batch": 1985,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Science, Technology & Innovation",
+      "Government & Public Service"
+    ],
+    "jobTitle": "Additional Chief Engineer",
+    "company": "Roads and Highway Department",
+    "photoUrl": "/photos/roshni-a-fatimah-1985-civil-engineering.jpg?v=7661d875",
+    "country": "Bangladesh",
+    "graduationYear": 1992,
+    "bio": "She completed her S.S.C. in 1983, securing first class with star marks\nShe obtained her H.S.C in 1985 from Holy Cross College, also achieving First class with star marks. She passed a Bachelor of Science in Civil Engineering graduating in 1992. Later she earned an M.Phil degree in Transportation Engineering from the University of Malaya, Malaysia, further strengthening her academic and professional expertise. \n\nJoined Government service in Jan,1999 (18th B.C.S RHD). She is the first Additional Chief Engineer of Roads and Highway Department. She has worked in Maintenance division, Land record division, Management Information Circle, Bridge Management Circle, Cross Border Road Improvement Project. Now she is working at Chattogram Coxs-bazar Highway Improvement Project.\n\nOn the occasion of International Women's Day, she received the Women's award from SMEC, Bangladesh in 2023 for her dedication to Engineering and public sector. She has also gained another award from Agragami Media Vision in 2020 on Women's Day for contributing to engineering sector.\n\nAfter passing from BUET, she has also worked in design structural firm. In that period, she has done building designs and drawing etc. After marrying, she accompanied her husband who was doing PhD in England. that time, she gave a birth of first child in England and also that time she had served as a Bilingual teacher in school of England.",
+    "achievements": "In 2024, she was selected as one of the professional and career-oriented women of Bangladesh among 100 women in the world.",
+    "links": []
+  },
+  {
+    "slug": "tania-mostafa",
+    "name": "Tania Mostafa",
+    "department": "Water Resources Engineering",
+    "batch": 2004,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Science, Technology & Innovation",
+      "Environment & Sustainability",
+      "Government & Public Service",
+      "Corporate Leadership"
+    ],
+    "jobTitle": "Deputy Director (Way & Works)",
+    "company": "PBRLP, Bangladesh Railway, Rail Bhaban. Dhaka.",
+    "photoUrl": "/photos/tania-mostafa-2004-water-resources-engineering.jpg?v=43c7be94",
+    "country": "Bangladesh",
+    "graduationYear": 2009,
+    "bio": "Resume attached.",
+    "achievements": "",
+    "links": []
+  },
+  {
+    "slug": "shamina-reza-ava",
+    "name": "Shamina Reza Ava",
+    "department": "Architecture",
+    "batch": 1985,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Arts, Culture & Creative Practices",
+      "Entrepreneurship & Business"
+    ],
+    "jobTitle": "Propietor",
+    "company": "Ava & Associate, (Architecture & Interior consulting Firm)",
+    "photoUrl": "/photos/shamina-reza-ava-1985-architecture.jpg?v=8e0bd18e",
+    "country": "Bangladesh",
+    "graduationYear": 1993,
+    "bio": "Resume attached.",
+    "achievements": "",
+    "links": []
+  },
+  {
+    "slug": "afsara-benazir",
+    "name": "Afsara Benazir",
+    "department": "Computer Science & Engineering",
+    "batch": 2015,
+    "areas": [
+      "Academia, Research & Education",
+      "Science, Technology & Innovation"
+    ],
+    "jobTitle": "Graduate Research Assistant",
+    "company": "University of Virginia",
+    "photoUrl": "/photos/afsara-benazir-2015-computer-science-engineering.jpg?v=b1adb605",
+    "country": "United States",
+    "graduationYear": 2021,
+    "bio": "Afsara Benazir is a Bangladeshi computer science researcher pursuing her PhD at the University of Virginia (UVA), USA. Her research area is in computer systems, focusing on making advanced AI technologies more accessible, energy-efficient, and privacy-preserving. Her academic journey began at the Bangladesh University of Engineering and Technology (BUET), where she earned her bachelor’s degree in Computer Science and Engineering in 2021. After working as a software engineer in Dhaka, she moved to the United States in 2022 to pursue doctoral research. At UVA, she has developed innovative solutions for enabling AI on resource-constrained devices, ranging from $5 microcontrollers to smartphones and personal computers. Her research spans speech processing, data privacy, large language models, and efficient training of autonomous AI agents. She has published her work at leading international computer science conferences and conducted industrial AI research through internships at Netflix and Sony AI. Beyond research, Afsara actively contributes to academic leadership, education, and mentorship. She has served as Leadership Chair of UVA’s Computer Science Graduate Student Group and mentored high school students through engineering outreach initiatives. Through her research and community engagement, she aspires to democratize access to cutting-edge AI technologies and inspire the next generation of researchers, particularly young women pursuing careers in STEM.",
+    "achievements": "Afsara secured second place in the graduate category of the 2026 ACM Student Research Competition at the Richard Tapia Conference. She received the Faculty Choice Award in 2023 and both Faculty and Audience Choice Awards in 2025 at UVA’s Computer Science Research Symposium. She is also a recipient of the AnitaB.org Grace Hopper Celebration Scholarship, BUET Undergraduate Merit Scholarship, and multiple international conference travel grants. Her research has been published at prestigious international conferences, including ACM MobiSys, SOSP, SIGMETRICS, and SEC.",
+    "links": [
+      "https://www.linkedin.com/in/afsara-benazir/"
+    ]
+  },
+  {
+    "slug": "soniha-nuzrat",
+    "name": "Soniha Nuzrat",
+    "department": "Architecture",
+    "batch": 2006,
+    "areas": [
+      "Engineering, Architecture & Planning"
+    ],
+    "jobTitle": "Design Associate",
+    "company": "Dietz & Company Architect",
+    "photoUrl": "/photos/soniha-nuzrat-2006-architecture.jpg?v=b196a85f",
+    "country": "United States",
+    "graduationYear": 2013,
+    "bio": "Soniha Nuzrat, Assoc. AIA, MIAB, LEED AP BD+C, is an architect, housing researcher, and community advocate who believes architecture has the power to improve lives, strengthen communities, and create a more equitable and sustainable future.\nOriginally from Bangladesh, she earned her Bachelor of Architecture from Bangladesh University of Engineering and Technology (BUET) in 2013 and her Master of Architecture from Miami University, Ohio, in 2023. She is a licensed architect in Bangladesh and is currently pursuing architectural licensure in the United States.\nWith over a decade of experience, Soniha has built her professional journey across two countries. As a Design Associate at Dietz & Company Architects in Springfield, Massachusetts, she contributes to affordable housing, community development, institutional renovations, and public projects. Her work involves navigating U.S. building codes, construction practices, technical standards, consultant coordination, and the complexities of architectural design and delivery. Moving to a new country has also meant continuously learning a different architectural system, adapting her international experience, and growing through collaboration with colleagues, clients, and communities.\nBeyond practice, she actively contributes to the architectural community through university studio juries at UMass, NCARB's Volunteer Examination Committee, international design judging, and community rebuilding initiatives. She also presented at the 2025 AIA National Conference in Boston. Her academic and professional achievements include the AIA Medal for Academic Excellence and several national professional scholarships and grants.\nAs a mother building her career in a new country, away from family support, Soniha's journey reflects perseverance, adaptability, and a deep commitment to both her profession and her community.",
+    "achievements": "1. LEED AP BD+C (2026): Earned the LEED Accredited Professional credential in Building Design and Construction from the U.S. Green Building Council (USGBC).\n2. Jason Pettigrew Memorial ARE Scholarship (2025): Awarded by The Architects Foundation, a partner of the American Institute of Architects.\n3. Western Massachusetts | AIA Emerging Professionals Grant (2025): Recognized by Western Massachusetts AIA for professional development and engagement in the architectural community.\n4.Second Place, AIA Ohio Student Design Awards (2024): Recognized for architectural design excellence.\n5.AIA Medal for Academic Excellence (2023): Awarded by the American Institute of Architects for outstanding academic achievement.\n6.Rudolph Frankel Memorial Scholarship (2022): Received during graduate studies at Miami University, Ohio.\n7.Global Undergraduate Awards (2026): Selected as a judging panel member in the Architecture & Design category.",
+    "links": [
+      "https://www.linkedin.com/in/soniha-nuzrat-assoc-aia-leed-ap-miab-b71b9679/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BUDUHdM8WRGakTmizV%2FqDNw%3D%3D"
     ]
   }
 ]
