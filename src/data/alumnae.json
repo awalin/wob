@@ -6729,5 +6729,44 @@
     "links": [
       "https://www.linkedin.com/in/lubna-a-5b18693a/"
     ]
+  },
+  {
+    "slug": "salma-hasan",
+    "name": "Salma Hasan",
+    "department": "Civil Engineering",
+    "batch": 1976,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Government & Public Service"
+    ],
+    "jobTitle": "Quality assurance officer",
+    "company": "",
+    "photoUrl": "/photos/salma-hasan-1976-civil-engineering.jpg?v=a8086cfb",
+    "country": "",
+    "graduationYear": 1982,
+    "bio": "Worked in government department in Bangladesh & Australia. Now retired.",
+    "achievements": "",
+    "links": []
+  },
+  {
+    "slug": "asma-siddika",
+    "name": "Asma Siddika",
+    "department": "Architecture",
+    "batch": 2007,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Social Impact & Community Development",
+      "Environment & Sustainability"
+    ],
+    "jobTitle": "Assistant Professor",
+    "company": "Ahsanullah University of Science and Technology",
+    "photoUrl": "",
+    "country": "Bangladesh",
+    "graduationYear": 2014,
+    "bio": "Asma Siddika’s journey as an architect, educator and researcher has been shaped by her curiosity, love for people and passion for learning. Her journey in architecture began at Bangladesh University of Engineering and Technology (BUET), where she completed her Bachelor’s and Master’s degrees, and has since taken her to RMIT University, Australia, where she is currently pursuing her PhD. She is an Assistant Professor in the Department of Architecture at Ahsanullah University of Science and Technology (AUST) and a full member of the Institute of Architects Bangladesh (IAB).\n\nOver a decade of teaching has strengthened her belief that knowledge becomes more meaningful when shared. She finds joy in seeing her knowledge multiply through her students, taking new shapes through their creativity and individual perspectives.\nHer passion for working with and for people has shaped her research philosophy of discovering the beauty of informality. She believes there is much to learn from the resourcefulness, adaptability and collective spirit of people living in informal settlements. Through her research, she aspires to translate these everyday wisdoms into more inclusive and humane architectural approaches.\n\nHer journey from BUET to RMIT has not always been easy. Raising three children, nurturing a beautiful family and pursuing her academic dreams simultaneously have brought their own challenges. Yet, she considers these experiences among the most meaningful chapters of her life. Her three children and her family are her greatest blessings, and growing together with them while pursuing her passion is what she considers her greatest achievement.",
+    "achievements": "",
+    "links": [
+      "https://www.aust.edu/arch/faculty_member/ms_asma_siddika"
+    ]
   }
 ]
