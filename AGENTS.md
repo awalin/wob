@@ -34,6 +34,6 @@ use the editor.
 - Profile photos in `public/photos/` are named `firstname-lastname-hscyear-dept.ext` (parts missing from the sheet are omitted), so people with the same name never share a file. `scripts/build-public-data.ts` owns this naming: it reuses an existing file, renames one saved under the old name-only slug, and otherwise downloads it, taking the extension from the content type. Profile slugs and URLs stay name-based.
 - Directory filters, submitted search (`q`), and page number are URL search params on `/directory`, so views are shareable. Search only public preview text fields and preserve it in pagination; submitting resets to page 1.
 
-- Public `batch` values come exclusively from the sheet’s `Year of HSC`; all year-based listing rules use batch. Keep the existing `year` URL search parameter for shared-link compatibility.
+- Public `batch` values come exclusively from the sheet’s `Year of HSC`; all year-based listing rules use batch, except directory order, which is by graduation year ascending (missing last). Keep the existing `year` URL search parameter for shared-link compatibility.
 - Shared page banners use a rounded cream panel and decorative CSS arches with semantic palette tokens; keep decoration separate from content so it cannot overlap text on small screens.
 - Version profile query keys when the public data shape changes so an open preview cannot reuse incompatible cached profiles.

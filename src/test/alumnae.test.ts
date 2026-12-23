@@ -23,12 +23,10 @@ describe("alumnae rules", () => {
     expect(getFeatured(list).map((a) => a.batch)).toEqual([1965, 1970, 1975, 1980, 1990]);
   });
 
-  it("lists everyone by batch ascending, then by first name, with no batch last", () => {
-    const out = filterAlumnae([...list, make("Dr. Carol Aziz", 1990), make("No Batch", null)]);
-    expect(out.map((a) => a.batch)).toEqual([...out.map((a) => a.batch)].sort((x, y) => (x ?? Infinity) - (y ?? Infinity)));
-    expect(out[out.length - 1]?.name).toBe("No Batch");
-    const b1990 = out.filter((a) => a.batch === 1990).map((a) => a.name);
-    expect(b1990).toEqual(["Dr. Carol Aziz", "Zara Ali"]);
+  it("lists everyone by graduation year ascending, then by first name, with none last", () => {
+    const grad = (name: string, graduationYear?: number): AlumnaSummary => ({ ...make(name, 1990), ...(graduationYear ? { graduationYear } : {}) });
+    const out = filterAlumnae([grad("No Year"), grad("Zara Ali", 1996), grad("Bina Roy", 2001), grad("Dr. Carol Aziz", 1996)]);
+    expect(out.map((a) => a.name)).toEqual(["Dr. Carol Aziz", "Zara Ali", "Bina Roy", "No Year"]);
   });
 
   it("filters by year and by department", () => {

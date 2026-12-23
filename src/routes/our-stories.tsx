@@ -53,7 +53,7 @@ function Directory() {
 
   return (
     <>
-      <PageHero title="Our Stories" subtitle="Every alumna in our community, listed by year, earliest first. Select a profile to read her full story."/>
+      <PageHero title="Our Stories" subtitle="Every alumna in our community, listed by graduation year, earliest first. Select a profile to read her full story."/>
 
       <section>
         <div className="mx-auto max-w-5xl px-5 pt-6 pb-2">
