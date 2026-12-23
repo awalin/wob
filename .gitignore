@@ -34,3 +34,8 @@ dist-ssr
 # Private sheet export (contains contact details): never commit
 data/private/
 /.env
+
+# Generated from the private sheet by `npm run data`; CI rebuilds it on every deploy
+src/data/generated/
+public/photos/
+data/photo-sources.json

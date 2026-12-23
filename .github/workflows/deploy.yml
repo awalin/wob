@@ -5,13 +5,8 @@ on:
   schedule:
     - cron: "0 */4 * * *" # every 4 hours (UTC)
   workflow_dispatch:
-    inputs:
-      refresh_data:
-        description: "Pull the latest entries from the Google Sheet and publish them"
-        type: boolean
-        default: true
 permissions:
-  contents: write # lets a manual refresh commit the updated public data
+  contents: read
   pages: write
   id-token: write
 concurrency:
@@ -26,10 +21,20 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      # The 4-hourly schedule and the "Run workflow" button read the sheet (entries are validated
-      # in the backend). Pushes publish the data already committed in src/data/alumnae.json.
-      - name: Refresh public data from the Google Sheet
-        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh_data)
+      - run: bun install --frozen-lockfile
+      # Resized photos and the source-link manifest are generated, not committed. The cache keeps
+      # them between runs so only new or changed photos are downloaded.
+      - uses: actions/cache@v4
+        with:
+          path: |
+            public/photos
+            data/photo-sources.json
+          key: photos-${{ github.run_id }}
+          restore-keys: photos-
+      # Every build reads the sheet (entries are validated in the backend) and generates the public
+      # data in src/data/generated/. Nothing generated is committed, so a profile removed from the
+      # sheet is gone from the next deploy, and its photo with it.
+      - name: Generate public data from the Google Sheet
         env:
           ALUMNAE_SHEET_CSV_URL: ${{ secrets.ALUMNAE_SHEET_CSV_URL }}
         run: |
@@ -37,18 +42,12 @@ jobs:
           curl -fsSL "$ALUMNAE_SHEET_CSV_URL" -o data/private/alumnae.csv
           # Re-download every photo only on the first scheduled run of the UTC day (and manual runs);
           # the other runs still fetch photos whose sheet link changed.
-          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] || [ "$(date -u +%H)" -lt 4 ]; then
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] || { [ "$GITHUB_EVENT_NAME" = schedule ] && [ "$(date -u +%H)" -lt 4 ]; }; then
             node scripts/build-public-data.ts --refresh-photos
           else
             node scripts/build-public-data.ts
           fi
-          test "$(node -p 'require("./src/data/alumnae.json").length')" -gt 0
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/data/alumnae.json data/photo-sources.json public/photos
-          git diff --cached --quiet || git commit -m "Update alumnae data from the sheet"
-          git push
-      - run: bun install --frozen-lockfile
+          test "$(node -p 'require("./src/data/generated/summaries.json").length')" -gt 0
       - run: bun run build
       - name: SPA fallback and custom domain
         run: |

@@ -16,7 +16,7 @@ export function SiteHeader() {
           <img src={logo} alt="" width={40} height={40} className="size-9 shrink-0 sm:size-10" />
           <span>
             Women <span className="italic text-orange">of</span> <span className="font-bold">BUET</span>
-          </span>
+          </span>                                                                                                                        !git
         </Link>
         <nav aria-label="Main" className="flex shrink-0 items-center gap-5 sm:gap-8">
           <Link to="/" className={navLink} activeProps={activeNav} activeOptions={{ exact: true }}>
@@ -50,7 +50,7 @@ export function SiteFooter() {
         </p>
       </div>
       <div className="mx-auto max-w-5xl space-y-1 px-5 pb-6 text-xs text-primary-foreground/50">
-        <p>Advisory Board: Dr Charisma Choudhury, Roxana Islam, et al · Outreach Leads: Dr Armana Sabiha Huq Liva, Sabira Enayet  · Builder: Awalin Sopan · Designer: Nazia Tarannum</p>
+        <p>Advisory Board: Dr Charisma Choudhury, Roxana Islam, et al · Outreach Leads: Dr Armana Sabiha Huq Liva  · Builder: Awalin Sopan · Designer: Nazia Tarannum</p>
         <p>Thanks to all the Women of BUET who volunteered for this project.</p>
       </div>
     </footer>
