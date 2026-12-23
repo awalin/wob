@@ -1,5 +1,265 @@
 [
   {
+    "slug": "farhana-tuly",
+    "name": "Farhana Tuly",
+    "department": "Civil Engineering",
+    "batch": 1991,
+    "areas": [
+      "Engineering, Architecture & Planning"
+    ],
+    "jobTitle": "Software Engineer",
+    "company": "General Dynamics NASSCO",
+    "photoUrl": "/photos/farhana-tuly-1991-civil-engineering.jpg?v=604d4047",
+    "country": "United States",
+    "graduationYear": 1998,
+    "bio": "Farhana Hakim Tuly is a Senior Software Developer whose nearly 25-year career in tech is built on curiosity, resilience, and heart. Her journey began with a bachelor’s degree in Civil Engineering from BUET in 1998. After moving to the United States following her marriage, she embraced a fresh start, earning a second bachelor’s degree in Computer Science and finding her true calling in software engineering.\nToday, Farhana specializes in Microsoft web development technologies and object-oriented design patterns, bringing thoughtfulness and care to everything she builds. Colleagues and clients alike know her for her genuine dedication to helping people—a quality recognized through two Best Customer Support Awards at her current company and the \"Best Employee Scoop Award\" for outstanding customer ownership. She has also enjoyed collaborating on initiatives to build new internal tools and improve existing ones, making daily workflows smoother for everyone around her.\nAway from the keyboard, family is at the center of Farhana’s world. She loves traveling and treasures every spare moment with her daughter, whether they are leaping out of a plane together for a skydiving adventure on her 18th birthday or simply curling up to watch a 30-minute Netflix documentary. Music is another lifelong joy. Having taken professional singing lessons since she was four years old, Farhana still loves singing in her community and joining local musical events whenever she can. Warm, grounded, and endlessly adaptable, she brings the same care to her code as she does to the people and passions in her life.",
+    "achievements": "",
+    "links": []
+  },
+  {
+    "slug": "soniha-nuzrat",
+    "name": "Soniha Nuzrat",
+    "department": "Architecture",
+    "batch": 2006,
+    "areas": [
+      "Engineering, Architecture & Planning"
+    ],
+    "jobTitle": "Design Associate",
+    "company": "Dietz & Company Architect",
+    "photoUrl": "/photos/soniha-nuzrat-2006-architecture.jpg?v=b196a85f",
+    "country": "United States",
+    "graduationYear": 2013,
+    "bio": "Soniha Nuzrat, Assoc. AIA, MIAB, LEED AP BD+C, is an architect, housing researcher, and community advocate who believes architecture has the power to improve lives, strengthen communities, and create a more equitable and sustainable future.\nOriginally from Bangladesh, she earned her Bachelor of Architecture from Bangladesh University of Engineering and Technology (BUET) in 2013 and her Master of Architecture from Miami University, Ohio, in 2023. She is a licensed architect in Bangladesh and is currently pursuing architectural licensure in the United States.\nWith over a decade of experience, Soniha has built her professional journey across two countries. As a Design Associate at Dietz & Company Architects in Springfield, Massachusetts, she contributes to affordable housing, community development, institutional renovations, and public projects. Her work involves navigating U.S. building codes, construction practices, technical standards, consultant coordination, and the complexities of architectural design and delivery. Moving to a new country has also meant continuously learning a different architectural system, adapting her international experience, and growing through collaboration with colleagues, clients, and communities.\nBeyond practice, she actively contributes to the architectural community through university studio juries at UMass, NCARB's Volunteer Examination Committee, international design judging, and community rebuilding initiatives. She also presented at the 2025 AIA National Conference in Boston. Her academic and professional achievements include the AIA Medal for Academic Excellence and several national professional scholarships and grants.\nAs a mother building her career in a new country, away from family support, Soniha's journey reflects perseverance, adaptability, and a deep commitment to both her profession and her community.",
+    "achievements": "1. LEED AP BD+C (2026): Earned the LEED Accredited Professional credential in Building Design and Construction from the U.S. Green Building Council (USGBC).\n2. Jason Pettigrew Memorial ARE Scholarship (2025): Awarded by The Architects Foundation, a partner of the American Institute of Architects.\n3. Western Massachusetts | AIA Emerging Professionals Grant (2025): Recognized by Western Massachusetts AIA for professional development and engagement in the architectural community.\n4.Second Place, AIA Ohio Student Design Awards (2024): Recognized for architectural design excellence.\n5.AIA Medal for Academic Excellence (2023): Awarded by the American Institute of Architects for outstanding academic achievement.\n6.Rudolph Frankel Memorial Scholarship (2022): Received during graduate studies at Miami University, Ohio.\n7.Global Undergraduate Awards (2026): Selected as a judging panel member in the Architecture & Design category.",
+    "links": [
+      "https://www.linkedin.com/in/soniha-nuzrat-assoc-aia-leed-ap-miab-b71b9679/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BUDUHdM8WRGakTmizV%2FqDNw%3D%3D"
+    ]
+  },
+  {
+    "slug": "afsara-benazir",
+    "name": "Afsara Benazir",
+    "department": "Computer Science & Engineering",
+    "batch": 2015,
+    "areas": [
+      "Academia, Research & Education",
+      "Science, Technology & Innovation"
+    ],
+    "jobTitle": "Graduate Research Assistant",
+    "company": "University of Virginia",
+    "photoUrl": "/photos/afsara-benazir-2015-computer-science-engineering.jpg?v=b1adb605",
+    "country": "United States",
+    "graduationYear": 2021,
+    "bio": "Afsara Benazir is a Bangladeshi computer science researcher pursuing her PhD at the University of Virginia (UVA), USA. Her research area is in computer systems, focusing on making advanced AI technologies more accessible, energy-efficient, and privacy-preserving. Her academic journey began at the Bangladesh University of Engineering and Technology (BUET), where she earned her bachelor’s degree in Computer Science and Engineering in 2021. After working as a software engineer in Dhaka, she moved to the United States in 2022 to pursue doctoral research. At UVA, she has developed innovative solutions for enabling AI on resource-constrained devices, ranging from $5 microcontrollers to smartphones and personal computers. Her research spans speech processing, data privacy, large language models, and efficient training of autonomous AI agents. She has published her work at leading international computer science conferences and conducted industrial AI research through internships at Netflix and Sony AI. Beyond research, Afsara actively contributes to academic leadership, education, and mentorship. She has served as Leadership Chair of UVA’s Computer Science Graduate Student Group and mentored high school students through engineering outreach initiatives. Through her research and community engagement, she aspires to democratize access to cutting-edge AI technologies and inspire the next generation of researchers, particularly young women pursuing careers in STEM.",
+    "achievements": "Afsara secured second place in the graduate category of the 2026 ACM Student Research Competition at the Richard Tapia Conference. She received the Faculty Choice Award in 2023 and both Faculty and Audience Choice Awards in 2025 at UVA’s Computer Science Research Symposium. She is also a recipient of the AnitaB.org Grace Hopper Celebration Scholarship, BUET Undergraduate Merit Scholarship, and multiple international conference travel grants. Her research has been published at prestigious international conferences, including ACM MobiSys, SOSP, SIGMETRICS, and SEC.",
+    "links": [
+      "https://www.linkedin.com/in/afsara-benazir/"
+    ]
+  },
+  {
+    "slug": "shamina-reza-ava",
+    "name": "Shamina Reza Ava",
+    "department": "Architecture",
+    "batch": 1985,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Arts, Culture & Creative Practices",
+      "Entrepreneurship & Business"
+    ],
+    "jobTitle": "Propietor",
+    "company": "Ava & Associate, (Architecture & Interior consulting Firm)",
+    "photoUrl": "/photos/shamina-reza-ava-1985-architecture.jpg?v=718e4ada",
+    "country": "Bangladesh",
+    "graduationYear": 1993,
+    "bio": "Resume attached.",
+    "achievements": "",
+    "links": []
+  },
+  {
+    "slug": "tania-mostafa",
+    "name": "Tania Mostafa",
+    "department": "Water Resources Engineering",
+    "batch": 2004,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Science, Technology & Innovation",
+      "Environment & Sustainability",
+      "Government & Public Service",
+      "Corporate Leadership"
+    ],
+    "jobTitle": "Deputy Director (Way & Works)",
+    "company": "PBRLP, Bangladesh Railway, Rail Bhaban. Dhaka.",
+    "photoUrl": "/photos/tania-mostafa-2004-water-resources-engineering.jpg?v=43c7be94",
+    "country": "Bangladesh",
+    "graduationYear": 2009,
+    "bio": "Resume attached.",
+    "achievements": "",
+    "links": []
+  },
+  {
+    "slug": "roshni-a-fatimah",
+    "name": "Roshni-A Fatimah",
+    "department": "Civil Engineering",
+    "batch": 1985,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Science, Technology & Innovation",
+      "Government & Public Service"
+    ],
+    "jobTitle": "Additional Chief Engineer",
+    "company": "Roads and Highway Department",
+    "photoUrl": "/photos/roshni-a-fatimah-1985-civil-engineering.jpg?v=7661d875",
+    "country": "Bangladesh",
+    "graduationYear": 1992,
+    "bio": "She completed her S.S.C. in 1983, securing first class with star marks\nShe obtained her H.S.C in 1985 from Holy Cross College, also achieving First class with star marks. She passed a Bachelor of Science in Civil Engineering graduating in 1992. Later she earned an M.Phil degree in Transportation Engineering from the University of Malaya, Malaysia, further strengthening her academic and professional expertise. \n\nJoined Government service in Jan,1999 (18th B.C.S RHD). She is the first Additional Chief Engineer of Roads and Highway Department. She has worked in Maintenance division, Land record division, Management Information Circle, Bridge Management Circle, Cross Border Road Improvement Project. Now she is working at Chattogram Coxs-bazar Highway Improvement Project.\n\nOn the occasion of International Women's Day, she received the Women's award from SMEC, Bangladesh in 2023 for her dedication to Engineering and public sector. She has also gained another award from Agragami Media Vision in 2020 on Women's Day for contributing to engineering sector.\n\nAfter passing from BUET, she has also worked in design structural firm. In that period, she has done building designs and drawing etc. After marrying, she accompanied her husband who was doing PhD in England. that time, she gave a birth of first child in England and also that time she had served as a Bilingual teacher in school of England.",
+    "achievements": "In 2024, she was selected as one of the professional and career-oriented women of Bangladesh among 100 women in the world.",
+    "links": []
+  },
+  {
+    "slug": "farhana-huq",
+    "name": "Farhana Huq",
+    "department": "Civil Engineering",
+    "batch": 2001,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Academia, Research & Education",
+      "Science, Technology & Innovation",
+      "Environment & Sustainability",
+      "Corporate Leadership"
+    ],
+    "jobTitle": "Groundwater Modeler, Leader, Expert Group",
+    "company": "Hydrogeology and Groundwater Modeling, CDM Smith",
+    "photoUrl": "/photos/farhana-huq-2001-civil-engineering.jpg?v=6b8d4b89",
+    "country": "Germany",
+    "graduationYear": 2007,
+    "bio": "Environmental geoscientist and project leader with a PhD in geosciences and international experience in hydrogeology, groundwater modeling, geochemistry and environmental technologies. Leader of the Expert Group Hydrogeology and Groundwater Modeling for CDM Smith Europe. Experienced in coordinating technical teams, managing stakeholders and delivering national and international projects.\n\nSince May 2021, CDM Smith, Germany: Technical Project Leader for several national and international projects, with a focus on technical coordination and project delivery. Previously, Project Manager at fortiss GmbH (2020–2021); Scientist at the Institute for Energy Technology, Norway (2014–2020); Consultant at IDEA BUSINESS OG (2014); and Research Associate at the University of Tübingen (2009–2013).\n\nVice President of the CDM Smith European Employee Forum (2022–2026). Participated in the accreditation of a bachelor's degree program at the University of Erlangen.\n\nPhD (Dr. rer. nat.), Environmental Geosciences, University of Tübingen (2013); MSc, Applied Environmental Geoscience, University of Tübingen (2009); BSc, Civil Engineering, Bangladesh University of Engineering and Technology (2007).",
+    "achievements": "",
+    "links": []
+  },
+  {
+    "slug": "dipita-hossain",
+    "name": "Dipita Hossain",
+    "department": "Urban & Regional Planning",
+    "batch": 2006,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Academia, Research & Education",
+      "Social Impact & Community Development",
+      "Environment & Sustainability",
+      "Arts, Culture & Creative Practices"
+    ],
+    "jobTitle": "Assistant Professor",
+    "company": "BUET",
+    "photoUrl": "",
+    "country": "Bangladesh",
+    "graduationYear": 2012,
+    "bio": "I have been serving as faculty member at DURP, BUET.  I completed my PhD in 2022-23 from University of Liverpool. In my UG days I had been passionately involved in extra curricular activities and served as the president at Murchhona: BUET. Right now I am serving as the moderator of URP Student association of BUET.",
+    "achievements": "Received Prime Minister Gold Medal 2012-13, Commonwealth Scholarship in 2017 and received Grant from UGC and World Bank for HEAT sub-project as sub-project manager",
+    "links": []
+  },
+  {
+    "slug": "bithi-roy",
+    "name": "Bithi Roy",
+    "department": "Chemical Engineering",
+    "batch": 1999,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Science, Technology & Innovation",
+      "Environment & Sustainability"
+    ],
+    "jobTitle": "Associate Consultant",
+    "company": "SLR Consulting Pty Ltd",
+    "photoUrl": "",
+    "country": "Australia",
+    "graduationYear": 2005,
+    "bio": "Bithi Roy is a Chemical Engineer with over 10 years of professional experience in waste management, energy, resource recovery, environmental sustainability and circular economy.\nBithi completed her Bachelor of Science in Chemical Engineering from the Bangladesh University of Engineering and Technology (BUET) in 2005. She subsequently obtained a PhD in Chemical Engineering from Monash University, Australia.\nBefore moving to Australia, Bithi worked for three and a half years with a multinational service delivery organisation in Bangladesh. She also worked as a Project Engineer at Pact Renewables, a research and development organisation, for three years, where she gained experience in developing sustainable products and processes focused on carbon reduction, water conservation, waste management and circular economy solutions.\nCurrently based in Sydney with her family, Bithi works as a consultant with a multinational consulting firm, providing technical and strategic advisory services across the energy, waste management, resource recovery and circular economy sectors.\nThroughout her career, Bithi has been involved in developing and managing sustainability-focused projects across various industries, including environmental management, construction, agriculture and energy. Her expertise includes developing innovative solutions to reduce carbon emissions, minimise waste disposal, conserve resources and support the transition towards net-zero emissions and a circular economy, particularly within the built environment.\nBithi has also contributed to research and innovation, having authored 2 patents, 7 peer-reviewed journal articles and 20 conference presentations delivered in Australia and internationally.\nHer professional interests centre on advancing sustainable technologies, improving resource efficiency and promoting circular economy solutions that deliver positive environmental outcomes.",
+    "achievements": "PhD in Chemical Engineering from Monash University with scholarship. \nCo-authored with 2 patents, 7 journal articles and more than 20 conference presentations.",
+    "links": [
+      "https://www.linkedin.com/in/bithi-roy-phd-b92aab29"
+    ]
+  },
+  {
+    "slug": "asma-siddika",
+    "name": "Asma Siddika",
+    "department": "Architecture",
+    "batch": 2007,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Social Impact & Community Development",
+      "Environment & Sustainability"
+    ],
+    "jobTitle": "Assistant Professor",
+    "company": "Ahsanullah University of Science and Technology",
+    "photoUrl": "",
+    "country": "Bangladesh",
+    "graduationYear": 2014,
+    "bio": "Asma Siddika’s journey as an architect, educator and researcher has been shaped by her curiosity, love for people and passion for learning. Her journey in architecture began at Bangladesh University of Engineering and Technology (BUET), where she completed her Bachelor’s and Master’s degrees, and has since taken her to RMIT University, Australia, where she is currently pursuing her PhD. She is an Assistant Professor in the Department of Architecture at Ahsanullah University of Science and Technology (AUST) and a full member of the Institute of Architects Bangladesh (IAB).\n\nOver a decade of teaching has strengthened her belief that knowledge becomes more meaningful when shared. She finds joy in seeing her knowledge multiply through her students, taking new shapes through their creativity and individual perspectives.\nHer passion for working with and for people has shaped her research philosophy of discovering the beauty of informality. She believes there is much to learn from the resourcefulness, adaptability and collective spirit of people living in informal settlements. Through her research, she aspires to translate these everyday wisdoms into more inclusive and humane architectural approaches.\n\nHer journey from BUET to RMIT has not always been easy. Raising three children, nurturing a beautiful family and pursuing her academic dreams simultaneously have brought their own challenges. Yet, she considers these experiences among the most meaningful chapters of her life. Her three children and her family are her greatest blessings, and growing together with them while pursuing her passion is what she considers her greatest achievement.",
+    "achievements": "",
+    "links": [
+      "https://www.aust.edu/arch/faculty_member/ms_asma_siddika"
+    ]
+  },
+  {
+    "slug": "salma-hasan",
+    "name": "Salma Hasan",
+    "department": "Civil Engineering",
+    "batch": 1976,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Government & Public Service"
+    ],
+    "jobTitle": "Quality assurance officer",
+    "company": "",
+    "photoUrl": "/photos/salma-hasan-1976-civil-engineering.jpg?v=a8086cfb",
+    "country": "",
+    "graduationYear": 1982,
+    "bio": "Worked in government department in Bangladesh & Australia. Now retired.",
+    "achievements": "",
+    "links": []
+  },
+  {
+    "slug": "debaroti-ghosh",
+    "name": "Debaroti Ghosh",
+    "department": "Civil Engineering",
+    "batch": 2005,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Academia, Research & Education",
+      "Arts, Culture & Creative Practices"
+    ],
+    "jobTitle": "Project Engineer",
+    "company": "Nichols Consulting Engineers",
+    "photoUrl": "",
+    "country": "United States",
+    "graduationYear": 2011,
+    "bio": "Debaroti Ghosh is a University of Minnesota alumna who now calls Portland home. She is someone who brings an infectious enthusiasm to life, a generous spirit to her friendships, and an unmistakable positive energy to every gathering she is part of.\nFor Debaroti, life is as much about the experiences collected along the way as the destinations reached. A passionate dancer, she finds joy in expressing herself through movement, music, and the shared energy of dancing with others. Whether on the dance floor or celebrating cultural traditions, she brings warmth, spontaneity, and an ability to make those around her feel included.\nHer love for the outdoors is another reflection of her adventurous spirit. An avid hiker, she enjoys exploring trails, discovering beautiful landscapes, and finding moments of peace and wonder in nature. From scenic mountain views to the simple pleasure of a day spent outdoors, she embraces opportunities to explore and recharge.\nWhat makes Debaroti particularly special is her ability to find joy in the little things while encouraging others to do the same. She embodies the idea that a fulfilling life is built not just through professional accomplishments, but also through meaningful friendships, shared experiences, movement, adventure, and laughter.",
+    "achievements": "",
+    "links": [
+      "https://www.linkedin.com/in/debarotighosh/"
+    ]
+  },
+  {
+    "slug": "lubna-ahmed",
+    "name": "Lubna Ahmed",
+    "department": "Chemical Engineering",
+    "batch": 2005,
+    "areas": [
+      "Engineering, Architecture & Planning",
+      "Science, Technology & Innovation",
+      "Social Impact & Community Development",
+      "Arts, Culture & Creative Practices"
+    ],
+    "jobTitle": "Product Engineer",
+    "company": "Lam Research",
+    "photoUrl": "/photos/lubna-ahmed-2005-chemical-engineering.jpg?v=b9daac9a",
+    "country": "United States",
+    "graduationYear": 2011,
+    "bio": "Dr. Lubna Ahmed is a Chemical Engineer and Product Engineer whose journey reflects resilience, academic excellence, creativity, and the courage to begin again.\n\nLubna earned Dean's List recognition and was a faculty member in BUET before pursuing her PhD at Texas A&M University, where she graduated in 2018. Her doctoral research focused on flame-retardant polymer nanocomposites and process safety, resulting in several peer-reviewed publications in international journals. Balancing motherhood with an ambitious academic journey, she pursued her education while raising her toddler, demonstrating remarkable determination and perseverance. During her time at Texas A&M, she also served as President of the Bangladesh Student Association, revitalizing the organization and fostering a stronger sense of community among Bangladeshi students. Alongside her academic commitments, she continued nurturing her passion for painting and the arts.\n\nProfessionally, Lubna transitioned from teaching and research into semiconductor manufacturing, joining Intel as a Module Development Engineer. She contributed to the development of 7 nm logic technology and led an improvement initiative that reduced water consumption in polishing tools by 60%. She has recently begun a new chapter as a Product Engineer at Lam Research, focusing on product development and global supplier qualification.\n\nFollowing COVID-related health challenges, Lubna took time away from her career to prioritize recovery. Throughout this period, she continued bringing people together through book clubs and painting meet-ups.\n\nHer story is a reminder that success is not always about uninterrupted progress, but about the resilience to begin again while keeping one's passions alive.",
+    "achievements": "Mom's Book Club Founder, Bay Area, 2026-Present\nChief Student Leader, Bangladesh Student Association, Texas A&M University (Nov 2016 - Nov 2017)",
+    "links": [
+      "https://www.linkedin.com/in/lubna-a-5b18693a/"
+    ]
+  },
+  {
     "slug": "luva-nahid-choudhury",
     "name": "Luva Nahid Choudhury",
     "department": "Architecture",
@@ -31,7 +291,7 @@
     ],
     "jobTitle": "Running a business .",
     "company": "",
-    "photoUrl": "/photos/mahmuda-akhtar-1977-electrical-electronic-engineering.jpg?v=403c71b8",
+    "photoUrl": "/photos/mahmuda-akhtar-1977-electrical-electronic-engineering.jpg?v=eb916b7d",
     "country": "Australia",
     "graduationYear": 1982,
     "bio": "Graduated on 1982 from EEE with first class . Worked at Bangladesh Atomic Energy commission and Bangladesh power development board from 1983 to 1990 . On 1990 migrated to Australia . Studied Masters in Computer and information science from University of New South Wales, graduated on 1992 . Worked at various sectors in Sydney Australia from 1993 to 2018 as System Engineer . Blessed with  family of two kids and a only husband who is also an engineer. My son is a Chartard accountant married with two children means I have two grandkids . Daughter is Civil Emgineer . Now I am enjoying a retired life .\nI am also a writer have 4 books in Bangla poetry two books are with publisher . I am a founder of Buet alumni Australia in Sydney Australia which is running last 10 years . I am also a founder of a poetry organisation named Kobita Bikel which is running last 20 years . Writing and travelling are my hobbies .",
@@ -340,27 +600,6 @@
     "links": []
   },
   {
-    "slug": "bithi-roy",
-    "name": "Bithi Roy",
-    "department": "Chemical Engineering",
-    "batch": 1999,
-    "areas": [
-      "Engineering, Architecture & Planning",
-      "Science, Technology & Innovation",
-      "Environment & Sustainability"
-    ],
-    "jobTitle": "Associate Consultant",
-    "company": "SLR Consulting Pty Ltd",
-    "photoUrl": "",
-    "country": "Australia",
-    "graduationYear": 2005,
-    "bio": "Bithi completed her Bachelor in Chemical Engineering from BUET in 2005. Prior to moving in Australia, she worked for around three and half years in a multi-national service delivery organisation in Bangladesh. Bithi completed a PhD in the same field from Monash University, Australia. \nBithi is currently living in Sydney with her family. Currently she is working as an expert consultant in a multi-national consultancy firm providing advisory services in the field of energy, waste, resource recovery and circular economy sectors.",
-    "achievements": "PhD in Chemical Engineering from Monash University with scholarship. \nCo-authored with 2 patents, 7 journal articles and more than 20 conference presentations.",
-    "links": [
-      "https://www.linkedin.com/in/bithi-roy-phd-b92aab29"
-    ]
-  },
-  {
     "slug": "shaswati-chowdhury",
     "name": "Shaswati Chowdhury",
     "department": "Architecture",
@@ -397,27 +636,6 @@
     "graduationYear": 2025,
     "bio": "Hello, if I talk about my professional life, there is not many significant aspects to talk about. I am still figuring out and trying to engage myself with something fruitful for the society. After graduation , I thought of getting married but somehow it didn't happen, because of circumstances and family problems, also my mental state. Currently I'm looking for a job, doing tuitions, preparing for govt jobs and hopefully will go abroad if I get chance by the grace of Allah in future. And if I talk about personal life, it has been quite tough, as I lost my mother during my 3-2 of buet life. I also lost someone dear to me that year. Till then, life is not going as smooth as it was. It had a drastic effect in my studies and overall well being. But alhamdulillah for everything. Still trying to console myself and focus on the future and my family. So I didn't achieve something extraordinary in my personal and professional life, I am more like a normal girl from middle class family, who is trying to find a way to achieve a better life.",
     "achievements": "",
-    "links": []
-  },
-  {
-    "slug": "dipita-hossain",
-    "name": "Dipita Hossain",
-    "department": "Urban & Regional Planning",
-    "batch": 2006,
-    "areas": [
-      "Engineering, Architecture & Planning",
-      "Academia, Research & Education",
-      "Social Impact & Community Development",
-      "Environment & Sustainability",
-      "Arts, Culture & Creative Practices"
-    ],
-    "jobTitle": "Assistant Professor",
-    "company": "URP, BUET",
-    "photoUrl": "/photos/dipita-hossain-2006-urban-regional-planning.jpg?v=3148fd7d",
-    "country": "Bangladesh",
-    "graduationYear": 2012,
-    "bio": "I have been serving as faculty member at DURP, BUET. I completed my PhD in 2022-23 from University of Liverpool. In my UG days I had been passionately involved in extracurricular activities and served as the president at Murchhona: BUET. Right now, I am serving as the moderator of URP Student association of BUET.",
-    "achievements": "Received Prime Minister Gold Medal 2012-13, Commonwealth Scholarship in 2017 and received Grant from UGC and World Bank for HEAT sub-project as sub-project manager.",
     "links": []
   },
   {
@@ -1151,7 +1369,7 @@
     ],
     "jobTitle": "NIH T32 Postdoctoral Fellow",
     "company": "University of Florida",
-    "photoUrl": "/photos/renoa-choudhury-2012-mechanical-engineering.png?v=0d19824d",
+    "photoUrl": "/photos/renoa-choudhury-2012-mechanical-engineering.png?v=b240da5e",
     "country": "United States",
     "graduationYear": 2017,
     "bio": "Dr. Renoa Choudhury is a T32 Postdoctoral Trainee in the NIH-funded Translational Research in Aging and Mobility (TRAM) program at the University of Florida (UF). She is a mechanical engineer by education and a movement scientist by training. She earned her B.Sc. from BUET in 2017 and began her career as a production team lead at BAT Bangladesh.\nIn 2019, she moved to the United States to pursue graduate studies, earning her M.Sc. and Ph.D. in Mechanical Engineering from the University of Central Florida. A defining moment in her doctoral journey came when she began conducting fall risk assessments in senior living communities across Central Florida. Working directly with older adults, she discovered her passion for applying engineering knowledge to address real-world challenges in aging and mobility.\nIn 2024, she joined Virginia Tech as a Postdoctoral Associate, studying how movement adapts following musculoskeletal injury and surgery to inform rehabilitation. Her growing curiosity about how the brain controls movement led her to her current traineeship at the UF College of Medicine in 2026. There, she combines biomechanics, neuroimaging, and machine learning to better understand mobility decline and fall risk in older adults. Beyond research, she is passionate about mentoring young scientists and engineers and making science accessible through STEM outreach.\nReflecting on a career she could not have envisioned at BUET, she appreciates how each pivot in her journey has brought new perspectives and opened unexpected opportunities. For her, what matters most is finding what genuinely excites her and staying curious about where that passion might lead.",
@@ -1812,7 +2030,7 @@
     ],
     "jobTitle": "Project Manager",
     "company": "Q Architecture + Design",
-    "photoUrl": "/photos/nabila-iqbal-2005-architecture.jpg?v=dc287552",
+    "photoUrl": "/photos/nabila-iqbal-2005-architecture.jpg?v=84a65faf",
     "country": "United States",
     "graduationYear": 2012,
     "bio": "Nabila Iqbal, AIA, is a licensed architect and accomplished design professional with over a decade of experience in architecture, project management, urban planning, and sustainable design. Her journey from Bangladesh to the United States reflects her dedication, perseverance, and commitment to professional excellence.\nCurrently a Project Manager at Q-Architecture + Design, Nabila oversees commercial developments from conceptual design through construction administration. Her diverse portfolio spans residential, commercial, recreational, and mixed-use developments across the United States and Bangladesh. Her notable professional accomplishments include contributing to nationwide architectural prototype and design standards for Pickleball Kingdom and Pure Green, alongside projects for Black Rifle Coffee, 7-Eleven, and Toll Brothers.\nThrough her international experience, creative vision, technical expertise, and leadership, Nabila continues to contribute to the built environment while demonstrating the importance of cultural understanding, sustainability, and excellence in architecture.",
@@ -2504,7 +2722,7 @@
     ],
     "jobTitle": "System Integration Engineer",
     "company": "National Carwash Solutions",
-    "photoUrl": "/photos/farjana-huq-2003-mechanical-engineering.png?v=0a43d19b",
+    "photoUrl": "/photos/farjana-huq-2003-mechanical-engineering.png?v=7a4c1055",
     "country": "United States",
     "graduationYear": 2007,
     "bio": "Farjana is a Systems Integration Engineer, certified life coach, marathoner, and mother of two whose journey is a testament to the fact that a career and personal growth do not always follow a straight path.\n\nA graduate of BUET's Mechanical Engineering program, she went on to earn a master's degree in Sensor System Technology in Germany before transitioning from mechanical engineering to software development.\n\nIn 2017, Farjana moved to the United States with her family and took a career break to focus on raising her children. Returning to the workforce after this hiatus proved to be one of the most challenging chapters of her journey. After facing repeated rejections in interviews, she chose to view every setback as an opportunity to learn, refine her approach, and persevere. Her determination eventually led her to secure her first job in the United States. Since then, she has continued to grow professionally, taking on new roles and responsibilities to reach her current position as a Systems Integration Engineer.\n\nBeyond her professional journey, the past two years have been a period of profound personal growth and self-discovery. Through a deeper focus on self-awareness, self-advocacy, and the mind-body connection, she found a new purpose in helping others navigate life's transitions. This journey inspired her to become a certified life coach, allowing her to support others as they work toward personal growth and meaningful change.\n\nHer commitment to challenging herself extends beyond her career and personal development and onto the road. Starting with no running experience, Farjana gradually built a routine of running five days a week, completed a half marathon, and went on to finish the OC Marathon. She is now preparing for the LA Marathon in 2027, with an ambitious long-term dream of completing a marathon on all seven continents.\n\nHer message to fellow BUETians is simple yet powerful: A pause is not the end of your story. Sometimes, it is simply the beginning of a new chapter.",
@@ -3280,7 +3498,7 @@
     ],
     "jobTitle": "Assistant Program Manager",
     "company": "Loudoun County",
-    "photoUrl": "/photos/adrita-islam-2009-civil-engineering.png?v=da3f6966",
+    "photoUrl": "/photos/adrita-islam-2009-civil-engineering.png?v=b37924ab",
     "country": "United States",
     "graduationYear": 2015,
     "bio": "Adrita Islam is a certified Professional Transportation Planner (PTP), public servant, and entrepreneur. A civil engineering graduate of BUET, she earned her master's degree in Transportation and Urban Engineering from the University of Connecticut.\n\nHer expertise spans current and long-range transportation planning, travel demand modeling, toll modeling, and wildfire evacuation modeling. She has advanced the practical use of activity-based models to measure vehicle miles traveled (VMT), informing sustainability and equity policies. She has also contributed to transportation research through conference presentations and publications cited more than 160 times. She has held leadership and committee roles in organizations including ITE and YPT, and mentored early-career professionals.\n\nShe held progressively senior positions at Fehr & Peers and specialized in traffic and revenue forecasting at CDM Smith. At the height of her consulting career, Adrita chose to take a step back and pursue community-centered work in public service. She became Assistant Program Manager for Transportation Planning at Loudoun County, VA, where she manages planning professionals and helps shape transportation infrastructure and community development.\n\nBeyond engineering, her creative and entrepreneurial ambitions led her to establish Alara Events, an event planning and design business. She also co-hosts Cha Biscuit, a Bengali podcast exploring Bangladeshi culture, women's perspectives, and social issues.\n\nAs a Bangladeshi woman navigating a traditionally male-dominated industry, Adrita has confronted professional barriers and imposter syndrome. Her journey reflects the courage to lead despite self-doubt, embrace reinvention, and define success on her own terms.",
@@ -4123,26 +4341,6 @@
     "links": []
   },
   {
-    "slug": "debaroti-ghosh",
-    "name": "Debaroti Ghosh",
-    "department": "Civil Engineering",
-    "batch": 2005,
-    "areas": [
-      "Engineering, Architecture & Planning",
-      "Arts, Culture & Creative Practices"
-    ],
-    "jobTitle": "Pavement Engineer",
-    "company": "Nichols Consulting Engineers",
-    "photoUrl": "/photos/debaroti-ghosh-2005-civil-engineering.jpg?v=cd0317e2",
-    "country": "United States",
-    "graduationYear": 2011,
-    "bio": "Dr. Debaroti Ghosh is an accomplished pavement engineer, Project Manager, passionate dancer, and avid outdoor enthusiast who beautifully balances professional excellence with a zest for life. A University of Minnesota alumna who now calls Portland home, she brings the same curiosity, creativity, and enthusiasm to her professional pursuits as she does to her personal passions.\n\nWith over a decade of experience in pavement engineering, infrastructure management, and transportation research, Debaroti has built an impressive career translating engineering research into practical solutions. After earning her master's degree in Civil Engineering from the University of Oklahoma and her PhD from the University of Minnesota, Twin Cities, she began her career with the Minnesota Department of Transportation before transitioning into consulting. Her professional portfolio spans international airport runway design, port infrastructure, and pavement design for more than 150 miles of California roads. She has technically led over 100 pavement management and design projects and managed more than 15 multi-year projects. Notably, she secured over $1 million in pavement impact study contracts within two years, helping agencies develop innovative, equitable approaches to infrastructure funding.\n\nBeyond engineering, dance is one of Debaroti's greatest joys. Whether expressing herself through movement, celebrating cultural traditions, or sharing the dance floor with friends, she brings infectious energy and warmth to every gathering, esepcially through the dance group \"Nrityanjoli\" that she formed in Portland. An avid hiker, she also finds inspiration in exploring trails and discovering the beauty of the outdoors.\n\nFor Debaroti, a fulfilling life is about more than professional milestones. It is about creativity, meaningful friendships, adventure, and embracing every opportunity to celebrate life.",
-    "achievements": "Founder of Dance Group Nrityanjoli, Portland, Present \nMSES/MAPA Fellowship, Minnesota Asphalt Pavement Association, 2016\nCivil Engineering Departmental Fellowship, University of Minnesota, 2014",
-    "links": [
-      "https://www.linkedin.com/in/debarotighosh/"
-    ]
-  },
-  {
     "slug": "saima-musharrat",
     "name": "Saima Musharrat",
     "department": "Architecture",
@@ -4761,7 +4959,7 @@
     ],
     "jobTitle": "Assistant Professor, Civil Engineering",
     "company": "Tarleton State University",
-    "photoUrl": "/photos/saki-rezwana-2007-water-resources-engineering.png?v=038f821f",
+    "photoUrl": "/photos/saki-rezwana-2007-water-resources-engineering.png?v=4c4be202",
     "country": "United States",
     "graduationYear": 2013,
     "bio": "Dr. Saki Rezwana is an Assistant Professor in the Mayfield College of Engineering at Tarleton State University. Her academic journey began in Bangladesh, where she earned a bachelor’s degree in Water Resources Engineering from Bangladesh University of Engineering and Technology. She subsequently earned a master’s degree in Civil and Environmental Engineering from Wayne State University and a Ph.D. in Civil and Environmental Engineering from the University of Connecticut, specializing in transportation engineering.\n\nHer research focuses on transportation safety, human behavior, and interactions between people and emerging mobility technologies. Her doctoral work examined pedestrian behavior around autonomous vehicles, forming the foundation for her continuing research on pedestrian safety, public perceptions of driverless vehicles, and transportation equity. Her current work also investigates vehicle vibration, driver drowsiness, and physiological approaches to understanding driver attention.\n\nDr. Rezwana has published in peer-reviewed journals and presented at national and international conferences. Her recognitions include transportation scholarships from ITS Connecticut, ITE Connecticut, and the Women’s Transportation Seminar, along with UConn’s engineering poster competition People’s Choice Award. At Tarleton, she has secured research support for interdisciplinary projects and undergraduate research.\n\nBefore joining Tarleton, she taught at Navajo Technical University and held instructional roles at other U.S. institutions. Her experience serving students from varied backgrounds informs her commitment to accessible engineering education. Through teaching, research mentoring, professional service, and advising the ASCE Student Chapter, she helps prepare future engineers while advancing safer and more inclusive transportation systems.",
@@ -4975,7 +5173,7 @@
     ],
     "jobTitle": "Research Assistant Professor",
     "company": "University of Southern California",
-    "photoUrl": "/photos/sifat-muin-2005-civil-engineering.png?v=c4a66f39",
+    "photoUrl": "/photos/sifat-muin-2005-civil-engineering.png?v=1c1e02fa",
     "country": "United States",
     "graduationYear": 2011,
     "bio": "Dr. Sifat Sharmeen Muin began her engineering career at the Bangladesh University of Engineering and Technology (BUET), where she earned her bachelor’s degree in civil engineering. She went on to earn her master’s and doctoral degrees at the University of California, Berkeley, and completed postdoctoral research at the Pacific Earthquake Engineering Research Center. She now leads her own research group as a research assistant professor at the University of Southern California (USC).\n\nHer work helps engineers answer practical questions after earthquakes. Where might a bridge be damaged? Could a water tunnel crossing a major fault stay in service? She has tested methods for detecting damage in instrumented buildings and bridges, helped assess the seismic risk of a water tunnel for the Los Angeles Department of Water and Power, and co-authored earthquake reconnaissance reports through the Structural Extreme Events Reconnaissance (StEER) Network. Her research has appeared in *Earthquake Spectra*, *Engineering Structures*, the *Journal of Bridge Engineering*, and *Natural Hazards Review*. She has also helped organize workshops through the Earthquake Engineering Research Institute’s Younger Members Committee.\n\nDr. Muin leads and co-leads research projects on infrastructure monitoring and disaster recovery supported by the U.S. National Science Foundation, the Pratt & Whitney Institute for Collaborative Engineering, and Caltrans. At USC, she mentors undergraduate and graduate researchers as they develop projects and publish their findings. Having published her first earthquake engineering research in the year she graduated from BUET, she now helps students make their own early contributions to the field.",
@@ -4984,23 +5182,6 @@
       "https://www.linkedin.com/in/sifat-muin-berkeley/",
       "https://www.sifatmuin.com/"
     ]
-  },
-  {
-    "slug": "farhana-tuly",
-    "name": "Farhana Tuly",
-    "department": "Civil Engineering",
-    "batch": 1991,
-    "areas": [
-      "Engineering, Architecture & Planning"
-    ],
-    "jobTitle": "Software Engineer",
-    "company": "General Dynamics NASSCO",
-    "photoUrl": "/photos/farhana-tuly-1991-civil-engineering.jpg?v=604d4047",
-    "country": "United States",
-    "graduationYear": 1998,
-    "bio": "Farhana Hakim Tuly is a Senior Software Developer whose nearly 25-year career in tech is built on curiosity, resilience, and heart. Her journey began with a bachelor’s degree in Civil Engineering from BUET in 1998. After moving to the United States following her marriage, she embraced a fresh start, earning a second bachelor’s degree in Computer Science and finding her true calling in software engineering.\nToday, Farhana specializes in Microsoft web development technologies and object-oriented design patterns, bringing thoughtfulness and care to everything she builds. Colleagues and clients alike know her for her genuine dedication to helping people—a quality recognized through two Best Customer Support Awards at her current company and the \"Best Employee Scoop Award\" for outstanding customer ownership. She has also enjoyed collaborating on initiatives to build new internal tools and improve existing ones, making daily workflows smoother for everyone around her.\nAway from the keyboard, family is at the center of Farhana’s world. She loves traveling and treasures every spare moment with her daughter, whether they are leaping out of a plane together for a skydiving adventure on her 18th birthday or simply curling up to watch a 30-minute Netflix documentary. Music is another lifelong joy. Having taken professional singing lessons since she was four years old, Farhana still loves singing in her community and joining local musical events whenever she can. Warm, grounded, and endlessly adaptable, she brings the same care to her code as she does to the people and passions in her life.",
-    "achievements": "",
-    "links": []
   },
   {
     "slug": "zakia-farhana",
@@ -5534,7 +5715,7 @@
     ],
     "jobTitle": "Executive Engineer and Deputy Project Director",
     "company": "Dhaka WASA",
-    "photoUrl": "/photos/sazia-afreen-2000-civil-engineering.jpg?v=ea1b5f20",
+    "photoUrl": "/photos/sazia-afreen-2000-civil-engineering.jpg?v=564dc1e0",
     "country": "Bangladesh",
     "graduationYear": 2006,
     "bio": "Civil and Environmental Engineering professional with 17+ years of experience in public water supply, sewerage planning, and infrastructure management at Dhaka WASA. Currently serving as Executive Engineer and Deputy Project Director for the Dhaka Water Supply Network Improvement Project, leading water grid modernization, DMA management, NRW reduction, and implementation of ADB-funded project. She is involved in the Dhaka Sewerage System Development Project for Rayerbazar Area. Earlier, between 2009 and 2021, she worked in the Planning and Design Division of Dhaka WASA, preparing sewerage network designs and structural frameworks. Dr. Afreen holds a PhD from Saitama University, Japan, an MSc in Civil and Environmental Engineering from BUET, and a BSc in Civil Engineering from BUET. She is an IEB member and specializes in sewerage network design, DMA design, NRW abatement, DPP structuring, and inter-agency liaison.",
@@ -5777,7 +5958,7 @@
     ],
     "jobTitle": "PhD Student",
     "company": "University of Guelph",
-    "photoUrl": "/photos/ferdous-farhana-huq-2008-urban-regional-planning.png?v=639f5261",
+    "photoUrl": "/photos/ferdous-farhana-huq-2008-urban-regional-planning.png?v=f46f8507",
     "country": "Canada",
     "graduationYear": 2014,
     "bio": "Ferdous's journey reflects resilience, academic excellence, and a commitment to empowering women. Raised in a middle-class family in Bangladesh, she challenged societal expectations that often prioritized marriage over women's education and independence. With her family's support, she pursued education as a pathway to self-reliance and the ability to contribute to society.\n\nHer admission to BUET was a milestone that inspired her family and community, encouraging other families to envision similar opportunities for their daughters. After graduation, she received the prestigious VLIR-UOS scholarship to pursue a master's degree at the University of Antwerp, Belgium. She later joined Rajshahi University of Engineering and Technology (RUET) as a Lecturer in Urban and Regional Planning.\n\nIn 2022, she immigrated to Canada with her husband and earned a master's degree in Rural Planning and Development from the University of Guelph in 2024. She subsequently began her PhD in Rural Studies at the same university. While raising her daughter, she has continued her doctoral research, contributed to research projects, earned over 180 Google Scholar citations, and received several awards and scholarships. Among her notable achievements is the 2026–2029 Canada Graduate Research Scholarship – Doctoral (SSHRC).\n\nCurrently, Ferdous works on community gardens and food security, aspiring to make meaningful contributions to sustainable communities while inspiring women to pursue education and independence.",
@@ -5916,7 +6097,7 @@
     ],
     "jobTitle": "Staff Scientist",
     "company": "NCATS/NIH",
-    "photoUrl": "/photos/mahfuza-sharmin-2003-computer-science-engineering.png?v=444c7b70",
+    "photoUrl": "/photos/mahfuza-sharmin-2003-computer-science-engineering.png?v=4e21861f",
     "country": "United States",
     "graduationYear": 2009,
     "bio": "Leaving Bangladesh for the United States alone—defying strong family opposition—was just one milestone in a journey defined by grit. After navigating a predominantly male campus and earning a faculty position at BUET, she confronted the sudden onset of a late-stage rare disease during her PhD, completing her dissertation while undergoing clinical trial treatments.\n\nHer career progressed from an academic path at Stanford University into industry R&D. While raising two children, she contributed to biotech leaders Thermo Fisher Scientific and Genentech before serving as a Staff Scientist at a premier national cancer research institution.\n\nToday, she channels her lived experiences into full-time entrepreneurship, building AI and software platforms shaped by motherhood and caring for her own mother. Beyond her venture, she writes books inspired by parental recovery and the realities of teaching Bangladeshi heritage to children growing up abroad, while mentoring students entering biotech. As BUET marks 150 years, her story reflects a lasting legacy of resilience, innovation, and service.",
@@ -6713,183 +6894,25 @@
     ]
   },
   {
-    "slug": "lubna-ahmed",
-    "name": "Lubna Ahmed",
-    "department": "Chemical Engineering",
-    "batch": 2005,
-    "areas": [
-      "Engineering, Architecture & Planning",
-      "Science, Technology & Innovation",
-      "Social Impact & Community Development",
-      "Arts, Culture & Creative Practices"
-    ],
-    "jobTitle": "Product Engineer",
-    "company": "Lam Research",
-    "photoUrl": "/photos/lubna-ahmed-2005-chemical-engineering.jpg?v=b9daac9a",
-    "country": "United States",
-    "graduationYear": 2011,
-    "bio": "Dr. Lubna Ahmed is a Chemical Engineer and Product Engineer whose journey reflects resilience, academic excellence, creativity, and the courage to begin again.\n\nLubna earned Dean's List recognition and was a faculty member in BUET before pursuing her PhD at Texas A&M University, where she graduated in 2018. Her doctoral research focused on flame-retardant polymer nanocomposites and process safety, resulting in several peer-reviewed publications in international journals. Balancing motherhood with an ambitious academic journey, she pursued her education while raising her toddler, demonstrating remarkable determination and perseverance. During her time at Texas A&M, she also served as President of the Bangladesh Student Association, revitalizing the organization and fostering a stronger sense of community among Bangladeshi students. Alongside her academic commitments, she continued nurturing her passion for painting and the arts.\n\nProfessionally, Lubna transitioned from teaching and research into semiconductor manufacturing, joining Intel as a Module Development Engineer. She contributed to the development of 7 nm logic technology and led an improvement initiative that reduced water consumption in polishing tools by 60%. She has recently begun a new chapter as a Product Engineer at Lam Research, focusing on product development and global supplier qualification.\n\nFollowing COVID-related health challenges, Lubna took time away from her career to prioritize recovery. Throughout this period, she continued bringing people together through book clubs and painting meet-ups.\n\nHer story is a reminder that success is not always about uninterrupted progress, but about the resilience to begin again while keeping one's passions alive.",
-    "achievements": "Mom's Book Club Founder, Bay Area, 2026-Present\nChief Student Leader, Bangladesh Student Association, Texas A&M University (Nov 2016 - Nov 2017)",
-    "links": [
-      "https://www.linkedin.com/in/lubna-a-5b18693a/"
-    ]
-  },
-  {
-    "slug": "salma-hasan",
-    "name": "Salma Hasan",
+    "slug": "tanjina-nur",
+    "name": "Tanjina Nur",
     "department": "Civil Engineering",
-    "batch": 1976,
+    "batch": 1998,
     "areas": [
-      "Engineering, Architecture & Planning",
-      "Government & Public Service"
-    ],
-    "jobTitle": "Quality assurance officer",
-    "company": "",
-    "photoUrl": "/photos/salma-hasan-1976-civil-engineering.jpg?v=a8086cfb",
-    "country": "",
-    "graduationYear": 1982,
-    "bio": "Worked in government department in Bangladesh & Australia. Now retired.",
-    "achievements": "",
-    "links": []
-  },
-  {
-    "slug": "asma-siddika",
-    "name": "Asma Siddika",
-    "department": "Architecture",
-    "batch": 2007,
-    "areas": [
-      "Engineering, Architecture & Planning",
-      "Social Impact & Community Development",
+      "Academia, Research & Education",
+      "Science, Technology & Innovation",
       "Environment & Sustainability"
     ],
-    "jobTitle": "Assistant Professor",
-    "company": "Ahsanullah University of Science and Technology",
-    "photoUrl": "",
-    "country": "Bangladesh",
-    "graduationYear": 2014,
-    "bio": "Asma Siddika’s journey as an architect, educator and researcher has been shaped by her curiosity, love for people and passion for learning. Her journey in architecture began at Bangladesh University of Engineering and Technology (BUET), where she completed her Bachelor’s and Master’s degrees, and has since taken her to RMIT University, Australia, where she is currently pursuing her PhD. She is an Assistant Professor in the Department of Architecture at Ahsanullah University of Science and Technology (AUST) and a full member of the Institute of Architects Bangladesh (IAB).\n\nOver a decade of teaching has strengthened her belief that knowledge becomes more meaningful when shared. She finds joy in seeing her knowledge multiply through her students, taking new shapes through their creativity and individual perspectives.\nHer passion for working with and for people has shaped her research philosophy of discovering the beauty of informality. She believes there is much to learn from the resourcefulness, adaptability and collective spirit of people living in informal settlements. Through her research, she aspires to translate these everyday wisdoms into more inclusive and humane architectural approaches.\n\nHer journey from BUET to RMIT has not always been easy. Raising three children, nurturing a beautiful family and pursuing her academic dreams simultaneously have brought their own challenges. Yet, she considers these experiences among the most meaningful chapters of her life. Her three children and her family are her greatest blessings, and growing together with them while pursuing her passion is what she considers her greatest achievement.",
-    "achievements": "",
+    "jobTitle": "Research Associate",
+    "company": "Macquarie University, Sydney, Australia",
+    "photoUrl": "/photos/tanjina-nur-1998-civil-engineering.jpg?v=d7ff0b52",
+    "country": "Australia",
+    "graduationYear": 2004,
+    "bio": "Dr Tanjina Nur is a proud alumna of the Bangladesh University of Engineering and Technology (BUET), where she graduated with a Bachelor of Civil Engineering in 2004. She later pursued her research career in Australia, completing a PhD in Civil and Environmental Engineering at the University of Technology Sydney (UTS) in 2015.\n\nWith more than 10 years of research experience, Tanjina has developed expertise in water and wastewater treatment, environmental engineering, water purification, contaminant removal, resource recovery and sustainable separation technologies. Her professional journey has included research positions at UTS, Western Sydney University and CSIRO Manufacturing, and she currently works as a Postdoctoral Research Associate at Macquarie University, Australia.\n\nThroughout her career, she has contributed to multidisciplinary research projects involving universities, government organisations and industry partners. Her work focuses on developing innovative and practical solutions to address environmental challenges, improve water quality, advance sustainable resource recovery and support more efficient treatment technologies. She has also gained extensive experience in scientific project leadership, pilot-scale research, stakeholder engagement and mentoring students and early-career researchers.\n\nTanjina has authored and co-authored more than 15 peer-reviewed journal publications, with over 1,000 academic citations, demonstrating her contribution to research and scientific knowledge.\n\nAs a BUET alumna, she values the strong engineering foundation and problem-solving mindset developed during her studies. She is passionate about research innovation, lifelong learning and collaboration, and hopes to contribute to sustainable development and inspire future generations of engineers and researchers, particularly women pursuing careers in science and engineering.",
+    "achievements": "Dr Tanjina Nur has made significant contributions to water and environmental research through more than a decade of applied scientific research in Australia. Her key achievements include:\n\nResearch publications: Authored and co-authored more than 15 peer-reviewed journal publications.\n\nResearch impact: Achieved more than 1,000 academic citations, with an h-index of 14.",
     "links": [
-      "https://www.aust.edu/arch/faculty_member/ms_asma_siddika"
-    ]
-  },
-  {
-    "slug": "farhana-huq",
-    "name": "Farhana Huq",
-    "department": "Civil Engineering",
-    "batch": 2001,
-    "areas": [
-      "Engineering, Architecture & Planning",
-      "Academia, Research & Education",
-      "Science, Technology & Innovation",
-      "Environment & Sustainability",
-      "Corporate Leadership"
-    ],
-    "jobTitle": "Groundwater Modeler, Leader, Expert Group",
-    "company": "Hydrogeology and Groundwater Modeling, CDM Smith",
-    "photoUrl": "/photos/farhana-huq-2001-civil-engineering.jpg?v=6b8d4b89",
-    "country": "Germany",
-    "graduationYear": 2007,
-    "bio": "Environmental geoscientist and project leader with a PhD in geosciences and international experience in hydrogeology, groundwater modeling, geochemistry and environmental technologies. Leader of the Expert Group Hydrogeology and Groundwater Modeling for CDM Smith Europe. Experienced in coordinating technical teams, managing stakeholders and delivering national and international projects.\n\nSince May 2021, CDM Smith, Germany: Technical Project Leader for several national and international projects, with a focus on technical coordination and project delivery. Previously, Project Manager at fortiss GmbH (2020–2021); Scientist at the Institute for Energy Technology, Norway (2014–2020); Consultant at IDEA BUSINESS OG (2014); and Research Associate at the University of Tübingen (2009–2013).\n\nVice President of the CDM Smith European Employee Forum (2022–2026). Participated in the accreditation of a bachelor's degree program at the University of Erlangen.\n\nPhD (Dr. rer. nat.), Environmental Geosciences, University of Tübingen (2013); MSc, Applied Environmental Geoscience, University of Tübingen (2009); BSc, Civil Engineering, Bangladesh University of Engineering and Technology (2007).",
-    "achievements": "",
-    "links": []
-  },
-  {
-    "slug": "roshni-a-fatimah",
-    "name": "Roshni-A Fatimah",
-    "department": "Civil Engineering",
-    "batch": 1985,
-    "areas": [
-      "Engineering, Architecture & Planning",
-      "Science, Technology & Innovation",
-      "Government & Public Service"
-    ],
-    "jobTitle": "Additional Chief Engineer",
-    "company": "Roads and Highway Department",
-    "photoUrl": "/photos/roshni-a-fatimah-1985-civil-engineering.jpg?v=7661d875",
-    "country": "Bangladesh",
-    "graduationYear": 1992,
-    "bio": "She completed her S.S.C. in 1983, securing first class with star marks\nShe obtained her H.S.C in 1985 from Holy Cross College, also achieving First class with star marks. She passed a Bachelor of Science in Civil Engineering graduating in 1992. Later she earned an M.Phil degree in Transportation Engineering from the University of Malaya, Malaysia, further strengthening her academic and professional expertise. \n\nJoined Government service in Jan,1999 (18th B.C.S RHD). She is the first Additional Chief Engineer of Roads and Highway Department. She has worked in Maintenance division, Land record division, Management Information Circle, Bridge Management Circle, Cross Border Road Improvement Project. Now she is working at Chattogram Coxs-bazar Highway Improvement Project.\n\nOn the occasion of International Women's Day, she received the Women's award from SMEC, Bangladesh in 2023 for her dedication to Engineering and public sector. She has also gained another award from Agragami Media Vision in 2020 on Women's Day for contributing to engineering sector.\n\nAfter passing from BUET, she has also worked in design structural firm. In that period, she has done building designs and drawing etc. After marrying, she accompanied her husband who was doing PhD in England. that time, she gave a birth of first child in England and also that time she had served as a Bilingual teacher in school of England.",
-    "achievements": "In 2024, she was selected as one of the professional and career-oriented women of Bangladesh among 100 women in the world.",
-    "links": []
-  },
-  {
-    "slug": "tania-mostafa",
-    "name": "Tania Mostafa",
-    "department": "Water Resources Engineering",
-    "batch": 2004,
-    "areas": [
-      "Engineering, Architecture & Planning",
-      "Science, Technology & Innovation",
-      "Environment & Sustainability",
-      "Government & Public Service",
-      "Corporate Leadership"
-    ],
-    "jobTitle": "Deputy Director (Way & Works)",
-    "company": "PBRLP, Bangladesh Railway, Rail Bhaban. Dhaka.",
-    "photoUrl": "/photos/tania-mostafa-2004-water-resources-engineering.jpg?v=43c7be94",
-    "country": "Bangladesh",
-    "graduationYear": 2009,
-    "bio": "Resume attached.",
-    "achievements": "",
-    "links": []
-  },
-  {
-    "slug": "shamina-reza-ava",
-    "name": "Shamina Reza Ava",
-    "department": "Architecture",
-    "batch": 1985,
-    "areas": [
-      "Engineering, Architecture & Planning",
-      "Arts, Culture & Creative Practices",
-      "Entrepreneurship & Business"
-    ],
-    "jobTitle": "Propietor",
-    "company": "Ava & Associate, (Architecture & Interior consulting Firm)",
-    "photoUrl": "/photos/shamina-reza-ava-1985-architecture.jpg?v=8e0bd18e",
-    "country": "Bangladesh",
-    "graduationYear": 1993,
-    "bio": "Resume attached.",
-    "achievements": "",
-    "links": []
-  },
-  {
-    "slug": "afsara-benazir",
-    "name": "Afsara Benazir",
-    "department": "Computer Science & Engineering",
-    "batch": 2015,
-    "areas": [
-      "Academia, Research & Education",
-      "Science, Technology & Innovation"
-    ],
-    "jobTitle": "Graduate Research Assistant",
-    "company": "University of Virginia",
-    "photoUrl": "/photos/afsara-benazir-2015-computer-science-engineering.jpg?v=b1adb605",
-    "country": "United States",
-    "graduationYear": 2021,
-    "bio": "Afsara Benazir is a Bangladeshi computer science researcher pursuing her PhD at the University of Virginia (UVA), USA. Her research area is in computer systems, focusing on making advanced AI technologies more accessible, energy-efficient, and privacy-preserving. Her academic journey began at the Bangladesh University of Engineering and Technology (BUET), where she earned her bachelor’s degree in Computer Science and Engineering in 2021. After working as a software engineer in Dhaka, she moved to the United States in 2022 to pursue doctoral research. At UVA, she has developed innovative solutions for enabling AI on resource-constrained devices, ranging from $5 microcontrollers to smartphones and personal computers. Her research spans speech processing, data privacy, large language models, and efficient training of autonomous AI agents. She has published her work at leading international computer science conferences and conducted industrial AI research through internships at Netflix and Sony AI. Beyond research, Afsara actively contributes to academic leadership, education, and mentorship. She has served as Leadership Chair of UVA’s Computer Science Graduate Student Group and mentored high school students through engineering outreach initiatives. Through her research and community engagement, she aspires to democratize access to cutting-edge AI technologies and inspire the next generation of researchers, particularly young women pursuing careers in STEM.",
-    "achievements": "Afsara secured second place in the graduate category of the 2026 ACM Student Research Competition at the Richard Tapia Conference. She received the Faculty Choice Award in 2023 and both Faculty and Audience Choice Awards in 2025 at UVA’s Computer Science Research Symposium. She is also a recipient of the AnitaB.org Grace Hopper Celebration Scholarship, BUET Undergraduate Merit Scholarship, and multiple international conference travel grants. Her research has been published at prestigious international conferences, including ACM MobiSys, SOSP, SIGMETRICS, and SEC.",
-    "links": [
-      "https://www.linkedin.com/in/afsara-benazir/"
-    ]
-  },
-  {
-    "slug": "soniha-nuzrat",
-    "name": "Soniha Nuzrat",
-    "department": "Architecture",
-    "batch": 2006,
-    "areas": [
-      "Engineering, Architecture & Planning"
-    ],
-    "jobTitle": "Design Associate",
-    "company": "Dietz & Company Architect",
-    "photoUrl": "/photos/soniha-nuzrat-2006-architecture.jpg?v=b196a85f",
-    "country": "United States",
-    "graduationYear": 2013,
-    "bio": "Soniha Nuzrat, Assoc. AIA, MIAB, LEED AP BD+C, is an architect, housing researcher, and community advocate who believes architecture has the power to improve lives, strengthen communities, and create a more equitable and sustainable future.\nOriginally from Bangladesh, she earned her Bachelor of Architecture from Bangladesh University of Engineering and Technology (BUET) in 2013 and her Master of Architecture from Miami University, Ohio, in 2023. She is a licensed architect in Bangladesh and is currently pursuing architectural licensure in the United States.\nWith over a decade of experience, Soniha has built her professional journey across two countries. As a Design Associate at Dietz & Company Architects in Springfield, Massachusetts, she contributes to affordable housing, community development, institutional renovations, and public projects. Her work involves navigating U.S. building codes, construction practices, technical standards, consultant coordination, and the complexities of architectural design and delivery. Moving to a new country has also meant continuously learning a different architectural system, adapting her international experience, and growing through collaboration with colleagues, clients, and communities.\nBeyond practice, she actively contributes to the architectural community through university studio juries at UMass, NCARB's Volunteer Examination Committee, international design judging, and community rebuilding initiatives. She also presented at the 2025 AIA National Conference in Boston. Her academic and professional achievements include the AIA Medal for Academic Excellence and several national professional scholarships and grants.\nAs a mother building her career in a new country, away from family support, Soniha's journey reflects perseverance, adaptability, and a deep commitment to both her profession and her community.",
-    "achievements": "1. LEED AP BD+C (2026): Earned the LEED Accredited Professional credential in Building Design and Construction from the U.S. Green Building Council (USGBC).\n2. Jason Pettigrew Memorial ARE Scholarship (2025): Awarded by The Architects Foundation, a partner of the American Institute of Architects.\n3. Western Massachusetts | AIA Emerging Professionals Grant (2025): Recognized by Western Massachusetts AIA for professional development and engagement in the architectural community.\n4.Second Place, AIA Ohio Student Design Awards (2024): Recognized for architectural design excellence.\n5.AIA Medal for Academic Excellence (2023): Awarded by the American Institute of Architects for outstanding academic achievement.\n6.Rudolph Frankel Memorial Scholarship (2022): Received during graduate studies at Miami University, Ohio.\n7.Global Undergraduate Awards (2026): Selected as a judging panel member in the Architecture & Design category.",
-    "links": [
-      "https://www.linkedin.com/in/soniha-nuzrat-assoc-aia-leed-ap-miab-b71b9679/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BUDUHdM8WRGakTmizV%2FqDNw%3D%3D"
+      "https://au.linkedin.com/in/tanjina-nur-b8999589",
+      "https://scholar.google.com/"
     ]
   }
 ]
