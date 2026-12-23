@@ -16,7 +16,7 @@ export function SiteHeader() {
           <img src={logo} alt="" width={40} height={40} className="size-9 shrink-0 sm:size-10" />
           <span>
             Women <span className="italic text-orange">of</span> <span className="font-bold">BUET</span>
-          </span>                                                                                                                        !git
+          </span>
         </Link>
         <nav aria-label="Main" className="flex shrink-0 items-center gap-5 sm:gap-8">
           <Link to="/" className={navLink} activeProps={activeNav} activeOptions={{ exact: true }}>

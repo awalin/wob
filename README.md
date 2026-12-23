@@ -41,24 +41,23 @@ gh run watch
 
 ## How sheet updates reach the website
 
-**New form submissions do not go live on their own.** The site only reads the sheet when someone presses the button below. Pushes, code edits and README edits publish the data already saved in `src/data/alumnae.json`.
+**The site is rebuilt from the sheet on every deploy**: every 4 hours, on every push to `main`, and when someone presses "Run workflow". The generated data (`src/data/generated/`) and resized photos are never committed, so an entry appears only when its row passes the rules below, and a row removed from the sheet disappears (with its photo) from the next deploy.
 
-To publish new or changed entries:
+To publish new or changed entries right away (otherwise they go live within 4 hours):
 1. Review the sheet. The entry needs a first and last name, a department or year, and the accuracy confirmation (see below).
-2. In GitHub go to Actions → "Deploy to GitHub Pages" → **Run workflow**, keep "Pull the latest entries" ticked, and run it. The workflow reads the sheet, commits the updated `src/data/alumnae.json` and new photos to `main`, and redeploys in about a minute.
-3. Untick "Pull the latest entries" to redeploy without reading the sheet.
+2. In GitHub go to Actions → "Deploy to GitHub Pages" → **Run workflow**. The workflow reads the sheet, regenerates the public data and photos, and redeploys in a few minutes.
 
-How it works: the workflow downloads the sheet's "Publish to web" CSV link (stored in the repo secret `ALUMNAE_SHEET_CSV_URL`, never in the code), runs `scripts/build-public-data.ts`, commits the result, then builds the site. A row is published only if it has a first **and** last name, a department or HSC year, and the "information provided is accurate" confirmation. Self-submissions and nominations follow the same rule; the "I consent to publication" box is not checked, because the form does not reliably record it. A later submission for the same name and batch replaces the earlier one. Emails, phone numbers and nominator details are dropped and never reach the site.
+How it works: the workflow downloads the sheet's "Publish to web" CSV link (stored in the repo secret `ALUMNAE_SHEET_CSV_URL`, never in the code), runs `scripts/build-public-data.ts`, then builds the site. A row is published only if it has a first **and** last name, a department or HSC year, and the "information provided is accurate" confirmation. Self-submissions and nominations follow the same rule; the "I consent to publication" box is not checked, because the form does not reliably record it. A later submission for the same name and batch replaces the earlier one. Emails, phone numbers and nominator details are dropped and never reach the site.
 
 If the download fails or yields no profiles, the run fails and the current site stays up.
 
-Photos must be viewable by anyone with the link in Google Drive, or the profile shows initials. Saved photos are reused; to replace one, delete it from `public/photos/` and run the workflow.
+Photos must be viewable by anyone with the link in Google Drive, or the profile shows initials. Photos are resized to 480px wide and saved as WebP (metadata such as GPS location is dropped). They are cached between runs and reused while the sheet link is unchanged; a manual run re-downloads all of them.
 
 **Privacy of the link.** The published CSV link serves the whole tab, including private columns (emails, phone numbers, nominators). The website drops them, but anyone who has the link can read them, so keep it secret and out of chats and tickets. A safer setup is a separate tab with only the public columns plus consent, published instead of the full tab.
 
 **Changing the link:** File → Share → Publish to web in the sheet, then update the secret under repo Settings → Secrets and variables → Actions. Stopping the publishing in Google invalidates the old link.
 
-**Manual alternative** (needs Node): export the CSV to `data/private/alumnae.csv`, run `npm run data`, then commit `src/data/alumnae.json` and `public/photos`.
+**Manual alternative** (needs Node): export the CSV to `data/private/alumnae.csv`, run `npm run data` to generate `src/data/generated/` and `public/photos/` locally for `npm run dev`. Nothing it writes is committed.
 
 ## When the domain name is purchased (womenofbuet.com)
 
@@ -90,11 +89,11 @@ flowchart LR
     E[Editor] -->|reviews, reviews entries| S
     S -->|Publish to web CSV link| W
     subgraph GitHub
-      R[Repo: code + photos] --> W[GitHub Actions]
+      R[Repo: code only] --> W[GitHub Actions]
       W -->|1. download CSV<br/>2. keep public fields only<br/>3. save photos<br/>4. prerender pages| P[GitHub Pages<br/>static site]
     end
-    T[Push to main] -->|publishes saved data| W
-    B[Run workflow button] -->|also reads the sheet| W
+    T[Push to main / every 4 hours] -->|reads the sheet| W
+    B[Run workflow button] -->|deploys now| W
     P --> V[Visitors at womenofbuet.com]
 ```
 
@@ -107,8 +106,8 @@ flowchart LR
 | **Public fields are filtered in the build** | The sheet holds emails, phone numbers and nominator details. `src/lib/sheet-normalize.ts` and the `AlumnaProfile` type only ever carry public fields, and a row needs the accuracy confirmation (see "How sheet updates reach the website"). Private data never reaches the repo or the site. | The published CSV link still serves the whole tab, so it must be kept secret (a public-only tab is safer). |
 | **Google Form, not a web form on the site** | A form on a static site needs a backend to receive it, plus spam protection, photo upload, consent capture and secure storage of private details. The Form already does all of that, and its answers land in the sheet. A custom form would add risk and upkeep for no gain. | Visitors leave the site to submit. |
 | **Submissions are reviewed before they publish** | New entries land in the sheet only. Nothing appears on the public site until the entry passes the rules above and someone presses "Run workflow". | A person has to review entries. |
-| **Profile photos are saved in the repo** | Hotlinking Google Drive images is unreliable and often fails, leaving initials. The build downloads each photo once into `public/photos/`. | The repo is public, so photos are public (they are already shown on the site). Photos must be viewable by link in Drive. |
-| **Sheet is read only when the button is pressed** | Form submissions must not go live automatically. The button reads the sheet, commits the public data to the repo, and redeploys. Pushes publish only the data already committed. | A person has to press the button for each update. |
+| **Profile photos are saved by the build, not in the repo** | Hotlinking Google Drive images is unreliable and often fails, leaving initials. The build downloads each photo, resizes it and caches it in `public/photos/` (gitignored). Keeping them out of git stops the repo growing and means a removal request is honoured on the next deploy. | Photos must be viewable by link in Drive. A cold cache re-downloads every photo. |
+| **The sheet is read at build time** | Nothing generated is committed, so every build reads the sheet and applies the publishing rules. | Entries that pass the rules go live within 4 hours without anyone pressing a button. |
 | **Failed builds don't deploy** | If the download fails or yields no profiles, the build stops and the last good site stays up. | A broken link or secret means data goes stale until fixed. |
 | **Every route is prerendered** | Home, directory and each profile are real HTML files, so they load fast and work for search engines and link previews. | Page count grows with the number of alumnae. |
 | **`SITE_BASE=/wob/` while on github.io** | A project page lives under `/wob/`, which breaks root-relative links. The setting is temporary and is removed once womenofbuet.com is live at the root. | Remember to remove it (see the domain steps). |
