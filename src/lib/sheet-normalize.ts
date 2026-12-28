@@ -25,6 +25,7 @@ export function parseCsv(text: string): string[][] {
 
 // Columns are found by the start of their header, so reordering the sheet doesn't break the site.
 const COLUMNS = {
+  timestamp: "timestamp",
   entry: "entry type",
   first: "first name",
   last: "last name",
@@ -103,10 +104,27 @@ export function drivePhotoUrl(link: string): string {
 
 const toSlug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
+export const WORD_LIMIT = 350;
+
+/** Keeps the first `limit` words, line breaks included, and marks a cut with "…". */
+export function cropWords(text: string, limit = WORD_LIMIT): string {
+  const words = [...text.matchAll(/\S+/g)];
+  if (words.length <= limit) return text;
+  const last = words[limit - 1];
+  return `${text.slice(0, last!.index + last![0].length)}…`;
+}
+
+/** Sheet timestamp ("12/16/2026 2:53:37", month first) as a sortable number; 0 when unreadable. */
+function submittedAt(raw: string): number {
+  const m = /^(\d{1,2})\/(\d{1,2})\/(\d{4}) (\d{1,2}):(\d{2}):(\d{2})$/.exec(raw.trim());
+  return m ? Date.UTC(+m[3]!, +m[1]! - 1, +m[2]!, +m[4]!, +m[5]!, +m[6]!) : 0;
+}
+
 /**
  * Turns sheet rows into public profiles. A row is published only when it has a first and last name,
  * and the "information provided is accurate" confirmation (unless requireConsent is off). Department
- * and HSC year are optional. A later submission replaces an earlier one for the same person.
+ * and HSC year are optional. Submissions with the same first name, last name, department, HSC year and
+ * graduation year are duplicates and only the latest is kept. Profiles are returned newest first.
  */
 export function rowsToProfiles(rows: string[][], options: { requireConsent?: boolean } = {}): AlumnaProfile[] {
   const { requireConsent = true } = options;
@@ -115,7 +133,7 @@ export function rowsToProfiles(rows: string[][], options: { requireConsent?: boo
   const col = Object.fromEntries(Object.entries(COLUMNS).map(([k, p]) => [k, index(p)])) as Record<keyof typeof COLUMNS, number>;
   const cell = (row: string[], key: keyof typeof COLUMNS) => (col[key] < 0 ? "" : (row[col[key]] ?? ""));
 
-  const byPerson = new Map<string, AlumnaProfile>();
+  const byPerson = new Map<string, { at: number; profile: AlumnaProfile }>();
   for (const row of rows.slice(1)) {
     // Both a first and a last name are required; rows missing either are skipped.
     if (clean(cell(row, "first")) === "" || clean(cell(row, "last")) === "") continue;
@@ -136,7 +154,14 @@ export function rowsToProfiles(rows: string[][], options: { requireConsent?: boo
       .map((u) => u.replace(/[.]+$/, ""))
       .filter((u) => !u.includes("/public-profile/settings"));
 
-    byPerson.set(`${name.toLowerCase()}|${batch ?? ""}`, {
+    const key = [clean(cell(row, "first")), clean(cell(row, "last")), department, yearText, graduationText]
+      .join("|")
+      .toLowerCase();
+    const at = submittedAt(cell(row, "timestamp"));
+    // On equal (or unreadable) timestamps the row lower in the sheet wins.
+    if (at < (byPerson.get(key)?.at ?? 0)) continue;
+
+    byPerson.set(key, { at, profile: {
       slug: "",
       name,
       department,
@@ -147,18 +172,20 @@ export function rowsToProfiles(rows: string[][], options: { requireConsent?: boo
       photoUrl: drivePhotoUrl(cell(row, "photo")),
       country: COUNTRIES[country.toLowerCase()] ?? country,
       ...(graduationYear === null ? {} : { graduationYear }),
-      bio: cell(row, "bio").trim(),
-      achievements: cell(row, "achievements").trim(),
+      bio: cropWords(cell(row, "bio").trim()),
+      achievements: cropWords(cell(row, "achievements").trim()),
       links: [...new Set(links)],
-    });
+    } });
   }
 
   const used = new Set<string>();
-  return [...byPerson.values()].map((p) => {
+  // Slugs are assigned in sheet order, so a new namesake never takes over an existing URL.
+  const slugged = [...byPerson.values()].map(({ at, profile: p }) => {
     let slug = toSlug(p.name) || "alumna";
     if (used.has(slug) && p.batch !== null) slug = `${slug}-${p.batch}`;
     for (let n = 2; used.has(slug); n++) slug = `${toSlug(p.name)}-${n}`;
     used.add(slug);
-    return { ...p, slug };
+    return { at, profile: { ...p, slug } };
   });
+  return slugged.sort((a, b) => b.at - a.at).map((s) => s.profile);
 }
