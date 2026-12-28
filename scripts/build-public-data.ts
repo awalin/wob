@@ -29,8 +29,13 @@ mkdirSync(photoDir, { recursive: true });
 const toSlug = (v: string) => v.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 // Photo files are named firstname-lastname-hscyear-dept.webp so people with the same name never collide.
-const photoBase = (p: (typeof profiles)[number]) =>
+// Namesakes who differ only in graduation year also get that year, so they never share a file.
+const nameBase = (p: (typeof profiles)[number]) =>
   [toSlug(p.name), p.batch ?? "", toSlug(p.department ?? "")].filter((x) => x !== "").join("-");
+const baseCounts = new Map<string, number>();
+for (const p of profiles) baseCounts.set(nameBase(p), (baseCounts.get(nameBase(p)) ?? 0) + 1);
+const photoBase = (p: (typeof profiles)[number]) =>
+  (baseCounts.get(nameBase(p)) ?? 0) > 1 ? `${nameBase(p)}-${p.graduationYear ?? p.slug}` : nameBase(p);
 
 // Resizing and re-encoding drops EXIF data (camera, GPS location) from the published image.
 const toWebp = (buf: Buffer) => sharp(buf).rotate().resize({ width: PHOTO_WIDTH, withoutEnlargement: true }).webp({ quality: 80 }).toBuffer();
