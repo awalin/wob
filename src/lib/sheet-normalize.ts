@@ -72,7 +72,7 @@ const AREAS = [
 
 const COUNTRIES: Record<string, string> = {
   usa: "United States", us: "United States", "u.s.": "United States", "u.s.a.": "United States",
-  "united states of america": "United States", uk: "United Kingdom",
+  "united states of america": "United States", uk: "United Kingdom", england: "United Kingdom",
 };
 
 const clean = (s: string | undefined) => (s ?? "").replace(/[ \t]+/g, " ").trim();

@@ -1,7 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 
 import { PageHero } from "@/components/site-chrome";
+import { WorldMap } from "@/components/world-map";
 import { SUBMIT_FORM_URL } from "@/lib/site";
+// Edit this file on GitHub to change which countries get a dot (one country per line, repeats are fine).
+import countryList from "@/data/countries.txt?raw";
 
 const description =
   "About Women of BUET: a community-driven initiative to recognise, share and celebrate the achievements and stories of BUET women.";
@@ -29,23 +32,19 @@ const p = "mt-4 font-serif text-lg leading-relaxed font-light";
 function WhoWeAre() {
   return (
     <>
-      <PageHero title="Who We Are" subtitle="We are the alumnae of Bangladesh University of Engineering and Technology (BUET). Each of us has a story. Every story has the power to inspire." />
+      <PageHero
+        title="Who We Are"
+        subtitle="We are the alumnae of BUET, spread all over the world. Each of us has a story, with the power to inspire."
+      />
       <div className="mx-auto max-w-5xl space-y-8 px-5 py-10">
-        <div className="grid gap-5 md:grid-cols-3">
+        <div className="grid gap-5 md:grid-cols-1">
           <section className={card}>
-            <h2 className={cardTitle}>How We Put This Together</h2>
+            <h2 className={cardTitle}>Our Approach</h2>
             <p className={cardText}>
-              This community-driven initiative collected stories through crowdsourcing: social media,
-              personal networks and word of mouth. A missing story says nothing about
-              the significance of her achievements; it simply means we haven&apos;t reached her yet.
-            </p>
-          </section>
-
-          <section className={card}>
-            <h2 className={cardTitle}>Help Us Tell More Stories</h2>
-            <p className={cardText}>
-              Know a BUET alumna whose story deserves to be shared? Send us nominations, additions and corrections,
-              share your own biography, and invite your BUET friends and colleagues to do the same.
+              We seek to celebrate BUET women, not to rank or compare them. This community-driven
+              initiative collected stories through crowdsourcing: social media, personal networks
+              and word of mouth. A missing story simply means we haven&apos;t reached her yet.  Know a BUET alumna whose story is not here yet? Send us nominations, share your own biography, and invite your BUET friends and colleagues
+              to do the same.
             </p>
             <a
               href={SUBMIT_FORM_URL}
@@ -56,15 +55,14 @@ function WhoWeAre() {
               Submit a profile
             </a>
           </section>
-
-          <section className={card}>
-            <h2 className={cardTitle}>Our Approach</h2>
-            <p className={cardText}>
-              BUET has nurtured generations of remarkable people, yet the achievements of its women, historically underrepresented at the institution, often remain outside the spotlight. We aim to be accurate, welcome
-              corrections, and seek to celebrate BUET women, not to rank or compare them. Profiles draw on information from alumni, nominators and public sources. 
-            </p>
-          </section>
         </div>
+
+        <section>
+          <h2 className={cardTitle}>Where We Are</h2>
+          <div className="mt-6">
+            <WorldMap countryList={countryList} />
+          </div>
+        </section>
       </div>
     </>
   );

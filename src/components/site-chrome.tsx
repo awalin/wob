@@ -13,10 +13,7 @@ export function SiteHeader() {
     <header className="border-b border-border bg-background">
       <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-5 py-5">
         <Link to="/" className="flex items-center gap-3 font-serif text-lg leading-tight text-primary sm:text-xl">
-          <img src={logo} alt="" width={40} height={40} className="size-9 shrink-0 sm:size-10" />
-          <span>
-            Women <span className="italic text-orange">of</span> <span className="font-bold">BUET</span>
-          </span>
+          <img src={logo} alt="" width={120} height={40} className="shrink-0" />
         </Link>
         <nav aria-label="Main" className="flex shrink-0 items-center gap-5 sm:gap-8">
           <Link to="/" className={navLink} activeProps={activeNav} activeOptions={{ exact: true }}>
