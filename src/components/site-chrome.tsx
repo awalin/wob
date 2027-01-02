@@ -63,7 +63,7 @@ export function SiteFooter() {
 export function PageHero({ title, subtitle, children }: { title: React.ReactNode; subtitle?: string; children?: React.ReactNode }) {
   return (
     <section className="mx-auto max-w-5xl px-5 pt-8 sm:pt-10">
-      <div className="relative isolate overflow-hidden rounded-3xl border border-border bg-background px-6 py-10 text-primary sm:px-10 sm:py-14">
+      <div className="relative isolate overflow-hidden rounded-3xl border border-border bg-background px-6 pt-10 pb-5 text-primary sm:px-10 sm:pt-14 sm:pb-6">
         <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-8 -z-10 hidden w-[34%] items-end gap-4 lg:flex">
           <span className="h-[68%] flex-1 rounded-t-full bg-orange" />
           <span className="h-[88%] flex-1 rounded-t-full bg-mustard" />

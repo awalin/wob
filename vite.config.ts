@@ -15,7 +15,7 @@ import { existsSync, readFileSync } from "node:fs";
 const summariesPath = "./src/data/generated/summaries.json";
 const profiles: { slug: string }[] = existsSync(summariesPath) ? JSON.parse(readFileSync(summariesPath, "utf8")) : [];
 
-// SITE_BASE=/wob/ builds for the github.io project address; unset (/) is for womenofbuet.com.
+// SITE_BASE=/wob/ builds for the github.io project address; unset (/) is for womenofbuet.org.
 const base = process.env["SITE_BASE"] ?? "/";
 
 // GitHub Pages is static: prerender every route, including one page per profile.

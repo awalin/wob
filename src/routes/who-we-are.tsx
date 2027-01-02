@@ -36,15 +36,11 @@ function WhoWeAre() {
         title="Who We Are"
         subtitle="We are the alumnae of BUET, spread all over the world. Each of us has a story, with the power to inspire."
       />
-      <div className="mx-auto max-w-5xl space-y-8 px-5 py-10">
-        <div className="grid gap-5 md:grid-cols-1">
-          <section className={card}>
-            <h2 className={cardTitle}>Our Approach</h2>
+ <section>
+        <div className="mx-auto max-w-5xl px-5 py-10">
+
             <p className={cardText}>
-              We seek to celebrate BUET women, not to rank or compare them. This community-driven
-              initiative collected stories through crowdsourcing: social media, personal networks
-              and word of mouth. A missing story simply means we haven&apos;t reached her yet.  Know a BUET alumna whose story is not here yet? Send us nominations, share your own biography, and invite your BUET friends and colleagues
-              to do the same.
+              We seek to celebrate All women of BUET! This community-driven initiative collected stories through crowdsourcing via  social media, personal networks and word of mouth. Know a BUET alumna whose story is not here yet? Send us nominations, share your own story, and invite your friends and colleagues to do the same.
             </p>
             <a
               href={SUBMIT_FORM_URL}
@@ -54,16 +50,19 @@ function WhoWeAre() {
             >
               Submit a profile
             </a>
-          </section>
         </div>
+          </section>
+      
 
-        <section>
+        <section className="bg-secondary/60">
+        <div className="mx-auto max-w-5xl px-5 py-6">
           <h2 className={cardTitle}>Where We Are</h2>
           <div className="mt-6">
             <WorldMap countryList={countryList} />
           </div>
+        </div>
+
         </section>
-      </div>
     </>
   );
 }

@@ -39,7 +39,7 @@ function Index() {
       <PageHero title={<>Women <em className="text-orange">of</em> BUET</>} subtitle="engineers, architects and planners shaping the world">
         <Link
           to="/our-stories"
-          className="mt-6 inline-flex rounded-full bg-primary px-7 py-3 text-lg font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
+          className="mt-4 inline-flex rounded-full bg-primary px-4 py-1.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
         >
           Browse Our Stories
         </Link>
@@ -47,9 +47,9 @@ function Index() {
           href={SUBMIT_FORM_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-6 ml-3 inline-flex rounded-full border-2 border-primary px-7 py-[10px] text-lg font-semibold text-primary transition-colors hover:bg-primary hover:text-primary-foreground"
+          className="mt-4 ml-2 inline-flex rounded-full border-2 border-primary px-4 py-1 text-sm font-semibold text-primary transition-colors hover:bg-primary hover:text-primary-foreground"
         >
-          Submit your profile
+          Submit a profile
         </a>
       </PageHero>
 

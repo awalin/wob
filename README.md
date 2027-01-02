@@ -13,7 +13,7 @@ npm run dev
 
 ## Build and publish
 
-The site is static and is published to GitHub Pages (target domain: womenofbuet.com).
+The site is static and is published to GitHub Pages (target domain: womenofbuet.org).
 
 **Update the alumnae data.** Nothing to do by hand: the workflow downloads the Google Sheet and builds the public data itself. See "How sheet updates reach the website" below. (For a local build, or if the secret isn't set up, use the manual steps at the end of that section.)
 
@@ -33,7 +33,7 @@ git -c credential.helper= -c "credential.helper=!gh auth git-credential" push or
 gh run watch
 ```
 
-`SITE_BASE=/wob/` is set in the workflow while the site is served at `inspiringbuetalumnae.github.io/wob/`. Remove it once womenofbuet.com points at GitHub Pages (four `A` records for `@` to `185.199.108.153`, `.109.153`, `.110.153`, `.111.153`, and a `www` CNAME to `inspiringbuetalumnae.github.io`).
+`SITE_BASE=/wob/` is set in the workflow while the site is served at `inspiringbuetalumnae.github.io/wob/`. Remove it once womenofbuet.org points at GitHub Pages (four `A` records for `@` to `185.199.108.153`, `.109.153`, `.110.153`, `.111.153`, and a `www` CNAME to `inspiringbuetalumnae.github.io`).
 
 ## Submitting new entries
 
@@ -59,7 +59,7 @@ Photos must be viewable by anyone with the link in Google Drive, or the profile 
 
 **Manual alternative** (needs Node): export the CSV to `data/private/alumnae.csv`, run `npm run data` to generate `src/data/generated/` and `public/photos/` locally for `npm run dev`. Nothing it writes is committed.
 
-## When the domain name is purchased (womenofbuet.com)
+## When the domain name is purchased (womenofbuet.org)
 
 1. **Add DNS records** at the registrar. Delete any default parking records for `@` and `www` first, and turn off any registrar forwarding or parking feature.
    - `A`, `@` → `185.199.108.153`
@@ -67,10 +67,10 @@ Photos must be viewable by anyone with the link in Google Drive, or the profile 
    - `A`, `@` → `185.199.110.153`
    - `A`, `@` → `185.199.111.153`
    - `CNAME`, `www` → `inspiringbuetalumnae.github.io`
-2. **Switch the site to the root path.** In `.github/workflows/deploy.yml`, delete the `env:` block with `SITE_BASE: /wob/` under `bun run build`, then commit and push. The workflow already writes the `CNAME` file for `womenofbuet.com`.
-3. **Set the domain in GitHub Pages** once DNS has propagated (`dig womenofbuet.com +short` should list the four IPs above):
+2. **Switch the site to the root path.** In `.github/workflows/deploy.yml`, delete the `env:` block with `SITE_BASE: /wob/` under `bun run build`, then commit and push. The workflow already writes the `CNAME` file for `womenofbuet.org`.
+3. **Set the domain in GitHub Pages** once DNS has propagated (`dig womenofbuet.org +short` should list the four IPs above):
    ```sh
-   gh api -X PUT repos/inspiringbuetalumnae/wob/pages -f cname=womenofbuet.com
+   gh api -X PUT repos/inspiringbuetalumnae/wob/pages -f cname=womenofbuet.org
    ```
    Or use the repo's Settings → Pages → Custom domain.
 4. **Turn on HTTPS.** GitHub issues the certificate automatically, which can take up to an hour. Then:
@@ -78,7 +78,7 @@ Photos must be viewable by anyone with the link in Google Drive, or the profile 
    gh api -X PUT repos/inspiringbuetalumnae/wob/pages -F https_enforced=true
    ```
    If it says the certificate isn't ready, wait and retry.
-5. **Check the site.** Open `https://womenofbuet.com`, `https://www.womenofbuet.com`, the directory, a profile page and a profile photo. Confirm styles load and `http://` redirects to `https://`.
+5. **Check the site.** Open `https://womenofbuet.org`, `https://www.womenofbuet.org`, the directory, a profile page and a profile photo. Confirm styles load and `http://` redirects to `https://`.
 
 ## Architecture and design decisions
 
@@ -94,7 +94,7 @@ flowchart LR
     end
     T[Push to main / every 4 hours] -->|reads the sheet| W
     B[Run workflow button] -->|deploys now| W
-    P --> V[Visitors at womenofbuet.com]
+    P --> V[Visitors at womenofbuet.org]
 ```
 
 **How it fits together.** The sheet is the content store and the Google Form is the way in. At build time GitHub Actions downloads the sheet, `scripts/build-public-data.ts` filters it to public profiles, and the site is prerendered to plain HTML files that GitHub Pages serves. There is no server and no database.
@@ -110,7 +110,7 @@ flowchart LR
 | **The sheet is read at build time** | Nothing generated is committed, so every build reads the sheet and applies the publishing rules. | Entries that pass the rules go live within 4 hours without anyone pressing a button. |
 | **Failed builds don't deploy** | If the download fails or yields no profiles, the build stops and the last good site stays up. | A broken link or secret means data goes stale until fixed. |
 | **Every route is prerendered** | Home, directory and each profile are real HTML files, so they load fast and work for search engines and link previews. | Page count grows with the number of alumnae. |
-| **`SITE_BASE=/wob/` while on github.io** | A project page lives under `/wob/`, which breaks root-relative links. The setting is temporary and is removed once womenofbuet.com is live at the root. | Remember to remove it (see the domain steps). |
+| **`SITE_BASE=/wob/` while on github.io** | A project page lives under `/wob/`, which breaks root-relative links. The setting is temporary and is removed once womenofbuet.org is live at the root. | Remember to remove it (see the domain steps). |
 
 **Why not a live backend?** A server (for example Cloudflare Workers) could read the sheet live and accept form submissions. It would also need hosting, secrets and monitoring. For a directory that changes a few times a month, a manual static rebuild is simpler and cheaper to run.
 

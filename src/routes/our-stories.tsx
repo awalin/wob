@@ -137,7 +137,9 @@ function Directory() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-5xl px-5 pt-6 pb-10 bg-secondary/60">
+      <section className="bg-secondary/60">
+        <div className="mx-auto max-w-5xl px-5 py-14">
+
         <p className="text-sm text-muted-foreground" aria-live="polite">
           {result.total === 0
             ? "No alumnae match your search or filters."
@@ -158,6 +160,7 @@ function Directory() {
             <PageLink page={result.page + 1} disabled={result.page === result.totalPages} label="Next" year={year} gradYear={gradYear} dept={dept} q={q} />
           </nav>
         ) : null}
+        </div>
       </section>
     </>
   );
