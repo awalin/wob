@@ -3,6 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { SUBMIT_FORM_URL } from "@/lib/site";
 
 const logo = `${import.meta.env.BASE_URL}buet-logo.png`;
+const footerLogo = `${import.meta.env.BASE_URL}Solid_White-ish.png`;
 
 const navLink =
   "border-b-2 border-transparent py-1 text-sm font-medium text-foreground/80 transition-colors hover:text-primary sm:text-base";
@@ -38,7 +39,12 @@ export function SiteFooter() {
   return (
     <footer className="mt-20 bg-primary text-primary-foreground">
       <div className="mx-auto flex max-w-5xl flex-col gap-2 px-5 py-10 sm:flex-row sm:items-center sm:justify-between">
-        <p className="font-serif text-lg">Women of BUET</p>
+
+
+        <div className="flex items-center gap-3">
+          <img src={footerLogo} alt="" className="h-10 w-auto shrink-0" />
+          <p className="font-serif text-lg">Women of BUET</p>
+        </div>
         <p className="text-sm text-primary-foreground/75">
           Celebrating the alumnae of Bangladesh University of Engineering and Technology.{" "}
           <a href={SUBMIT_FORM_URL} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-primary-foreground">
